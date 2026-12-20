@@ -1,0 +1,2456 @@
+[
+ {
+  "id": "nrp-apneic-newborn-with-hr-70-after-initial-steps-next-step",
+  "topic": "Neonatology",
+  "subtopic": "NRP",
+  "front": "Apneic newborn with HR 70 after initial steps: next step?",
+  "back": "Start positive-pressure ventilation",
+  "why": "Ventilation is the most important step in neonatal resuscitation.",
+  "distractors": [
+   "Begin chest compressions",
+   "Give IV epinephrine",
+   "Give a normal saline bolus"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "nrp-when-do-you-start-chest-compressions-in-nrp",
+  "topic": "Neonatology",
+  "subtopic": "NRP",
+  "front": "When do you start chest compressions in NRP?",
+  "back": "HR <60 after 30 s of effective PPV",
+  "why": "Compressions only follow adequate ventilation, ideally through an intubated or laryngeal mask airway.",
+  "distractors": [
+   "HR <100 at birth",
+   "HR <80 after stimulation",
+   "Any apnea at 1 minute"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "nrp-compression-to-ventilation-ratio-in-nrp",
+  "topic": "Neonatology",
+  "subtopic": "NRP",
+  "front": "Compression-to-ventilation ratio in NRP?",
+  "back": "3:1 (90 compressions + 30 breaths/min)",
+  "why": "Neonatal arrest is usually respiratory, so ventilation is emphasized.",
+  "distractors": [
+   "15:2",
+   "30:2",
+   "5:1"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "nrp-oxygen-concentration-when-compressions-begin",
+  "topic": "Neonatology",
+  "subtopic": "NRP",
+  "front": "Oxygen concentration when compressions begin?",
+  "back": "Increase to 100% FiO2",
+  "why": "Raise O2 during compressions, then wean by pulse oximetry.",
+  "distractors": [
+   "Keep at 21%",
+   "Use 30%",
+   "Use 60%"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "nrp-recommended-delivery-room-temperature",
+  "topic": "Neonatology",
+  "subtopic": "NRP",
+  "front": "Recommended delivery-room temperature?",
+  "back": "23–25 °C",
+  "why": "A warm room plus a radiant warmer prevents hypothermia, especially in preterm babies.",
+  "distractors": [
+   "18–20 °C",
+   "20–22 °C",
+   "27–29 °C"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "nrp-thermal-step-for-an-infant-32-weeks-at-delivery",
+  "topic": "Neonatology",
+  "subtopic": "NRP",
+  "front": "Thermal step for an infant <32 weeks at delivery?",
+  "back": "Plastic wrap/bag without drying, plus a radiant warmer",
+  "why": "Plastic wrap reduces evaporative heat loss in very preterm infants.",
+  "distractors": [
+   "Immediate bath",
+   "Dry and swaddle only",
+   "Skin-to-skin in a cold room"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "nrp-initial-fio2-for-resuscitating-a-term-infant",
+  "topic": "Neonatology",
+  "subtopic": "NRP",
+  "front": "Initial FiO2 for resuscitating a term infant?",
+  "back": "21% (room air)",
+  "why": "Excess oxygen is harmful; titrate to preductal SpO2 targets.",
+  "distractors": [
+   "100%",
+   "50%",
+   "40%"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "nrp-where-do-you-place-the-pulse-oximeter-in-the-delivery-ro",
+  "topic": "Neonatology",
+  "subtopic": "NRP",
+  "front": "Where do you place the pulse oximeter in the delivery room?",
+  "back": "Right hand or wrist (preductal)",
+  "why": "Preductal saturation reflects the blood going to the brain.",
+  "distractors": [
+   "Left foot",
+   "Right foot",
+   "Left hand"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "nrp-epinephrine-indication-in-nrp",
+  "topic": "Neonatology",
+  "subtopic": "NRP",
+  "front": "Epinephrine indication in NRP?",
+  "back": "HR <60 despite 60 s of compressions with 100% O2 PPV",
+  "why": "Epinephrine is given only after ventilation and compressions have failed.",
+  "distractors": [
+   "HR <100 after PPV",
+   "Meconium-stained fluid",
+   "Apnea at 1 minute"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "nrp-preferred-route-and-dose-for-neonatal-epinephrine",
+  "topic": "Neonatology",
+  "subtopic": "NRP",
+  "front": "Preferred route and dose for neonatal epinephrine?",
+  "back": "IV/UVC 0.02 mg/kg (range 0.01–0.03)",
+  "why": "The IV route is preferred; the ET dose (0.05–0.1 mg/kg) is less reliable.",
+  "distractors": [
+   "ET 0.01 mg/kg only",
+   "IM 0.15 mg",
+   "IV 0.1 mg/kg"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "nrp-nonvigorous-meconium-stained-infant-routine-tracheal-suc",
+  "topic": "Neonatology",
+  "subtopic": "NRP",
+  "front": "Nonvigorous meconium-stained infant: routine tracheal suctioning?",
+  "back": "No; do initial steps and start PPV if needed",
+  "why": "Current NRP no longer recommends routine intubation for suction.",
+  "distractors": [
+   "Yes, always intubate and suction",
+   "Suction before delivery of the shoulders",
+   "Give surfactant first"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "hepatitis-b-mother-hbsag-positive-newborn-management",
+  "topic": "Neonatology",
+  "subtopic": "Hepatitis B",
+  "front": "Mother HBsAg-positive: newborn management?",
+  "back": "HBV vaccine + HBIG within 12 h of birth",
+  "why": "Combined prophylaxis prevents most perinatal transmission.",
+  "distractors": [
+   "HBV vaccine only at 1 month",
+   "HBIG only",
+   "Defer until maternal viral load is known"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "hepatitis-b-mother-s-hbsag-status-unknown-infant-2-kg",
+  "topic": "Neonatology",
+  "subtopic": "Hepatitis B",
+  "front": "Mother's HBsAg status unknown, infant ≥2 kg?",
+  "back": "HBV vaccine within 12 h; give HBIG within 7 days if mother tests positive",
+  "why": "Test the mother urgently; infants <2 kg get HBIG within 12 h.",
+  "distractors": [
+   "Wait for results before vaccinating",
+   "HBIG only",
+   "No prophylaxis"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "hepatitis-b-when-do-you-test-an-infant-of-an-hbsag-mother-af",
+  "topic": "Neonatology",
+  "subtopic": "Hepatitis B",
+  "front": "When do you test an infant of an HBsAg+ mother after the series?",
+  "back": "HBsAg + anti-HBs at 9–12 months",
+  "why": "Testing confirms immunity or detects infection.",
+  "distractors": [
+   "At birth",
+   "At 2 months",
+   "At 5 years"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "hepatitis-b-can-an-hbsag-mother-breastfeed",
+  "topic": "Neonatology",
+  "subtopic": "Hepatitis B",
+  "front": "Can an HBsAg+ mother breastfeed?",
+  "back": "Yes, after the infant gets the vaccine and HBIG",
+  "why": "Breastfeeding does not add HBV risk once prophylaxis is given.",
+  "distractors": [
+   "No, never",
+   "Only after 6 months",
+   "Only with pumping and pasteurizing"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "vitamin-k-vitamin-k-prophylaxis-at-birth",
+  "topic": "Neonatology",
+  "subtopic": "Vitamin K",
+  "front": "Vitamin K prophylaxis at birth?",
+  "back": "0.5–1 mg IM once",
+  "why": "IM vitamin K prevents classic and late vitamin K deficiency bleeding.",
+  "distractors": [
+   "Oral 2 mg once",
+   "IV 5 mg",
+   "None if breastfed"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "vitamin-k-late-vkdb-classic-presentation",
+  "topic": "Neonatology",
+  "subtopic": "Vitamin K",
+  "front": "Late VKDB classic presentation?",
+  "back": "Exclusively breastfed infant at 2–12 weeks with intracranial hemorrhage, no IM vitamin K",
+  "why": "Breast milk is low in vitamin K; refusing the IM dose is the major risk.",
+  "distractors": [
+   "Formula-fed newborn on day 1",
+   "Infant of a diabetic mother",
+   "Preterm infant on TPN"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "vitamin-k-early-vkdb-24-h-risk-factor",
+  "topic": "Neonatology",
+  "subtopic": "Vitamin K",
+  "front": "Early VKDB (<24 h) risk factor?",
+  "back": "Maternal drugs: phenytoin, phenobarbital, warfarin, rifampin",
+  "why": "These drugs interfere with fetal vitamin K.",
+  "distractors": [
+   "Maternal diabetes",
+   "Maternal hypothyroidism",
+   "Maternal SSRIs"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "teratogens-isotretinoin-teratogenicity",
+  "topic": "Neonatology",
+  "subtopic": "Teratogens",
+  "front": "Isotretinoin teratogenicity?",
+  "back": "Craniofacial, ear, CNS, and conotruncal heart defects",
+  "why": "Retinoid embryopathy requires iPLEDGE contraception.",
+  "distractors": [
+   "Ebstein anomaly",
+   "Neural tube defects only",
+   "Vaginal adenocarcinoma"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "teratogens-lithium-in-pregnancy-is-linked-to",
+  "topic": "Neonatology",
+  "subtopic": "Teratogens",
+  "front": "Lithium in pregnancy is linked to?",
+  "back": "Ebstein anomaly",
+  "why": "Classic lithium–tricuspid valve association.",
+  "distractors": [
+   "Tetralogy of Fallot",
+   "Coarctation",
+   "VSD"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "teratogens-valproate-exposure-causes",
+  "topic": "Neonatology",
+  "subtopic": "Teratogens",
+  "front": "Valproate exposure causes?",
+  "back": "Neural tube defects (spina bifida)",
+  "why": "It carries the highest NTD risk among antiepileptics.",
+  "distractors": [
+   "Ebstein anomaly",
+   "Limb reduction",
+   "Phocomelia"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "teratogens-warfarin-embryopathy",
+  "topic": "Neonatology",
+  "subtopic": "Teratogens",
+  "front": "Warfarin embryopathy?",
+  "back": "Nasal hypoplasia and stippled epiphyses",
+  "why": "Exposure at 6–12 weeks causes chondrodysplasia punctata–like findings.",
+  "distractors": [
+   "Cleft palate",
+   "Absent radius",
+   "Microtia"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "teratogens-ace-inhibitors-in-the-2nd-3rd-trimester",
+  "topic": "Neonatology",
+  "subtopic": "Teratogens",
+  "front": "ACE inhibitors in the 2nd/3rd trimester?",
+  "back": "Fetal renal dysgenesis, oligohydramnios, skull hypoplasia",
+  "why": "Fetal RAS blockade impairs kidney function.",
+  "distractors": [
+   "NTDs",
+   "Ebstein anomaly",
+   "Macrosomia"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "teratogens-fetal-alcohol-syndrome-facial-triad",
+  "topic": "Neonatology",
+  "subtopic": "Teratogens",
+  "front": "Fetal alcohol syndrome facial triad?",
+  "back": "Smooth philtrum, thin upper lip, short palpebral fissures",
+  "why": "It also has growth deficiency and CNS abnormalities.",
+  "distractors": [
+   "Upslanting fissures, epicanthal folds",
+   "Long philtrum, macroglossia",
+   "Hypertelorism, cleft lip"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "teratogens-phenytoin-exposure",
+  "topic": "Neonatology",
+  "subtopic": "Teratogens",
+  "front": "Phenytoin exposure?",
+  "back": "Fetal hydantoin: hypoplastic nails/distal phalanges, craniofacial changes",
+  "why": "Watch for this with an anticonvulsant history.",
+  "distractors": [
+   "Ebstein anomaly",
+   "Caudal regression",
+   "Gray baby"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "gestational-age-tool-for-gestational-age-exam-at-birth",
+  "topic": "Neonatology",
+  "subtopic": "Gestational age",
+  "front": "Tool for gestational age exam at birth?",
+  "back": "New Ballard Score (neuromuscular + physical maturity)",
+  "why": "Accurate within about 2 weeks; extends to 20 weeks.",
+  "distractors": [
+   "Apgar score",
+   "Dubowitz growth chart",
+   "Silverman score"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "gestational-age-sole-creases-over-the-whole-foot-firm-ear-ca",
+  "topic": "Neonatology",
+  "subtopic": "Gestational age",
+  "front": "Sole creases over the whole foot, firm ear cartilage, testes descended suggest?",
+  "back": "Term infant (~40 weeks)",
+  "why": "Physical maturity signs progress predictably with gestation.",
+  "distractors": [
+   "28 weeks",
+   "32 weeks",
+   "34 weeks"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "gestational-age-sga-definition",
+  "topic": "Neonatology",
+  "subtopic": "Gestational age",
+  "front": "SGA definition?",
+  "back": "Birth weight <10th percentile for gestational age",
+  "why": "SGA infants risk hypoglycemia and polycythemia.",
+  "distractors": [
+   "<2500 g",
+   "<3rd percentile",
+   "<1500 g"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "jaundice-which-neonatal-jaundice-is-always-pathologic",
+  "topic": "Neonatology",
+  "subtopic": "Jaundice",
+  "front": "Which neonatal jaundice is always pathologic?",
+  "back": "Jaundice in the first 24 hours",
+  "why": "Early onset suggests hemolysis and needs urgent evaluation.",
+  "distractors": [
+   "Jaundice at day 3",
+   "Peak at day 4 in a breastfed baby",
+   "Jaundice clearing by 2 weeks"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "jaundice-direct-conjugated-bilirubin-level-that-is-abnormal",
+  "topic": "Neonatology",
+  "subtopic": "Jaundice",
+  "front": "Direct (conjugated) bilirubin level that is abnormal?",
+  "back": "Direct >1.0 mg/dL (or >20% of total if TSB >5)",
+  "why": "Cholestasis requires evaluation for biliary atresia.",
+  "distractors": [
+   ">0.2 mg/dL",
+   ">5 mg/dL",
+   "Any detectable level"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "jaundice-pale-stools-direct-hyperbilirubinemia-at-4-weeks-ur",
+  "topic": "Neonatology",
+  "subtopic": "Jaundice",
+  "front": "Pale stools + direct hyperbilirubinemia at 4 weeks: urgent concern?",
+  "back": "Biliary atresia",
+  "why": "Kasai before ~60 days improves outcomes.",
+  "distractors": [
+   "Breast milk jaundice",
+   "Gilbert syndrome",
+   "Crigler-Najjar"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "jaundice-breastfeeding-vs-breast-milk-jaundice",
+  "topic": "Neonatology",
+  "subtopic": "Jaundice",
+  "front": "Breastfeeding vs. breast milk jaundice?",
+  "back": "Breastfeeding: first week, poor intake; breast milk: after day 5, thriving baby",
+  "why": "Treat the first by improving feeding; the second resolves with time.",
+  "distractors": [
+   "Both are hemolytic",
+   "Both require stopping breastfeeding",
+   "Breast milk jaundice is conjugated"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "jaundice-aap-2022-guideline-phototherapy-thresholds-are-base",
+  "topic": "Neonatology",
+  "subtopic": "Jaundice",
+  "front": "AAP 2022 guideline phototherapy thresholds are based on?",
+  "back": "Gestational age, hour-specific TSB, and neurotoxicity risk factors",
+  "why": "The 2022 update raised thresholds slightly and individualizes risk.",
+  "distractors": [
+   "Weight alone",
+   "Visual jaundice assessment",
+   "Direct bilirubin only"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "infant-of-diabetic-mother-classic-cardiac-lesion-in-an-infan",
+  "topic": "Neonatology",
+  "subtopic": "Infant of diabetic mother",
+  "front": "Classic cardiac lesion in an infant of a diabetic mother?",
+  "back": "Hypertrophic (asymmetric septal) cardiomyopathy",
+  "why": "It usually resolves; avoid inotropes.",
+  "distractors": [
+   "Ebstein anomaly",
+   "Coarctation",
+   "Pulmonary stenosis"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "infant-of-diabetic-mother-rare-but-specific-malformation-in",
+  "topic": "Neonatology",
+  "subtopic": "Infant of diabetic mother",
+  "front": "Rare but specific malformation in an infant of a diabetic mother?",
+  "back": "Caudal regression syndrome",
+  "why": "Pregestational hyperglycemia is teratogenic.",
+  "distractors": [
+   "Gastroschisis",
+   "Cleft lip",
+   "Polydactyly"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "infant-of-diabetic-mother-metabolic-issues-in-an-infant-of-a",
+  "topic": "Neonatology",
+  "subtopic": "Infant of diabetic mother",
+  "front": "Metabolic issues in an infant of a diabetic mother?",
+  "back": "Hypoglycemia, hypocalcemia, hypomagnesemia, polycythemia, hyperbilirubinemia",
+  "why": "Fetal hyperinsulinism drives macrosomia and hypoglycemia.",
+  "distractors": [
+   "Hyperglycemia, hypercalcemia",
+   "Hyperkalemia only",
+   "Hypernatremia, hypokalemia"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "infant-of-diabetic-mother-small-left-colon-syndrome-presenta",
+  "topic": "Neonatology",
+  "subtopic": "Infant of diabetic mother",
+  "front": "Small left colon syndrome presentation?",
+  "back": "Infant of a diabetic mother with delayed meconium and abdominal distension",
+  "why": "A contrast enema is diagnostic and often therapeutic.",
+  "distractors": [
+   "Bilious emesis at 2 weeks",
+   "Bloody stools in a preterm",
+   "Projectile vomiting at 4 weeks"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "aap-2011-aap-2011-glucose-target-for-at-risk-infants-at-0-4",
+  "topic": "Neonatal hypoglycemia",
+  "subtopic": "AAP 2011",
+  "front": "AAP 2011 glucose target for at-risk infants at 0–4 h before routine feeds?",
+  "back": "≥40 mg/dL (target ≥45 before feeds)",
+  "why": "Feed within the first hour and check glucose 30 min after.",
+  "distractors": [
+   "≥25 mg/dL",
+   "≥60 mg/dL",
+   "≥70 mg/dL"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "aap-2011-0-4-h-asymptomatic-glucose-25-after-first-feed",
+  "topic": "Neonatal hypoglycemia",
+  "subtopic": "AAP 2011",
+  "front": "0–4 h: asymptomatic, glucose <25 after first feed?",
+  "back": "Refeed and recheck in 1 h; if still <25, IV glucose",
+  "why": "Initial feeding is first-line in asymptomatic infants.",
+  "distractors": [
+   "Immediate glucagon",
+   "Discharge",
+   "Oral glucose gel only, no recheck"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "aap-2011-4-24-h-glucose-35-after-refeeding",
+  "topic": "Neonatal hypoglycemia",
+  "subtopic": "AAP 2011",
+  "front": "4–24 h: glucose <35 after refeeding?",
+  "back": "IV D10W (2 mL/kg bolus, then infusion)",
+  "why": "Persistent low glucose after refeeding requires IV dextrose.",
+  "distractors": [
+   "Repeat feed indefinitely",
+   "Oral diazoxide",
+   "Glucagon IM"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "aap-2011-symptomatic-newborn-with-glucose-40",
+  "topic": "Neonatal hypoglycemia",
+  "subtopic": "AAP 2011",
+  "front": "Symptomatic newborn with glucose <40?",
+  "back": "IV glucose immediately",
+  "why": "Symptomatic hypoglycemia always gets IV dextrose.",
+  "distractors": [
+   "Feed and recheck",
+   "Glucose gel",
+   "Observe"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "aap-2011-neonatal-hypoglycemia-dextrose-bolus",
+  "topic": "Neonatal hypoglycemia",
+  "subtopic": "AAP 2011",
+  "front": "Neonatal hypoglycemia dextrose bolus?",
+  "back": "D10W 2 mL/kg (200 mg/kg)",
+  "why": "Avoid D25/D50 because of rebound hyperinsulinemia and vein injury.",
+  "distractors": [
+   "D50 1 mL/kg",
+   "D25 4 mL/kg",
+   "D5W 10 mL/kg"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "aap-2011-who-needs-routine-glucose-screening",
+  "topic": "Neonatal hypoglycemia",
+  "subtopic": "AAP 2011",
+  "front": "Who needs routine glucose screening?",
+  "back": "Late preterm, SGA, LGA, infants of diabetic mothers",
+  "why": "These groups are at risk from limited stores or hyperinsulinism.",
+  "distractors": [
+   "All term AGA infants",
+   "Only infants born by C-section",
+   "Only infants with jaundice"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "hyperinsulinism-clue-to-hyperinsulinism",
+  "topic": "Neonatal hypoglycemia",
+  "subtopic": "Hyperinsulinism",
+  "front": "Clue to hyperinsulinism?",
+  "back": "GIR >8–10 mg/kg/min with low ketones and FFAs during hypoglycemia",
+  "why": "Insulin suppresses lipolysis and ketogenesis.",
+  "distractors": [
+   "High ketones",
+   "Low insulin with high cortisol",
+   "Elevated lactate"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "hyperinsulinism-first-line-drug-for-congenital-hyperinsulini",
+  "topic": "Neonatal hypoglycemia",
+  "subtopic": "Hyperinsulinism",
+  "front": "First-line drug for congenital hyperinsulinism?",
+  "back": "Diazoxide",
+  "why": "It opens K-ATP channels to reduce insulin secretion.",
+  "distractors": [
+   "Octreotide",
+   "Glucagon",
+   "Hydrocortisone"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "hyperinsulinism-diazoxide-side-effects",
+  "topic": "Neonatal hypoglycemia",
+  "subtopic": "Hyperinsulinism",
+  "front": "Diazoxide side effects?",
+  "back": "Fluid retention and hypertrichosis",
+  "why": "It is usually given with a thiazide diuretic.",
+  "distractors": [
+   "Hypoglycemia",
+   "Bradycardia",
+   "Hepatitis"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "hyperinsulinism-diazoxide-unresponsive-hyperinsulinism-e-g-a",
+  "topic": "Neonatal hypoglycemia",
+  "subtopic": "Hyperinsulinism",
+  "front": "Diazoxide-unresponsive hyperinsulinism (e.g., ABCC8)?",
+  "back": "Octreotide; 18F-DOPA PET for focal lesion → surgery",
+  "why": "Focal disease is curable with partial pancreatectomy.",
+  "distractors": [
+   "High-dose steroids",
+   "Insulin",
+   "Increase feeds only"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "congenital-rubella-classic-triad-of-congenital-rubella",
+  "topic": "Infectious disease",
+  "subtopic": "Congenital rubella",
+  "front": "Classic triad of congenital rubella?",
+  "back": "Cataracts, sensorineural hearing loss, PDA/peripheral pulmonary stenosis",
+  "why": "First-trimester infection carries the highest risk.",
+  "distractors": [
+   "Chorioretinitis, hydrocephalus, calcifications",
+   "Periventricular calcifications, microcephaly",
+   "Limb hypoplasia, skin scarring"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "congenital-rubella-blueberry-muffin-rash-cataracts",
+  "topic": "Infectious disease",
+  "subtopic": "Congenital rubella",
+  "front": "'Blueberry muffin' rash + cataracts?",
+  "back": "Congenital rubella (extramedullary hematopoiesis)",
+  "why": "Blueberry muffin lesions also occur with CMV.",
+  "distractors": [
+   "Congenital syphilis",
+   "Toxoplasmosis",
+   "Neonatal lupus"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "congenital-infections-periventricular-calcifications-microce",
+  "topic": "Infectious disease",
+  "subtopic": "Congenital infections",
+  "front": "Periventricular calcifications + microcephaly + SNHL?",
+  "back": "Congenital CMV",
+  "why": "CMV is the most common congenital infection and cause of nongenetic SNHL.",
+  "distractors": [
+   "Toxoplasmosis",
+   "Rubella",
+   "Syphilis"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "congenital-infections-diffuse-intracranial-calcifications-hy",
+  "topic": "Infectious disease",
+  "subtopic": "Congenital infections",
+  "front": "Diffuse intracranial calcifications + hydrocephalus + chorioretinitis?",
+  "back": "Congenital toxoplasmosis",
+  "why": "Treat with pyrimethamine, sulfadiazine, and leucovorin.",
+  "distractors": [
+   "CMV",
+   "Rubella",
+   "HSV"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "shigella-shigella-can-cause-which-neurologic-complication-in",
+  "topic": "Infectious disease",
+  "subtopic": "Shigella",
+  "front": "Shigella can cause which neurologic complication in young children?",
+  "back": "Febrile seizures/encephalopathy",
+  "why": "Shiga toxin and fever drive the CNS effects.",
+  "distractors": [
+   "Guillain-Barré",
+   "Botulism-like paralysis",
+   "Bell palsy"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "shigella-treatment-for-severe-shigellosis",
+  "topic": "Infectious disease",
+  "subtopic": "Shigella",
+  "front": "Treatment for severe shigellosis?",
+  "back": "Azithromycin (or ceftriaxone if parenteral)",
+  "why": "Antibiotics shorten illness and shedding; resistance is common.",
+  "distractors": [
+   "Ampicillin always",
+   "Loperamide",
+   "No therapy ever"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "shigella-bloody-diarrhea-then-pallor-oliguria-thrombocytopen",
+  "topic": "Infectious disease",
+  "subtopic": "Shigella",
+  "front": "Bloody diarrhea then pallor, oliguria, thrombocytopenia?",
+  "back": "HUS (classically STEC O157:H7)",
+  "why": "Avoid antibiotics and antimotility agents in suspected STEC.",
+  "distractors": [
+   "ITP",
+   "TTP",
+   "Intussusception"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "toxic-shock-staph-tss-criteria-features",
+  "topic": "Infectious disease",
+  "subtopic": "Toxic shock",
+  "front": "Staph TSS criteria features?",
+  "back": "Fever, diffuse erythroderma, hypotension, multisystem involvement, later desquamation",
+  "why": "Desquamation of palms and soles occurs 1–2 weeks later.",
+  "distractors": [
+   "Vesicular rash, normal BP",
+   "Petechiae only",
+   "Target lesions"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "toxic-shock-why-add-clindamycin-in-tss",
+  "topic": "Infectious disease",
+  "subtopic": "Toxic shock",
+  "front": "Why add clindamycin in TSS?",
+  "back": "Suppresses toxin production (protein synthesis inhibition)",
+  "why": "Combine with a cell-wall agent (vancomycin plus antistaphylococcal beta-lactam).",
+  "distractors": [
+   "It covers Pseudomonas",
+   "It's bactericidal against MRSA alone",
+   "It prevents C. diff"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "toxic-shock-adjunct-for-severe-streptococcal-tss",
+  "topic": "Infectious disease",
+  "subtopic": "Toxic shock",
+  "front": "Adjunct for severe streptococcal TSS?",
+  "back": "IVIG",
+  "why": "It neutralizes superantigens in refractory cases.",
+  "distractors": [
+   "Steroids",
+   "Plasmapheresis",
+   "Rituximab"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "parvovirus-parvovirus-b19-in-a-child-with-sickle-cell",
+  "topic": "Infectious disease",
+  "subtopic": "Parvovirus",
+  "front": "Parvovirus B19 in a child with sickle cell?",
+  "back": "Transient aplastic crisis (low reticulocytes)",
+  "why": "B19 infects erythroid precursors.",
+  "distractors": [
+   "Splenic sequestration with high retics",
+   "Acute chest",
+   "Hyperbilirubinemia only"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "parvovirus-fetal-parvovirus-infection-risk",
+  "topic": "Infectious disease",
+  "subtopic": "Parvovirus",
+  "front": "Fetal parvovirus infection risk?",
+  "back": "Hydrops fetalis from severe anemia",
+  "why": "Monitor with MCA Dopplers; intrauterine transfusion if needed.",
+  "distractors": [
+   "Cataracts",
+   "Limb hypoplasia",
+   "Microcephaly"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "parvovirus-child-with-erythema-infectiosum-school-exclusion",
+  "topic": "Infectious disease",
+  "subtopic": "Parvovirus",
+  "front": "Child with erythema infectiosum: school exclusion?",
+  "back": "No; not contagious once the rash appears",
+  "why": "Transmission occurs before the rash.",
+  "distractors": [
+   "Exclude 1 week",
+   "Exclude until rash fades",
+   "Exclude 24 h after antibiotics"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "endocarditis-osler-nodes-vs-janeway-lesions",
+  "topic": "Infectious disease",
+  "subtopic": "Endocarditis",
+  "front": "Osler nodes vs. Janeway lesions?",
+  "back": "Osler: painful finger pads (immune); Janeway: painless palms/soles (embolic)",
+  "why": "Both are minor Duke criteria vascular or immunologic phenomena.",
+  "distractors": [
+   "Both painful",
+   "Osler painless embolic",
+   "Both are major criteria"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "endocarditis-endocarditis-prophylaxis-indication-for-dental",
+  "topic": "Infectious disease",
+  "subtopic": "Endocarditis",
+  "front": "Endocarditis prophylaxis indication for dental work?",
+  "back": "Prosthetic valve, prior IE, unrepaired cyanotic CHD, repaired CHD with residual defect/prosthetic <6 mo, transplant valvulopathy",
+  "why": "Most CHD, including VSD and MVP, does not need prophylaxis.",
+  "distractors": [
+   "Any VSD",
+   "MVP with murmur",
+   "Bicuspid aortic valve"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "endocarditis-most-common-organism-in-native-valve-pediatric",
+  "topic": "Infectious disease",
+  "subtopic": "Endocarditis",
+  "front": "Most common organism in native-valve pediatric IE?",
+  "back": "Viridans streptococci / S. aureus",
+  "why": "S. aureus is rising with central lines.",
+  "distractors": [
+   "E. coli",
+   "Candida",
+   "Enterococcus only"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "lyme-erythema-migrans-in-a-6-year-old-treatment",
+  "topic": "Infectious disease",
+  "subtopic": "Lyme",
+  "front": "Erythema migrans in a 6-year-old: treatment?",
+  "back": "Doxycycline 10–14 days (OK at any age for short courses)",
+  "why": "AAP endorses doxycycline ≤21 days regardless of age.",
+  "distractors": [
+   "Amoxicillin 28 days only",
+   "IV ceftriaxone",
+   "No treatment"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "lyme-asymptomatic-tick-bite-ixodes-attached-36-h",
+  "topic": "Infectious disease",
+  "subtopic": "Lyme",
+  "front": "Asymptomatic tick bite, Ixodes attached <36 h?",
+  "back": "Observation, no prophylaxis",
+  "why": "Prophylaxis needs ≥36 h attachment in an endemic area within 72 h of removal.",
+  "distractors": [
+   "Doxycycline 14 days",
+   "Serology now",
+   "Amoxicillin 3 weeks"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "lyme-single-dose-prophylaxis-for-high-risk-tick-bite",
+  "topic": "Infectious disease",
+  "subtopic": "Lyme",
+  "front": "Single-dose prophylaxis for high-risk tick bite?",
+  "back": "Doxycycline 4.4 mg/kg (max 200 mg) once",
+  "why": "Give within 72 h of removal.",
+  "distractors": [
+   "Amoxicillin once",
+   "Azithromycin 5 days",
+   "Ceftriaxone IM"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "lyme-isolated-lyme-facial-palsy-treatment",
+  "topic": "Infectious disease",
+  "subtopic": "Lyme",
+  "front": "Isolated Lyme facial palsy treatment?",
+  "back": "Oral doxycycline 14 days",
+  "why": "An LP is not routinely needed.",
+  "distractors": [
+   "IV ceftriaxone 28 days",
+   "Steroids alone",
+   "Observation"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "lyme-lyme-arthritis-presentation",
+  "topic": "Infectious disease",
+  "subtopic": "Lyme",
+  "front": "Lyme arthritis presentation?",
+  "back": "Large swollen knee, relatively little pain, weeks–months after bite",
+  "why": "Treat with oral doxycycline for 28 days.",
+  "distractors": [
+   "Migratory small-joint pain",
+   "Hot red joint with fever 40 °C",
+   "Symmetric hand arthritis"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "cairo-bishop-cairo-bishop-laboratory-tls-thresholds",
+  "topic": "Oncology/TLS",
+  "subtopic": "Cairo-Bishop",
+  "front": "Cairo-Bishop laboratory TLS thresholds?",
+  "back": "UA ≥8, K ≥6, PO4 ≥6.5 (peds), Ca ≤7 mg/dL",
+  "why": "Two or more abnormal values within 3 days before to 7 days after therapy.",
+  "distractors": [
+   "UA ≥5, K ≥5, PO4 ≥4",
+   "UA ≥10, K ≥7, Ca ≥11",
+   "LDH ≥1000 alone"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "cairo-bishop-clinical-tls-lab-tls-plus",
+  "topic": "Oncology/TLS",
+  "subtopic": "Cairo-Bishop",
+  "front": "Clinical TLS = lab TLS plus?",
+  "back": "AKI (Cr ≥1.5× ULN), arrhythmia/sudden death, or seizure",
+  "why": "Clinical TLS defines severity.",
+  "distractors": [
+   "Fever",
+   "Rising LDH",
+   "Neutropenia"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "cairo-bishop-who-described-the-pediatric-tls-criteria",
+  "topic": "Oncology/TLS",
+  "subtopic": "Cairo-Bishop",
+  "front": "Who described the pediatric TLS criteria?",
+  "back": "Mitchell Cairo, MD (Cairo-Bishop 2004)",
+  "why": "Dr. Cairo presented Grand Rounds on TLS.",
+  "distractors": [
+   "Sidney Farber",
+   "Charles Bishop alone",
+   "Donald Pinkel"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "tls-risk-highest-risk-tumors-for-tls",
+  "topic": "Oncology/TLS",
+  "subtopic": "TLS risk",
+  "front": "Highest-risk tumors for TLS?",
+  "back": "Burkitt lymphoma/leukemia, ALL with WBC ≥100k, advanced lymphoblastic lymphoma",
+  "why": "Rapid turnover plus bulk equals high risk.",
+  "distractors": [
+   "Wilms tumor",
+   "Osteosarcoma",
+   "Low-grade glioma"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "tls-risk-burkitt-lymphoma-translocation",
+  "topic": "Oncology/TLS",
+  "subtopic": "TLS risk",
+  "front": "Burkitt lymphoma translocation?",
+  "back": "t(8;14) — MYC",
+  "why": "It has the fastest doubling time of any human tumor.",
+  "distractors": [
+   "t(9;22)",
+   "t(12;21)",
+   "t(15;17)"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "tls-prevention-hyperhydration-for-tls-prevention",
+  "topic": "Oncology/TLS",
+  "subtopic": "TLS prevention",
+  "front": "Hyperhydration for TLS prevention?",
+  "back": "~3 L/m²/day, no potassium, start 24–48 h before chemo",
+  "why": "The goal is high urine output to clear uric acid and phosphate.",
+  "distractors": [
+   "1 L/m²/day with KCl",
+   "Maintenance with 20 mEq/L K",
+   "D5W with bicarbonate"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "tls-prevention-urine-alkalinization-in-tls",
+  "topic": "Oncology/TLS",
+  "subtopic": "TLS prevention",
+  "front": "Urine alkalinization in TLS?",
+  "back": "Not recommended",
+  "why": "It promotes calcium phosphate and xanthine precipitation.",
+  "distractors": [
+   "Target urine pH >7",
+   "Give for all high-risk patients",
+   "Use acetazolamide routinely"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "tls-prevention-allopurinol-mechanism-and-limit",
+  "topic": "Oncology/TLS",
+  "subtopic": "TLS prevention",
+  "front": "Allopurinol mechanism and limit?",
+  "back": "Xanthine oxidase inhibitor; doesn't clear existing uric acid",
+  "why": "It raises xanthine and interacts with 6-MP/azathioprine.",
+  "distractors": [
+   "Uricase that degrades UA",
+   "Increases UA excretion",
+   "Binds phosphate"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "tls-prevention-rasburicase-mechanism",
+  "topic": "Oncology/TLS",
+  "subtopic": "TLS prevention",
+  "front": "Rasburicase mechanism?",
+  "back": "Recombinant urate oxidase → uric acid to allantoin",
+  "why": "It works within hours for high-risk or established hyperuricemia.",
+  "distractors": [
+   "Xanthine oxidase inhibitor",
+   "Uricosuric",
+   "Phosphate binder"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "tls-prevention-must-check-before-rasburicase",
+  "topic": "Oncology/TLS",
+  "subtopic": "TLS prevention",
+  "front": "Must check before rasburicase?",
+  "back": "G6PD status",
+  "why": "H2O2 byproduct causes hemolysis and methemoglobinemia in G6PD deficiency.",
+  "distractors": [
+   "TPMT",
+   "HLA-B*5801",
+   "Haptoglobin"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "tls-labs-uric-acid-sample-handling-after-rasburicase",
+  "topic": "Oncology/TLS",
+  "subtopic": "TLS labs",
+  "front": "Uric acid sample handling after rasburicase?",
+  "back": "Prechilled tube on ice, analyze within 4 h",
+  "why": "Ex vivo degradation gives falsely low uric acid.",
+  "distractors": [
+   "Room temp is fine",
+   "Heparin tube warmed",
+   "Freeze for 24 h"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "tls-labs-asymptomatic-hypocalcemia-with-high-phosphate-in-tl",
+  "topic": "Oncology/TLS",
+  "subtopic": "TLS labs",
+  "front": "Asymptomatic hypocalcemia with high phosphate in TLS?",
+  "back": "Do not give calcium",
+  "why": "Ca × PO4 >60–70 risks metastatic calcification; treat only symptoms.",
+  "distractors": [
+   "Calcium gluconate bolus",
+   "Calcium chloride drip",
+   "Oral calcium carbonate high dose"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "tls-labs-symptomatic-hypocalcemia-tetany-arrhythmia-in-tls",
+  "topic": "Oncology/TLS",
+  "subtopic": "TLS labs",
+  "front": "Symptomatic hypocalcemia (tetany, arrhythmia) in TLS?",
+  "back": "Lowest effective IV calcium gluconate dose",
+  "why": "Treat symptoms while minimizing precipitation.",
+  "distractors": [
+   "Withhold all calcium",
+   "Bicarbonate",
+   "Phosphate replacement"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "tls-labs-indications-for-dialysis-in-tls",
+  "topic": "Oncology/TLS",
+  "subtopic": "TLS labs",
+  "front": "Indications for dialysis in TLS?",
+  "back": "Refractory hyperkalemia, hyperphosphatemia, fluid overload, oliguric AKI",
+  "why": "Acts when medical therapy fails.",
+  "distractors": [
+   "Any uric acid >8",
+   "Asymptomatic Ca 7.2",
+   "Prophylactically in all Burkitt"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "oncology-emergencies-anterior-mediastinal-mass-sedation-risk",
+  "topic": "Oncology/TLS",
+  "subtopic": "Oncology emergencies",
+  "front": "Anterior mediastinal mass: sedation risk?",
+  "back": "Airway/cardiovascular collapse; avoid general anesthesia if possible",
+  "why": "Get the diagnosis with the least invasive method.",
+  "distractors": [
+   "None",
+   "Seizure",
+   "Hyperthermia"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "oncology-emergencies-fever-with-anc-500-on-chemo",
+  "topic": "Oncology/TLS",
+  "subtopic": "Oncology emergencies",
+  "front": "Fever with ANC <500 on chemo?",
+  "back": "Blood cultures and empiric antipseudomonal beta-lactam within 60 min",
+  "why": "Delays in febrile neutropenia raise mortality.",
+  "distractors": [
+   "Oral amoxicillin",
+   "Wait for culture",
+   "Vancomycin alone"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "tanner-first-sign-of-puberty-in-girls",
+  "topic": "Adolescent medicine",
+  "subtopic": "Tanner",
+  "front": "First sign of puberty in girls?",
+  "back": "Breast budding (thelarche, Tanner 2)",
+  "why": "Menarche follows about 2–2.5 years later, around SMR 4.",
+  "distractors": [
+   "Menarche",
+   "Pubic hair",
+   "Growth spurt end"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "tanner-first-sign-of-puberty-in-boys",
+  "topic": "Adolescent medicine",
+  "subtopic": "Tanner",
+  "front": "First sign of puberty in boys?",
+  "back": "Testicular enlargement (≥4 mL / ≥2.5 cm)",
+  "why": "Peak height velocity is later in boys (SMR 3–4).",
+  "distractors": [
+   "Pubic hair",
+   "Voice change",
+   "Axillary hair"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "tanner-peak-height-velocity-in-girls-occurs-at",
+  "topic": "Adolescent medicine",
+  "subtopic": "Tanner",
+  "front": "Peak height velocity in girls occurs at?",
+  "back": "SMR 2–3, before menarche",
+  "why": "Growth slows after menarche.",
+  "distractors": [
+   "After menarche",
+   "SMR 5",
+   "At age 16"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "puberty-precocious-puberty-age-cutoffs",
+  "topic": "Adolescent medicine",
+  "subtopic": "Puberty",
+  "front": "Precocious puberty age cutoffs?",
+  "back": "Girls <8 y, boys <9 y",
+  "why": "Bone age and LH help distinguish central from peripheral causes.",
+  "distractors": [
+   "Girls <10, boys <11",
+   "Girls <6, boys <7",
+   "Girls <9, boys <8"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "puberty-delayed-puberty-definition",
+  "topic": "Adolescent medicine",
+  "subtopic": "Puberty",
+  "front": "Delayed puberty definition?",
+  "back": "No breast by 13 (girls) or testes <4 mL by 14 (boys)",
+  "why": "Constitutional delay is the most common cause, especially in boys.",
+  "distractors": [
+   "No menarche by 13",
+   "No pubic hair by 11",
+   "Height <5th percentile"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "turner-short-girl-no-breast-development-at-14-high-fsh-next",
+  "topic": "Adolescent medicine",
+  "subtopic": "Turner",
+  "front": "Short girl, no breast development at 14, high FSH: next test?",
+  "back": "Karyotype",
+  "why": "Hypergonadotropic hypogonadism suggests Turner (45,X).",
+  "distractors": [
+   "Brain MRI",
+   "Pelvic US only",
+   "Bone age only"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "turner-cardiac-lesions-in-turner-syndrome",
+  "topic": "Adolescent medicine",
+  "subtopic": "Turner",
+  "front": "Cardiac lesions in Turner syndrome?",
+  "back": "Bicuspid aortic valve, coarctation; aortic dilation risk",
+  "why": "All patients need an echo or MRI at diagnosis.",
+  "distractors": [
+   "Tetralogy",
+   "AV canal",
+   "Ebstein"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "turner-renal-anomaly-in-turner",
+  "topic": "Adolescent medicine",
+  "subtopic": "Turner",
+  "front": "Renal anomaly in Turner?",
+  "back": "Horseshoe kidney",
+  "why": "A renal US is part of baseline screening.",
+  "distractors": [
+   "Polycystic kidneys",
+   "Renal agenesis bilateral",
+   "Wilms tumor"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "turner-growth-treatment-in-turner",
+  "topic": "Adolescent medicine",
+  "subtopic": "Turner",
+  "front": "Growth treatment in Turner?",
+  "back": "Growth hormone early; estrogen for puberty ~11–12 y",
+  "why": "Low-dose estrogen is titrated to mimic normal puberty.",
+  "distractors": [
+   "Testosterone",
+   "Oxandrolone alone in infancy",
+   "No therapy needed"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "confidentiality-exceptions-to-adolescent-confidentiality",
+  "topic": "Adolescent medicine",
+  "subtopic": "Confidentiality",
+  "front": "Exceptions to adolescent confidentiality?",
+  "back": "Risk of harm to self/others, abuse",
+  "why": "Discuss limits of confidentiality at the start of the visit.",
+  "distractors": [
+   "Any STI",
+   "Contraception request",
+   "Parent asks directly"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "headss-headss-stands-for",
+  "topic": "Adolescent medicine",
+  "subtopic": "HEADSS",
+  "front": "HEADSS stands for?",
+  "back": "Home, Education/Employment, Activities, Drugs, Sexuality, Suicide/depression (+Safety)",
+  "why": "Move from less to more sensitive topics.",
+  "distractors": [
+   "Health, Eating, Allergies, Diet, Sleep, Stress",
+   "Heart, Ears, Abdomen, Dermatology, Skin, Stool",
+   "Hygiene, Exercise, Alcohol, Dating, School, Sports"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "contraception-most-effective-reversible-contraception-for-te",
+  "topic": "Adolescent medicine",
+  "subtopic": "Contraception",
+  "front": "Most effective reversible contraception for teens per AAP?",
+  "back": "LARC (implant, IUD)",
+  "why": "AAP and ACOG recommend LARC as first-line.",
+  "distractors": [
+   "Condoms",
+   "Combined pill",
+   "Withdrawal"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "contraception-contraindication-to-estrogen-contraceptives",
+  "topic": "Adolescent medicine",
+  "subtopic": "Contraception",
+  "front": "Contraindication to estrogen contraceptives?",
+  "back": "Migraine with aura",
+  "why": "Stroke risk increases with estrogen.",
+  "distractors": [
+   "Acne",
+   "Dysmenorrhea",
+   "Obesity class I"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "contraception-dmpa-depo-concern-in-teens",
+  "topic": "Adolescent medicine",
+  "subtopic": "Contraception",
+  "front": "DMPA (Depo) concern in teens?",
+  "back": "Reversible bone mineral density loss; weight gain",
+  "why": "Benefits usually outweigh BMD risk; no routine DXA.",
+  "distractors": [
+   "Increased VTE",
+   "Infertility",
+   "Hypertension"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "contraception-most-effective-emergency-contraception",
+  "topic": "Adolescent medicine",
+  "subtopic": "Contraception",
+  "front": "Most effective emergency contraception?",
+  "back": "Copper IUD (within 5 days)",
+  "why": "Ulipristal beats levonorgestrel, especially with higher BMI.",
+  "distractors": [
+   "Combined pill x1",
+   "Doxycycline",
+   "Progesterone injection"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "sti-pid-pid-minimum-diagnostic-criteria",
+  "topic": "Adolescent medicine",
+  "subtopic": "STI/PID",
+  "front": "PID minimum diagnostic criteria?",
+  "back": "Cervical motion, uterine, or adnexal tenderness in a sexually active female",
+  "why": "Treat empirically; the threshold is low.",
+  "distractors": [
+   "Fever >38.3 required",
+   "Positive culture required",
+   "Ultrasound abscess"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "sti-pid-outpatient-pid-regimen-cdc-2021",
+  "topic": "Adolescent medicine",
+  "subtopic": "STI/PID",
+  "front": "Outpatient PID regimen (CDC 2021)?",
+  "back": "Ceftriaxone 500 mg IM + doxycycline 14 d + metronidazole 14 d",
+  "why": "Metronidazole was added in 2021 for anaerobic coverage.",
+  "distractors": [
+   "Azithromycin 1 g once",
+   "Ciprofloxacin 7 d",
+   "Penicillin G"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "sti-pid-uncomplicated-gonorrhea-treatment-150-kg",
+  "topic": "Adolescent medicine",
+  "subtopic": "STI/PID",
+  "front": "Uncomplicated gonorrhea treatment (<150 kg)?",
+  "back": "Ceftriaxone 500 mg IM once",
+  "why": "Add doxycycline if chlamydia is not excluded.",
+  "distractors": [
+   "Ceftriaxone 250 mg + azithromycin",
+   "Cefixime alone",
+   "Ciprofloxacin"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "sti-pid-preferred-chlamydia-treatment-nonpregnant",
+  "topic": "Adolescent medicine",
+  "subtopic": "STI/PID",
+  "front": "Preferred chlamydia treatment (nonpregnant)?",
+  "back": "Doxycycline 100 mg BID x7 d",
+  "why": "Azithromycin is the alternative, for example in pregnancy.",
+  "distractors": [
+   "Ceftriaxone",
+   "Metronidazole",
+   "Penicillin"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "sti-pid-ruq-pain-with-pid",
+  "topic": "Adolescent medicine",
+  "subtopic": "STI/PID",
+  "front": "RUQ pain with PID?",
+  "back": "Fitz-Hugh–Curtis perihepatitis",
+  "why": "Violin-string adhesions of the liver capsule.",
+  "distractors": [
+   "Cholecystitis",
+   "Hepatitis A",
+   "Appendicitis"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "eating-disorders-admission-criteria-in-anorexia",
+  "topic": "Adolescent medicine",
+  "subtopic": "Eating disorders",
+  "front": "Admission criteria in anorexia?",
+  "back": "HR <50 day/<45 night, SBP <90, orthostasis, temp <35.6, electrolyte abnormalities, <75% mBMI, food refusal",
+  "why": "Medical instability requires inpatient stabilization.",
+  "distractors": [
+   "BMI <20 alone",
+   "Amenorrhea alone",
+   "Parental concern only"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "eating-disorders-refeeding-syndrome-hallmark-lab",
+  "topic": "Adolescent medicine",
+  "subtopic": "Eating disorders",
+  "front": "Refeeding syndrome hallmark lab?",
+  "back": "Hypophosphatemia",
+  "why": "Monitor phosphate, K, and Mg closely in the first week.",
+  "distractors": [
+   "Hyperkalemia",
+   "Hypernatremia",
+   "Hypercalcemia"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "eating-disorders-russell-sign-and-parotid-enlargement-sugges",
+  "topic": "Adolescent medicine",
+  "subtopic": "Eating disorders",
+  "front": "Russell sign and parotid enlargement suggest?",
+  "back": "Bulimia nervosa (self-induced vomiting)",
+  "why": "It also causes hypokalemic hypochloremic metabolic alkalosis.",
+  "distractors": [
+   "Anorexia restrictive type",
+   "ARFID",
+   "Binge eating disorder"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "eating-disorders-first-line-outpatient-treatment-for-adolesc",
+  "topic": "Adolescent medicine",
+  "subtopic": "Eating disorders",
+  "front": "First-line outpatient treatment for adolescent anorexia?",
+  "back": "Family-based treatment (Maudsley)",
+  "why": "It has the strongest evidence for teens.",
+  "distractors": [
+   "SSRIs",
+   "Olanzapine alone",
+   "Individual CBT only"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "endocrine-newborn-ambiguous-genitalia-salt-wasting-at-2-week",
+  "topic": "Endocrine/Genetics",
+  "subtopic": "Endocrine",
+  "front": "Newborn ambiguous genitalia, salt wasting at 2 weeks?",
+  "back": "21-hydroxylase deficiency CAH (high 17-OHP)",
+  "why": "Hyponatremia, hyperkalemia, and shock need hydrocortisone and fluids.",
+  "distractors": [
+   "11-beta hydroxylase def",
+   "Androgen insensitivity",
+   "5-alpha reductase def"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "endocrine-dka-fluids-and-insulin-key-point",
+  "topic": "Endocrine/Genetics",
+  "subtopic": "Endocrine",
+  "front": "DKA fluids and insulin key point?",
+  "back": "Insulin 0.05–0.1 U/kg/h without bolus; add K once K <5.5 and voiding",
+  "why": "Rapid shifts risk cerebral edema and hypokalemia.",
+  "distractors": [
+   "Insulin bolus 0.1 U/kg",
+   "Bicarbonate routinely",
+   "Hypotonic fluids fast"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "endocrine-treatment-for-cerebral-edema-in-dka",
+  "topic": "Endocrine/Genetics",
+  "subtopic": "Endocrine",
+  "front": "Treatment for cerebral edema in DKA?",
+  "back": "Mannitol or 3% hypertonic saline; reduce fluid rate",
+  "why": "Headache, bradycardia, or altered mental status should prompt immediate treatment.",
+  "distractors": [
+   "Increase insulin",
+   "Bicarbonate",
+   "Dexamethasone"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "endocrine-congenital-hypothyroidism-treatment",
+  "topic": "Endocrine/Genetics",
+  "subtopic": "Endocrine",
+  "front": "Congenital hypothyroidism treatment?",
+  "back": "Levothyroxine 10–15 mcg/kg/day ASAP",
+  "why": "Early treatment prevents intellectual disability.",
+  "distractors": [
+   "Wait for repeat test at 6 mo",
+   "Liothyronine",
+   "Iodine"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "genetics-down-syndrome-most-common-heart-defect",
+  "topic": "Endocrine/Genetics",
+  "subtopic": "Genetics",
+  "front": "Down syndrome most common heart defect?",
+  "back": "Complete AV canal (AVSD)",
+  "why": "Every infant gets an echo at birth.",
+  "distractors": [
+   "Tetralogy",
+   "Coarctation",
+   "Transposition"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "genetics-annual-screen-in-down-syndrome",
+  "topic": "Endocrine/Genetics",
+  "subtopic": "Genetics",
+  "front": "Annual screen in Down syndrome?",
+  "back": "TSH, CBC/hemoglobin, hearing, vision",
+  "why": "Hypothyroidism and celiac disease are common.",
+  "distractors": [
+   "Annual echo",
+   "Annual brain MRI",
+   "Annual karyotype"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "genetics-tall-male-small-firm-testes-gynecomastia",
+  "topic": "Endocrine/Genetics",
+  "subtopic": "Genetics",
+  "front": "Tall male, small firm testes, gynecomastia?",
+  "back": "Klinefelter (47,XXY)",
+  "why": "Hypergonadotropic hypogonadism; treat with testosterone.",
+  "distractors": [
+   "Marfan",
+   "Fragile X",
+   "Kallmann"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "genetics-macroorchidism-long-face-id-autism-features",
+  "topic": "Endocrine/Genetics",
+  "subtopic": "Genetics",
+  "front": "Macroorchidism, long face, ID, autism features?",
+  "back": "Fragile X (CGG repeat FMR1)",
+  "why": "It is the most common inherited cause of intellectual disability.",
+  "distractors": [
+   "Down syndrome",
+   "Prader-Willi",
+   "Angelman"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "genetics-infant-hypotonia-poor-feeding-then-hyperphagia-obes",
+  "topic": "Endocrine/Genetics",
+  "subtopic": "Genetics",
+  "front": "Infant hypotonia, poor feeding, then hyperphagia/obesity?",
+  "back": "Prader-Willi (paternal 15q11-13 loss)",
+  "why": "Methylation testing is the first-line diagnostic test.",
+  "distractors": [
+   "Angelman",
+   "Beckwith-Wiedemann",
+   "Rett"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "genetics-macroglossia-omphalocele-hemihypertrophy",
+  "topic": "Endocrine/Genetics",
+  "subtopic": "Genetics",
+  "front": "Macroglossia, omphalocele, hemihypertrophy?",
+  "back": "Beckwith-Wiedemann",
+  "why": "Screen for Wilms and hepatoblastoma with US and AFP.",
+  "distractors": [
+   "Turner",
+   "Noonan",
+   "Down"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "genetics-noonan-syndrome-heart-lesion",
+  "topic": "Endocrine/Genetics",
+  "subtopic": "Genetics",
+  "front": "Noonan syndrome heart lesion?",
+  "back": "Pulmonary valve stenosis (dysplastic)",
+  "why": "It also causes HCM; RASopathy, normal karyotype.",
+  "distractors": [
+   "Coarctation",
+   "AVSD",
+   "Ebstein"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "development-age-for-2-word-phrases-50-words",
+  "topic": "General peds",
+  "subtopic": "Development",
+  "front": "Age for 2-word phrases, ~50 words?",
+  "back": "24 months",
+  "why": "Delays should prompt a hearing test and speech evaluation.",
+  "distractors": [
+   "12 months",
+   "18 months",
+   "36 months"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "development-pincer-grasp-emerges-at",
+  "topic": "General peds",
+  "subtopic": "Development",
+  "front": "Pincer grasp emerges at?",
+  "back": "9–10 months",
+  "why": "Fine motor progresses from raking to pincer.",
+  "distractors": [
+   "4 months",
+   "6 months",
+   "15 months"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "development-copies-a-circle-at",
+  "topic": "General peds",
+  "subtopic": "Development",
+  "front": "Copies a circle at?",
+  "back": "3 years",
+  "why": "Cross at 4, square at 4–5, triangle at 5.",
+  "distractors": [
+   "2 years",
+   "4 years",
+   "5 years"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "development-red-flag-at-any-age",
+  "topic": "General peds",
+  "subtopic": "Development",
+  "front": "Red flag at any age?",
+  "back": "Loss of previously acquired skills (regression)",
+  "why": "Evaluate for autism, Rett syndrome, or metabolic disease.",
+  "distractors": [
+   "Late walking at 14 mo",
+   "Left-handedness at 3 y",
+   "Stuttering at 3 y"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "immunizations-mmr-live-vaccine-contraindications",
+  "topic": "General peds",
+  "subtopic": "Immunizations",
+  "front": "MMR live-vaccine contraindications?",
+  "back": "Pregnancy, severe immunodeficiency",
+  "why": "HIV with CD4 ≥15% may receive MMR.",
+  "distractors": [
+   "Egg allergy",
+   "Breastfeeding mother",
+   "Mild URI"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "immunizations-nirsevimab-for-rsv-prevention",
+  "topic": "General peds",
+  "subtopic": "Immunizations",
+  "front": "RSV monoclonal antibody (nirsevimab or clesrovimab) for the first RSV season?",
+  "back": "All infants <8 mo born during or entering their first season, unless the mother had RSVpreF ≥14 d before birth",
+  "why": "One dose of either product, no preference between them. Give within the first week if born in season, ideally before birth-hospital discharge. Ages are chronologic, not corrected.",
+  "distractors": [
+   "Only preterm <29 wk",
+   "Monthly palivizumab for all",
+   "Only CHD infants"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Policy: RSV Prevention in Infants and Children, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-079047",
+  "updated": "2026-10-26"
+ },
+ {
+  "id": "immunizations-rotavirus-vaccine-age-limits",
+  "topic": "General peds",
+  "subtopic": "Immunizations",
+  "front": "Rotavirus vaccine age limits?",
+  "back": "First dose by 14w6d; last by 8 months",
+  "why": "Intussusception risk drives the age limits.",
+  "distractors": [
+   "Any age",
+   "Start at 6 months",
+   "Only at 12 months"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "cardiology-kawasaki-ivig-timing-and-dose",
+  "topic": "General peds",
+  "subtopic": "Cardiology",
+  "front": "Kawasaki: IVIG timing and dose?",
+  "back": "2 g/kg within 10 days of fever + aspirin",
+  "why": "It cuts coronary aneurysm risk from about 25% to about 4%.",
+  "distractors": [
+   "1 g/kg after day 20",
+   "Steroids alone",
+   "Aspirin only"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "cardiology-cyanotic-newborn-egg-on-a-string-x-ray",
+  "topic": "General peds",
+  "subtopic": "Cardiology",
+  "front": "Cyanotic newborn, egg-on-a-string X-ray?",
+  "back": "D-transposition of great arteries",
+  "why": "Start prostaglandin E1 and consider balloon septostomy.",
+  "distractors": [
+   "Tetralogy",
+   "TAPVR",
+   "Truncus"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "cardiology-innocent-still-murmur-features",
+  "topic": "General peds",
+  "subtopic": "Cardiology",
+  "front": "Innocent Still murmur features?",
+  "back": "Vibratory, musical, LLSB, louder supine",
+  "why": "Normal S2 and no symptoms.",
+  "distractors": [
+   "Harsh, holosystolic",
+   "Diastolic",
+   "Louder with standing"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "gi-projectile-nonbilious-vomiting-at-4-weeks-electrolytes",
+  "topic": "General peds",
+  "subtopic": "GI",
+  "front": "Projectile nonbilious vomiting at 4 weeks: electrolytes?",
+  "back": "Hypochloremic hypokalemic metabolic alkalosis",
+  "why": "Pyloric stenosis; correct electrolytes before pyloromyotomy.",
+  "distractors": [
+   "Hyperchloremic acidosis",
+   "Hyperkalemia",
+   "Respiratory alkalosis"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "gi-bilious-emesis-in-a-newborn-immediate-study",
+  "topic": "General peds",
+  "subtopic": "GI",
+  "front": "Bilious emesis in a newborn: immediate study?",
+  "back": "Upper GI series for malrotation/volvulus",
+  "why": "It is a surgical emergency until proven otherwise.",
+  "distractors": [
+   "Abdominal US for pyloric",
+   "Barium enema first",
+   "Observe"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "gi-celiac-screening-test",
+  "topic": "General peds",
+  "subtopic": "GI",
+  "front": "Celiac screening test?",
+  "back": "tTG-IgA with total IgA",
+  "why": "IgA deficiency gives false negatives.",
+  "distractors": [
+   "Stool guaiac",
+   "Anti-gliadin IgG alone",
+   "HLA typing first"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "renal-nephrotic-syndrome-most-common-in-children",
+  "topic": "General peds",
+  "subtopic": "Renal",
+  "front": "Nephrotic syndrome most common in children?",
+  "back": "Minimal change disease",
+  "why": "It responds to steroids; biopsy is not needed initially.",
+  "distractors": [
+   "FSGS",
+   "Membranous",
+   "IgA nephropathy"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "renal-post-strep-gn-complement-pattern",
+  "topic": "General peds",
+  "subtopic": "Renal",
+  "front": "Post-strep GN complement pattern?",
+  "back": "Low C3, normal C4, normalizes in 6–8 weeks",
+  "why": "A persistently low C3 suggests MPGN.",
+  "distractors": [
+   "Low C3 and C4",
+   "Normal C3",
+   "High C3"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "renal-first-febrile-uti-2-24-mo-imaging",
+  "topic": "General peds",
+  "subtopic": "Renal",
+  "front": "First febrile UTI, 2 mo–5 y: imaging?",
+  "back": "Renal/bladder ultrasound; VCUG only if the ultrasound is abnormal or a febrile UTI recurs",
+  "why": "The 2026 AAP guideline uses ultrasound to find structural problems. A routine VCUG after one febrile UTI with a normal ultrasound is not recommended.",
+  "distractors": [
+   "VCUG always",
+   "DMSA always",
+   "CT abdomen"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP CPG: UTI in Children 8 Days–5 Years, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-078565",
+  "updated": "2026-09-28"
+ },
+ {
+  "id": "renal-henoch-sch-nlein-iga-vasculitis-long-term-follow-up",
+  "topic": "General peds",
+  "subtopic": "Renal",
+  "front": "Henoch-Schönlein (IgA vasculitis) long-term follow-up?",
+  "back": "Urinalysis and BP for 6–12 months",
+  "why": "Renal involvement determines prognosis.",
+  "distractors": [
+   "Echo yearly",
+   "Colonoscopy",
+   "Platelet counts"
+  ],
+  "source": "AAP/ABP-aligned"
+ },
+ {
+  "id": "uti-2026-catheter-culture-threshold",
+  "topic": "General peds",
+  "subtopic": "Renal",
+  "front": "Catheter urine culture: colony count that supports UTI (AAP 2026)?",
+  "back": "≥10,000 CFU/mL of one uropathogen, with an abnormal UA",
+  "why": "The 2026 guideline lowered the catheter/suprapubic threshold from 50,000. Clean catch is still ≥100,000.",
+  "distractors": [
+   "≥50,000 CFU/mL",
+   "≥100,000 CFU/mL",
+   "Any growth"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP CPG: UTI in Children 8 Days–5 Years, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-078565",
+  "updated": "2026-09-28"
+ },
+ {
+  "id": "uti-2026-oral-route",
+  "topic": "General peds",
+  "subtopic": "Renal",
+  "front": "Well-appearing 6-month-old with febrile UTI, drinking well: antibiotic route?",
+  "back": "Oral antibiotics",
+  "why": "After 28 days of age, oral beats IV (strong rec). If getting the prescription filled quickly is a problem, one parenteral dose is OK.",
+  "distractors": [
+   "IV until afebrile 24 h",
+   "Daily IM ceftriaxone × 7 days",
+   "Admit for IV × 48 h"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP CPG: UTI in Children 8 Days–5 Years, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-078565",
+  "updated": "2026-09-28"
+ },
+ {
+  "id": "uti-2026-duration-febrile-toddler",
+  "topic": "General peds",
+  "subtopic": "Renal",
+  "front": "Febrile UTI in a 14-month-old with a good response: total course?",
+  "back": "5–7 days",
+  "why": "The 2026 guideline shortens courses. Reserve 7–14 days for infants under 2 mo, GU anomalies, bacteremia or a slow response.",
+  "distractors": [
+   "10–14 days",
+   "3 days",
+   "21 days"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP CPG: UTI in Children 8 Days–5 Years, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-078565",
+  "updated": "2026-09-28"
+ },
+ {
+  "id": "uti-2026-duration-cystitis",
+  "topic": "General peds",
+  "subtopic": "Renal",
+  "front": "Afebrile cystitis in a 3-year-old: course length?",
+  "back": "3–5 days",
+  "why": "For afebrile cystitis at age 2 or older, a short course works.",
+  "distractors": [
+   "10 days",
+   "14 days",
+   "Single dose"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP CPG: UTI in Children 8 Days–5 Years, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-078565",
+  "updated": "2026-09-28"
+ },
+ {
+  "id": "uti-2026-vur-prophylaxis",
+  "topic": "General peds",
+  "subtopic": "Renal",
+  "front": "Grade II VUR, no bladder/bowel dysfunction: daily antibiotic prophylaxis?",
+  "back": "No. Not routine; screen for and treat constipation/BBD",
+  "why": "Low-grade VUR without BBD gains little from prophylaxis. For high-grade VUR it's an option, with urology referral.",
+  "distractors": [
+   "Yes, until VUR resolves",
+   "Yes, for 2 years",
+   "Only in girls"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP CPG: UTI in Children 8 Days–5 Years, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-078565",
+  "updated": "2026-09-28"
+ },
+ {
+  "id": "ccmv-2026-failed-hearing-screen",
+  "topic": "Infectious disease",
+  "subtopic": "Congenital infections",
+  "front": "Well term newborn fails the hearing screen: CMV step?",
+  "back": "CMV PCR (urine or saliva) before 21 days of age",
+  "why": "Hearing-targeted plus expanded testing (AAP 2026). After 21 days you can't separate congenital from postnatal CMV.",
+  "distractors": [
+   "CMV IgM at 2 months",
+   "Repeat ABR at 3 mo, then decide",
+   "Head CT first"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Clinical Report: Care of the Infant With Congenital CMV, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-078595",
+  "updated": "2026-09-21"
+ },
+ {
+  "id": "ccmv-2026-who-else-to-test",
+  "topic": "Infectious disease",
+  "subtopic": "Congenital infections",
+  "front": "Besides a failed hearing screen, name 2 triggers for newborn CMV testing (AAP 2026).",
+  "back": "Any 2: SGA or HC <10th %ile; maternal HIV or CMV in pregnancy; CNS/abdominal imaging findings; unexplained HSM, petechiae, low platelets, high LFTs or direct bilirubin",
+  "why": "This 'expanded' list targets infants most likely to benefit from treatment or close follow-up.",
+  "distractors": [
+   "Maternal GBS colonization",
+   "Breech delivery",
+   "Physiologic jaundice"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Clinical Report: Care of the Infant With Congenital CMV, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-078595",
+  "updated": "2026-09-21"
+ },
+ {
+  "id": "ccmv-2026-valganciclovir",
+  "topic": "Infectious disease",
+  "subtopic": "Congenital infections",
+  "front": "Moderate–severe congenital CMV disease: treatment?",
+  "back": "Oral valganciclovir for 6 months, started as early as possible (within 13 weeks)",
+  "why": "Six months gives better hearing and developmental outcomes than 6 weeks. Monitor the ANC because neutropenia is the main toxicity.",
+  "distractors": [
+   "IV ganciclovir 2 weeks only",
+   "Foscarnet",
+   "Observation only"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Clinical Report: Care of the Infant With Congenital CMV, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-078595",
+  "updated": "2026-09-21"
+ },
+ {
+  "id": "ccmv-2026-isolated-snhl",
+  "topic": "Infectious disease",
+  "subtopic": "Congenital infections",
+  "front": "Congenital CMV with isolated hearing loss, otherwise normal: antiviral?",
+  "back": "May offer a 6-week valganciclovir course (started within 13 weeks) after shared decision-making",
+  "why": "AAP 2026: possible hearing benefit, but it's not automatic. Mild disease is decided case by case with peds ID.",
+  "distractors": [
+   "Always 6 months",
+   "Never treat",
+   "IVIG"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Clinical Report: Care of the Infant With Congenital CMV, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-078595",
+  "updated": "2026-09-21"
+ },
+ {
+  "id": "covid-2026-27-toddler",
+  "topic": "Infectious disease",
+  "subtopic": "Immunizations",
+  "front": "Healthy 12-month-old, AAP 2026–27: COVID-19 vaccine?",
+  "back": "Recommended (all 6–23 months without contraindication)",
+  "why": "AAP recommends it for every child 6–23 mo. Complete the series, or give 1 updated dose if it's already complete.",
+  "distractors": [
+   "Only if high risk",
+   "Not recommended under 2 y",
+   "Only for daycare attendees"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Policy: COVID-19 Vaccines 2026–2027",
+  "url": "https://doi.org/10.1542/peds.2026-079045",
+  "updated": "2026-10-19"
+ },
+ {
+  "id": "covid-2026-27-school-age",
+  "topic": "Infectious disease",
+  "subtopic": "Immunizations",
+  "front": "Healthy 8-year-old, previously vaccinated, AAP 2026–27: COVID-19 vaccine?",
+  "back": "Offer 1 dose if the family wants it",
+  "why": "For 2–18 y, a dose is recommended for high-risk, never-vaccinated, congregate-setting or high-risk-household children. Others can get one if parents choose.",
+  "distractors": [
+   "Contraindicated",
+   "Mandatory 2-dose series",
+   "Only after age 12"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Policy: COVID-19 Vaccines 2026–2027",
+  "url": "https://doi.org/10.1542/peds.2026-079045",
+  "updated": "2026-10-19"
+ },
+ {
+  "id": "rawmilk-2026-pregnancy-listeria",
+  "topic": "Infectious disease",
+  "subtopic": "Foodborne illness",
+  "front": "Pregnant patient drinks raw milk and eats fresh unpasteurized cheese: key fetal risk?",
+  "back": "Listeria: miscarriage, stillbirth, preterm birth, neonatal sepsis/meningitis",
+  "why": "AAP 2026: pasteurized only for pregnancy, breastfeeding parents and all children.",
+  "distractors": [
+   "Rotavirus",
+   "Clostridium botulinum",
+   "Group A strep"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Policy: Unpasteurized (Raw) Milk, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-079036",
+  "updated": "2026-10-05"
+ },
+ {
+  "id": "rawmilk-2026-hus",
+  "topic": "Infectious disease",
+  "subtopic": "Foodborne illness",
+  "front": "Toddler with bloody diarrhea, then pallor and low urine output, after farm raw milk?",
+  "back": "E. coli O157 (STEC) → hemolytic uremic syndrome",
+  "why": "STEC from unpasteurized milk is a classic cause of HUS in young children. Avoid antibiotics in suspected STEC.",
+  "distractors": [
+   "Campylobacter → reactive arthritis",
+   "Salmonella → osteomyelitis",
+   "Norovirus"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Policy: Unpasteurized (Raw) Milk, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-079036",
+  "updated": "2026-10-05"
+ },
+ {
+  "id": "oral-adol-2026-athlete",
+  "topic": "Adolescent medicine",
+  "subtopic": "Oral health",
+  "front": "15-year-old starting lacrosse: oral-health counseling at the well visit?",
+  "back": "Properly fitted mouthguard, fluoride toothpaste twice daily, regular dental visits",
+  "why": "AAP 2026 asks pediatricians to cover oral health in teens. Also ask about vaping, cannabis and sugary drinks.",
+  "distractors": [
+   "No counseling needed if no caries",
+   "Fluoride varnish only under 5",
+   "Refer only if pain"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Clinical Report: Oral Health for Adolescents, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-079040",
+  "updated": "2026-10-19"
+ },
+ {
+  "id": "rsv-2026-second-season-preterm",
+  "topic": "Infectious disease",
+  "subtopic": "Immunizations",
+  "front": "Healthy 14-month-old born at 30 weeks (no chronic lung disease), entering 2nd RSV season. AAP 2026–27?",
+  "back": "Give nirsevimab (born <32 wk now qualifies on its own)",
+  "why": "New for 2026–27: birth before 32 weeks 0 days qualifies for a second-season dose even without oxygen, steroids or diuretics.",
+  "distractors": [
+   "No RSV antibody after the first season",
+   "Clesrovimab second dose",
+   "Only if chronic lung disease needing oxygen"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Policy: RSV Prevention in Infants and Children, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-079047",
+  "updated": "2026-10-26"
+ },
+ {
+  "id": "rsv-2026-second-season-trisomy21",
+  "topic": "Infectious disease",
+  "subtopic": "Immunizations",
+  "front": "10-month-old with Down syndrome, entering 2nd RSV season, got nirsevimab last season. AAP 2026–27?",
+  "back": "Give nirsevimab again for the second season",
+  "why": "2026 added Down syndrome (and other higher-risk chromosomal conditions), hemodynamically significant CHD, anatomic pulmonary abnormalities and neuromuscular disorders to the second-season list. A first-season dose doesn't change that.",
+  "distractors": [
+   "Not needed: already immunized last season",
+   "Give maternal RSV vaccine instead",
+   "Palivizumab monthly"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Policy: RSV Prevention in Infants and Children, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-079047",
+  "updated": "2026-10-26"
+ },
+ {
+  "id": "rsv-2026-product-second-season",
+  "topic": "Infectious disease",
+  "subtopic": "Immunizations",
+  "front": "Which RSV monoclonal antibody can be used for a high-risk child's SECOND RSV season?",
+  "back": "Nirsevimab only",
+  "why": "Nirsevimab and clesrovimab are both fine (single dose, no preference) for infants <8 months in their first season. Only nirsevimab is indicated for 8–19 months.",
+  "distractors": [
+   "Clesrovimab only",
+   "Either product",
+   "Palivizumab"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Policy: RSV Prevention in Infants and Children, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-079047",
+  "updated": "2026-10-26"
+ },
+ {
+  "id": "rsv-2026-maternal-14d",
+  "topic": "Infectious disease",
+  "subtopic": "Immunizations",
+  "front": "Term newborn in November; mother got RSVpreF vaccine 10 days before delivery. RSV antibody?",
+  "back": "Yes: give nirsevimab or clesrovimab (born <14 days after maternal vaccine)",
+  "why": "Maternal vaccination protects only if given at least 14 days before birth. The infant also needs a dose if maternal status is unknown or she wasn't vaccinated this pregnancy.",
+  "distractors": [
+   "No: any maternal dose protects",
+   "Wait until 2 months",
+   "Give a maternal booster"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Policy: RSV Prevention in Infants and Children, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-079047",
+  "updated": "2026-10-26"
+ },
+ {
+  "id": "rsv-2026-prior-infection",
+  "topic": "Infectious disease",
+  "subtopic": "Immunizations",
+  "front": "4-month-old had RSV bronchiolitis in October and is now well. RSV antibody this season?",
+  "back": "Yes: give it once recovered",
+  "why": "Prior RSV, even earlier this season, doesn't replace immunization because reinfection can happen. Wait only until a moderate or severe acute illness improves.",
+  "distractors": [
+   "No: natural immunity is enough",
+   "Only next season",
+   "Only if hospitalized for it"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Policy: RSV Prevention in Infants and Children, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-079047",
+  "updated": "2026-10-26"
+ },
+ {
+  "id": "rsv-2026-repeat-bypass",
+  "topic": "Infectious disease",
+  "subtopic": "Immunizations",
+  "front": "Infant who got nirsevimab in October has cardiopulmonary bypass for CHD repair in December. RSV antibody?",
+  "back": "Repeat dose after surgery",
+  "why": "Bypass, ECMO and plasmapheresis remove antibody. This also applies if protection came from maternal vaccination.",
+  "distractors": [
+   "No repeat: 5-month protection",
+   "Switch to monthly palivizumab",
+   "Delay until next season"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Policy: RSV Prevention in Infants and Children, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-079047",
+  "updated": "2026-10-26"
+ },
+ {
+  "id": "flu-2026-two-doses",
+  "topic": "Infectious disease",
+  "subtopic": "Immunizations",
+  "front": "6-year-old, first-ever influenza vaccine this fall. How many doses (AAP 2026–27)?",
+  "back": "2 doses at least 4 weeks apart",
+  "why": "Children 6 months–8 years need 2 doses if they've had fewer than 2 doses ever before July 1, 2026. The doses can be different products, and a child who turns 9 between doses still needs the second.",
+  "distractors": [
+   "1 dose",
+   "2 doses only if under 2 y",
+   "3 doses"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Policy: Influenza Prevention and Control 2026–2027",
+  "url": "https://doi.org/10.1542/peds.2026-078778",
+  "updated": "2026-10-26"
+ },
+ {
+  "id": "flu-2026-egg-allergy",
+  "topic": "Infectious disease",
+  "subtopic": "Immunizations",
+  "front": "4-year-old with egg anaphylaxis: influenza vaccine?",
+  "back": "Any age-appropriate vaccine, routine setting and observation",
+  "why": "Egg allergy needs no special product or extra precautions beyond what applies to any vaccine. AAP 2026–27 prefers no product over another.",
+  "distractors": [
+   "Avoid influenza vaccine",
+   "Egg-free vaccine only, allergist's office",
+   "Skin test first"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Policy: Influenza Prevention and Control 2026–2027",
+  "url": "https://doi.org/10.1542/peds.2026-078778",
+  "updated": "2026-10-26"
+ },
+ {
+  "id": "flu-2026-laiv",
+  "topic": "Infectious disease",
+  "subtopic": "Immunizations",
+  "front": "3-year-old with wheezing in the past 12 months wants nasal spray flu vaccine. OK?",
+  "back": "No: give an injectable vaccine",
+  "why": "LAIV (healthy, ≥2 y) is avoided under 5 y with recent wheeze or asthma, and in immunocompromise, aspirin therapy, pregnancy and other listed conditions.",
+  "distractors": [
+   "Yes, LAIV is preferred under 5",
+   "Yes, if not wheezing today",
+   "Give LAIV plus oseltamivir"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Policy: Influenza Prevention and Control 2026–2027",
+  "url": "https://doi.org/10.1542/peds.2026-078778",
+  "updated": "2026-10-26"
+ },
+ {
+  "id": "flu-2026-antiviral-highrisk",
+  "topic": "Infectious disease",
+  "subtopic": "Antimicrobial choices",
+  "front": "5-year-old with asthma, influenza symptoms for 4 days, outpatient. Antiviral?",
+  "back": "Start oseltamivir now",
+  "why": "High-risk or hospitalized children get antivirals as soon as possible, no matter how long they've been ill or whether they were vaccinated. For healthy outpatients, treatment is an option.",
+  "distractors": [
+   "No: >48 h of symptoms",
+   "Only if test positive and <48 h",
+   "Amoxicillin instead"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Policy: Influenza Prevention and Control 2026–2027",
+  "url": "https://doi.org/10.1542/peds.2026-078778",
+  "updated": "2026-10-26"
+ },
+ {
+  "id": "flu-2026-baloxavir",
+  "topic": "Infectious disease",
+  "subtopic": "Antimicrobial choices",
+  "front": "Baloxavir for influenza in children: who can get it (AAP 2026–27)?",
+  "back": "Nonhospitalized children ≥5 y, single oral dose (option)",
+  "why": "Oseltamivir remains the drug of choice at any age. A generic baloxavir is approved for 2026–27, but availability may be limited.",
+  "distractors": [
+   "Any age, including infants",
+   "Hospitalized children only",
+   "Chemoprophylaxis under 3 months"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Policy: Influenza Prevention and Control 2026–2027",
+  "url": "https://doi.org/10.1542/peds.2026-078778",
+  "updated": "2026-10-26"
+ },
+ {
+  "id": "flu-2026-chemoprophylaxis",
+  "topic": "Infectious disease",
+  "subtopic": "Antimicrobial choices",
+  "front": "2-month-old exposed to a sibling with influenza: chemoprophylaxis?",
+  "back": "Not generally indicated under 3 months; watch closely, treat early if ill",
+  "why": "AAP 2026–27 spells this out. Prophylaxis is mainly for exposed high-risk children who aren't vaccinated or can't respond to the vaccine.",
+  "distractors": [
+   "Oseltamivir once daily for 10 days",
+   "Baloxavir single dose",
+   "Give influenza vaccine now"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Policy: Influenza Prevention and Control 2026–2027",
+  "url": "https://doi.org/10.1542/peds.2026-078778",
+  "updated": "2026-10-26"
+ },
+ {
+  "id": "flu-2026-febrile-seizure",
+  "topic": "Infectious disease",
+  "subtopic": "Immunizations",
+  "front": "FDA 2026 label update for inactivated influenza vaccine in children 6 months–4 years?",
+  "back": "Small increase in febrile seizures on the day after vaccination",
+  "why": "The excess risk is low, about 1 per 22,600 trivalent doses. Vaccination is still recommended.",
+  "distractors": [
+   "Contraindicated after a febrile seizure",
+   "Guillain-Barré boxed warning",
+   "Give LAIV under 2 instead"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Policy: Influenza Prevention and Control 2026–2027",
+  "url": "https://doi.org/10.1542/peds.2026-078778",
+  "updated": "2026-10-26"
+ },
+ {
+  "id": "cap-2026-effusion-imaging",
+  "topic": "Infectious disease",
+  "subtopic": "Pneumonia",
+  "front": "Chest x-ray shows a moderate parapneumonic effusion. Best next imaging (IDSA/PIDS 2026)?",
+  "back": "Chest ultrasound",
+  "why": "Ultrasound sizes the effusion and shows loculations at the bedside without radiation. Use CT or MRI only if no ultrasound is available, and skip extra imaging for small effusions with mild symptoms.",
+  "distractors": [
+   "Chest CT with contrast",
+   "Chest MRI",
+   "Repeat x-ray in 48 h only"
+  ],
+  "source": "IDSA/PIDS-aligned",
+  "cite": "IDSA/PIDS 2026 Pediatric CAP Guideline (effusion/empyema)",
+  "url": "https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-in-infants-and-children",
+  "updated": "2026-02-24"
+ },
+ {
+  "id": "cap-2026-small-effusion",
+  "topic": "Infectious disease",
+  "subtopic": "Pneumonia",
+  "front": "Small, uncomplicated parapneumonic effusion; child stable on antibiotics. Drain?",
+  "back": "No: observe on antibiotics",
+  "why": "Drain moderate effusions with respiratory distress, large effusions, or pus.",
+  "distractors": [
+   "Chest tube now",
+   "VATS",
+   "Thoracentesis for culture in all"
+  ],
+  "source": "IDSA/PIDS-aligned",
+  "cite": "IDSA/PIDS 2026 Pediatric CAP Guideline (effusion/empyema)",
+  "url": "https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-in-infants-and-children",
+  "updated": "2026-02-24"
+ },
+ {
+  "id": "cap-2026-empyema-first-line",
+  "topic": "Infectious disease",
+  "subtopic": "Pneumonia",
+  "front": "Empyema needing drainage: first-line approach (IDSA/PIDS 2026)?",
+  "back": "Small-bore (≤12 Fr) chest tube + intrapleural tPA alone",
+  "why": "Outcomes match VATS, and it's less invasive and cheaper. Save VATS for extensive loculation or failure. Adding DNase to tPA isn't suggested.",
+  "distractors": [
+   "Primary VATS decortication",
+   "Large-bore (≥14 Fr) tube, no fibrinolytic",
+   "tPA plus DNase routinely"
+  ],
+  "source": "IDSA/PIDS-aligned",
+  "cite": "IDSA/PIDS 2026 Pediatric CAP Guideline (effusion/empyema)",
+  "url": "https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-in-infants-and-children",
+  "updated": "2026-02-24"
+ },
+ {
+  "id": "parental-sud-2026-tox",
+  "topic": "Neonatology",
+  "subtopic": "Substance exposure",
+  "front": "Newborn toxicology testing: AAP 2026 approach?",
+  "back": "Targeted testing only when results will change care, with the parents told why",
+  "why": "No universal testing. Ask parents' permission when possible, explain the results and how they'll be used, and remember a positive test alone isn't proof of abuse or neglect.",
+  "distractors": [
+   "Universal urine drug screen at birth",
+   "Test only with a court order",
+   "Test secretly to avoid bias"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Clinical Report: Children and Families Affected by Parental Substance Use, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-079038",
+  "updated": "2026-10-26"
+ },
+ {
+  "id": "parental-sud-2026-posc",
+  "topic": "Neonatology",
+  "subtopic": "Substance exposure",
+  "front": "Infant with prenatal opioid exposure (mother stable on buprenorphine) ready for discharge. Key step?",
+  "back": "Plan of Safe Care with family supports, follow-up and treatment links",
+  "why": "Federal law (CAPTA) requires a Plan of Safe Care for substance-affected infants. A CPS notification for this isn't automatically a maltreatment report, and breastfeeding is generally encouraged for mothers stable in treatment.",
+  "distractors": [
+   "Report as child abuse and remove infant",
+   "Stop buprenorphine before discharge",
+   "Formula only"
+  ],
+  "source": "AAP/ABP-aligned",
+  "cite": "AAP Clinical Report: Children and Families Affected by Parental Substance Use, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-079038",
+  "updated": "2026-10-26"
+ }
+]

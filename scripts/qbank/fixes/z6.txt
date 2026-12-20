@@ -1,0 +1,58 @@
+7 ¦ 4: Buckle fracture of the radius
+24 ¦ 2: Praise the therapy; encourage repeat treatment
+28 ¦ 1: Antihistamine only, no epinephrine at home
+30 ¦ 3: Give a large first peanut dose without testing
+61 ¦ 2: Sensitivity falls and specificity rises
+79 ¦ 2: One-way ANOVA across groups
+97 ¦ 1: Vitiligo; topical steroid and phototherapy
+101 ¦ 1: Systemic antiviral therapy is required to clear lesions
+106 ¦ 1: No further evaluation; hemangiomas are benign
+145 ¦ 4: Femoral shaft fracture; compartment syndrome
+160 ¦ 2: Neurosurgery consultation before assessment
+167 ¦ 4: Observation, analgesia and close follow-up
+174 ¦ 1: Nasal polyp with chronic blockage
+219 ¦ 1: Lecture the patient on the physician's beliefs
+228 ¦ 2: Oral doxycycline only
+229 ¦ 4: Systemic steroids for 6 months as prevention
+268 ¦ 2: Oral iron only, with no hormones
+269 ¦ 2: Condoms alone for all use
+289 ¦ 3: Advise sleep hygiene only; recheck in 6 months
+302 ¦ 4: Let her sleep in the parents' bed when she calls
+319 ¦ 2: Reassure she will outgrow it; wait
+334 ¦ 1: Advise him to retaliate against the bullies
+352 ¦ 4: Spine radiograph for spina bifida occulta
+393 ¦ 2: Immediate incision in clinic
+399 ¦ 4: At 40 weeks' postmenstrual age, ophthalmology
+405 ¦ 1: Knee MRI as an outpatient next week
+421 ¦ 2: Tibial osteotomy now to straighten the legs
+442 ¦ 2: Only isometric sports, such as weights
+454 ¦ 1: A single well-controlled condition, such as asthma
+467 ¦ 1: Unlimited educational apps; they are educational
+473 ¦ 4: Bipolar disorder, manic episode
+489 ¦ 4: A cost-effectiveness analysis
+512 ¦ 4: Restrict all sports and PE
+518 ¦ 3: Reassure and discharge, no dose review
+580 ¦ 2: Start broad-spectrum antibiotics only; observe
+582 ¦ 1: Cephalexin alone, covering common bite organisms
+605 ¦ 1: Give both vaccines today as scheduled
+619 ¦ 4: An ECG alone suffices to exclude heart disease
+668 ¦ 1: Continue breastfeeding; breast milk jaundice
+671 ¦ 4: Gilbert syndrome, low UGT activity
+719 ¦ 1: Aggressive IV boluses, 20 mL/kg every hour
+740 ¦ 1: Dietary calcium alone; same exposure
+748 ¦ 4: Plasmapheresis for immune complexes
+765 ¦ 3: Bilateral renal vein thrombosis
+768 ¦ 2: Continue PPV for 2 more minutes
+769 ¦ 1: Routine intubation and suctioning before PPV
+783 ¦ 1: Prostaglandin E1 infusion for ductal patency
+789 ¦ 1: Hemophilia A, usually with cord bleeding
+791 ¦ 2: Reassure; only one ear is affected
+802 ¦ 1: A paternal imprinting defect, 15q
+820 ¦ 2: Wait for symptoms before starting the diet
+864 ¦ 1: Give varicella now, as a separate shot
+865 ¦ 1: Give both vaccines today, no delay
+870 ¦ 1: IM immune globulin only, within 6 days
+879 ¦ 2: Tell parents to vaccinate or leave the practice
+884 ¦ 1: Three doses, with the last at 12 months
+911 ¦ 1: Switch to forward-facing at 12 months
+918 ¦ 4: Give an OTC sedative at night

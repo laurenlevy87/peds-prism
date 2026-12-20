@@ -1,0 +1,2 @@
+# Cloudflare Pages redirects (replaces [[redirects]] in netlify.toml). /api/* is served by functions/, not here.
+/welcome / 302

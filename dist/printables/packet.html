@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Packet builder · Printables · Peds Prism</title>
+<link rel="stylesheet" href="/printables/sheet.css?v=6"><link rel="stylesheet" id="pcss" media="print" href="/printables/sheet-print.css?v=2"><link rel="stylesheet" href="/printables/packet.css?v=1">
+<style>@page{@top-left{content:"Peds Prism study packet";font:600 8pt system-ui,sans-serif;color:#444}}</style></head>
+<body style="--c:#6a5cf0">
+<div class="bar no-print"><a class="bk" href="/printables/" onclick="if(document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false}"><span aria-hidden="true">‹</span> Back</a><span class="bbtns"><button type="button" class="pbtn sm pvb" id="pkpv">👁 Preview</button><button type="button" class="pbtn sm" id="pkpr">🖨 Print</button></span></div>
+<div class="pvbar" role="toolbar" aria-label="Print preview"><button type="button" class="pvx" id="pvx">‹ Close preview</button><span>Exactly what will print · Letter, 0.75in margins</span><button type="button" class="pvp" id="pvp">🖨 Print</button></div>
+<main class="sheet">
+<section class="pkb no-print" aria-label="Packet builder">
+ <header class="sh"><div class="brand"><span class="logo" aria-hidden="true">📚</span> Peds Prism · Printables</div><h1>Build a study packet</h1>
+ <p class="meta">Pick whole subjects, or open a subject and pick single topics. Your packet prints as one document with a cover, contents and page numbers.</p></header>
+ <div class="pkall"><button type="button" class="mini" id="pkAll">Select every subject</button><button type="button" class="mini" id="pkNone">Clear all</button><span class="pkcount" id="pkCount" aria-live="polite"></span></div>
+ <div id="pkList" class="pklist"></div>
+ <div class="pkacts"><button type="button" class="pbtn ghost" id="pkpv2">👁 Preview packet</button><button type="button" class="pbtn" id="pkpr2">🖨 Print packet</button><button type="button" class="pbtn ghost" id="pkcopy">🔗 Copy link</button></div>
+</section>
+<div id="pk" class="pk"></div>
+</main>
+<div id="prhint" class="prhint no-print" role="status" hidden>If the print dialog didn’t open, tap <b>Share</b> then <b>Print</b>.</div>
+<script src="/printables/packet.js?v=1"></script>
+</body></html>

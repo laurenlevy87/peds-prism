@@ -1,0 +1,95 @@
+1 ¦ C: Accidental bruising from normal toddler play and falls
+3 ¦ C: Skeletal survey and abuse evaluation, with a CPS report filed
+6 ¦ C: Repeat a limited skeletal survey in about 2 weeks' time
+14 ¦ C: A normal genital exam does not exclude abuse at all
+18 ¦ C: Report medical neglect and involve a care team early
+21 ¦ C: Examine the twin and obtain a skeletal survey, too
+25 ¦ C: Document congenital dermal melanocytosis in the chart
+32 ¦ C: Likely developing tolerance to egg over time, so reintroduce
+34 ¦ C: Maternal elimination of cow's milk protein from her diet
+40 ¦ C: Very low CD19+ B cells with low immunoglobulins, in blood
+48 ¦ C: A benign rash seen with EBV and amoxicillin use
+51 ¦ C: Physiologic nadir as maternal IgG declines by 3 months
+65 ¦ C: Case-control; suited to rare diseases and outcomes
+72 ¦ C: Length-time bias in screening
+73 ¦ C: Confounding by parental smoking in the home
+82 ¦ C: 5 per 1,000 children (0.5%) in the group
+87 ¦ C: A strong inverse linear association exists
+90 ¦ C: Daily emollients plus a low-potency topical steroid for flares of eczema
+99 ¦ C: Treat with a pediculicide; no school exclusion needed
+100 ¦ C: Self-limited infection that may be observed at home
+103 ¦ C: Guttate psoriasis after strep
+107 ¦ C: Start propranolol; refer to ophthalmology and ENT now
+110 ¦ C: Document as dermal melanocytosis; no workup is needed
+114 ¦ C: Erythema multiforme minor, often HSV-triggered here
+152 ¦ C: Hypertonic saline or mannitol; slow the IV fluids
+153 ¦ C: IV magnesium sulfate, as the add-on
+163 ¦ C: Cefdinir or another oral cephalosporin, instead
+172 ¦ C: Emergent removal by an experienced clinician, now
+179 ¦ C: Throat culture to confirm before treating, if negative
+185 ¦ C: Polysomnography before the surgery
+205 ¦ C: Give the transfusion under the emergency exception to consent now
+207 ¦ C: Explain the bleeding risk; re-offer; document the refusal
+222 ¦ C: Keep confidentiality as law permits; support her safety plan
+225 ¦ C: Hypoalbuminemia with reduced oncotic pressure in plasma
+236 ¦ C: Immunization, oral rehydration, better nutrition, hygiene
+245 ¦ C: Physiologic phimosis; avoid forceful retraction of skin
+248 ¦ C: Reassurance; topical estrogen if she is symptomatic
+255 ¦ C: Treat constipation; institute timed voiding schedule
+270 ¦ C: Combined estrogen-containing pills are an option
+273 ¦ C: Annual chlamydia/gonorrhea NAAT; once-only HIV test done
+275 ¦ C: Two doses, 6–12 months apart, if started before 15
+291 ¦ C: Continuous observation; urgent mental health evaluation now
+299 ¦ C: Admission for stabilization and monitored refeeding, with a team
+304 ¦ C: Trauma-focused cognitive behavioral therapy, started now
+305 ¦ C: Screen yearly for depression with a tool like PHQ-A, at visits
+316 ¦ C: Ask directly about suicidal ideation; assess her safety
+324 ¦ C: Reactive attachment disorder, from neglect
+328 ¦ C: CBT with or without an SSRI, in time
+342 ¦ C: Levetiracetam or lamotrigine are options
+350 ¦ C: Urgent brain MRI with and without contrast agent
+356 ¦ C: Spinal muscular atrophy; SMN1 gene mutation (5q)
+360 ¦ C: Eye protection, consider steroids, test for Lyme disease
+382 ¦ C: Urgent ophthalmology referral for suspected retinoblastoma
+383 ¦ C: Amblyopia from anisometropia or strabismus, in a child
+413 ¦ C: Reduce by the supination and elbow flexion maneuver
+425 ¦ C: Anterior cruciate ligament tear; hemarthrosis seen
+426 ¦ C: Physical therapy; quadriceps and hip strengthening first
+435 ¦ C: Bivalve the cast now; orthopedics for fasciotomy review
+444 ¦ C: Osteogenesis imperfecta, a type I collagen defect in bone
+445 ¦ C: Osteochondritis dissecans of the capitellum, with a lesion
+448 ¦ C: Low-dose opioid, a fan and upright positioning for comfort
+452 ¦ C: Truthful, age-appropriate information; involve child life
+476 ¦ C: Non-drug care; treat NAS if needed; safe care plan made
+479 ¦ C: Validate; return to school; CBT-based supports offered
+480 ¦ C: Impaired school, sleep, mood despite cutting back use
+485 ¦ C: Share of eligible patients given a controller medication
+497 ¦ C: Teach-back: the parent explains the plan back to you
+506 ¦ C: Anti-Ro (SSA) antibodies, transplacental
+533 ¦ C: Hydroxocobalamin, a cyanide-binding vitamin B12 form
+551 ¦ C: IV ampicillin or ceftriaxone; chest ultrasound if needed, too
+561 ¦ C: One doxycycline dose within 72 hours of tick removal, if risk
+565 ¦ C: CMV PCR on urine or saliva obtained in the first 3 weeks of life, tested
+566 ¦ C: Pyrimethamine plus sulfadiazine with leucovorin for about 12 months total
+567 ¦ C: High-dose IV acyclovir (60 mg/kg/day divided every 8 hours), started now
+569 ¦ C: Isoniazid window prophylaxis; repeat TST at 8–10 weeks after exposure
+579 ¦ C: Albendazole, repeated in 2 weeks; treat the household too
+601 ¦ C: Repeat the measurement after 1 hour, then decide on the next step
+610 ¦ C: Beta-blocker, avoid QT-prolonging drugs, see cardiology soon
+615 ¦ C: Look for secondary causes: UA, creatinine, renal US, and repeat
+624 ¦ C: Shunt reversal from irreversible pulmonary vascular disease
+640 ¦ C: Pancreatic enzymes with meals; fat-soluble vitamins added
+645 ¦ C: Watchful waiting and reassurance for the family and child
+648 ¦ C: Caffeine citrate, a methylxanthine
+657 ¦ C: Air-contrast enema; surgery if it fails or perforates, urgently
+680 ¦ C: Meckel diverticulum; technetium-99m scan of the abdomen
+725 ¦ C: vWF antigen, ristocetin cofactor, and factor VIII activity
+751 ¦ C: A 20 mL/kg isotonic bolus, repeated until well perfused
+758 ¦ C: Distal renal tubular acidosis (type 1 RTA), with stones
+845 ¦ C: Chronic anterior uveitis; slit-lamp screening exams
+846 ¦ C: Macrophage activation syndrome in systemic JIA, a complication
+871 ¦ C: Give varicella vaccine now, ideally within 3–5 days of exposure
+887 ¦ C: Assess latch and transfer; supplement; follow closely, too
+908 ¦ C: Offer a chilled teething ring or gum massage, as needed
+912 ¦ C: When the belt fits: lap on thighs, shoulder on chest bone
+924 ¦ C: Urgent developmental and neurologic evaluation; check hearing

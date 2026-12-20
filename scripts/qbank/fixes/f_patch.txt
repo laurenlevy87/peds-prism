@@ -1,0 +1,38 @@
+22 ¦ 1: Spank on the hand only, never anywhere else ¦ 2: Spank in private so that others do not see
+2 ¦ C: Evaluate for abuse with skeletal survey and CPS report
+5 ¦ C: Children younger than 2 years
+6 ¦ C: Repeat limited skeletal survey in 2 weeks
+9 ¦ C: Educate parents about crying and coping strategies
+11 ¦ C: Report to CPS and evaluate for abuse
+12 ¦ 2: A confession from the parent or caregiver ¦ 3: A court order authorizing the report ¦ 4: Police confirmation of the injury or incident
+13 ¦ C: Explain the duty to report and stay supportive
+14 ¦ C: A normal genital exam does not exclude abuse
+16 ¦ C: Forensic evidence, emergency contraception and STI prophylaxis ¦ 1: Refer to primary care in two weeks for follow-up of concerns ¦ 2: Offer counseling only, with no examination, testing or prophylaxis ¦ 3: Wait for police to arrive and give consent before examining ¦ 4: Withhold prophylaxis and treatment unless she becomes symptomatic
+17 ¦ C: Connect the family with social work and resources ¦ 2: Ignore the missed visits as a private family matter
+18 ¦ C: Report medical neglect and involve a care team
+19 ¦ C: Consider fabricated illness and consult the abuse team ¦ 1: Order every further test that the caregiver requests ¦ 3: Dismiss the reported symptoms and discharge at once
+20 ¦ C: Safety planning and local IPV resources
+21 ¦ C: Examine the twin and obtain a skeletal survey
+22 ¦ C: Avoid spanking; reinforce positive behavior ¦ 3: Use hitting if the behavior keeps repeating
+23 ¦ C: Interview her alone and screen for trafficking
+24 ¦ C: Acknowledge the practice and educate about its risks ¦ 1: Always report any such practice to CPS immediately ¦ 2: Praise the therapy and encourage repeat treatments at home ¦ 3: Ignore the findings and make no documentation ¦ 4: Remove the child from the home at once for safety
+25 ¦ C: Document congenital dermal melanocytosis
+26 ¦ C: Full autopsy, scene investigation and history review ¦ 1: Assume SIDS without any further evaluation or autopsy ¦ 2: Assign blame to the parents before any investigation ¦ 3: Forgo autopsy to spare the family further distress ¦ 4: Issue a death certificate and close the case
+28 ¦ C: Two auto-injectors and an allergy action plan
+31 ¦ C: ~
+33 ¦ C: Give vaccines routinely without precautions
+38 ¦ C: Avoid live vaccines and refer for transplant ¦ 1: Give MMR early to build immunity before transplant ¦ 4: Start growth hormone for the poor weight gain
+40 ¦ C: Very low CD19+ B cells with low immunoglobulins
+41 ¦ C: Dihydrorhodamine flow cytometry
+44 ¦ C: CH50 hemolytic complement assay ¦ 1: Serum total IgE level and eosinophils ¦ 2: Dihydrorhodamine flow cytometry ¦ 3: CD4 T-cell count by flow cytometry ¦ 4: Tonsil size and lymph node exam
+45 ¦ C: Total IgA with IgG-based tests
+46 ¦ C: C1 esterase inhibitor or a bradykinin antagonist
+47 ¦ C: Direct oral amoxicillin challenge if low risk
+48 ¦ C: A benign rash seen with EBV and amoxicillin ¦ 1: IgE-mediated anaphylaxis to amoxicillin exposure
+50 ¦ C: Serious future reaction risk is low
+51 ¦ 1: Bruton agammaglobulinemia with absent B cells ¦ 2: Severe combined immunodeficiency (SCID) ¦ 3: Common variable immunodeficiency (CVID) ¦ 4: HIV infection acquired at birth
+56 ¦ C: PPV falls and NPV rises; likelihood ratios are unchanged ¦ 1: PPV rises and NPV falls, with unchanged likelihood ratios ¦ 2: Sensitivity and specificity both fall with lower prevalence ¦ 3: The likelihood ratios both fall with lower prevalence
+65 ¦ C: Case-control; suited to rare diseases
+66 ¦ C: Incidence and relative risk
+67 ¦ C: Cross-sectional; prevalence
+68 ¦ C: Random allocation of participants

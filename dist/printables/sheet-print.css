@@ -1,0 +1,61 @@
+/* Peds Prism designed print sheet. Linked with media=print; Print Preview switches it to media=all with body.pv. */
+@page{size:letter;margin:0.75in;
+ @top-right{content:"Peds Prism";font:600 8pt system-ui,sans-serif;color:#444}
+ @bottom-left{content:"© 2026 Peds Prism · Clinician review pending";font:7.5pt system-ui,sans-serif;color:#555}
+ @bottom-right{content:"Page " counter(page) " of " counter(pages);font:600 8pt system-ui,sans-serif;color:#444}}
+html,body{background:#fff!important;color:#000}
+body{font:10pt/1.38 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-print-color-adjust:economy;print-color-adjust:economy}
+.no-print,.toc,.bar,.acts,.prhint,.pvbar{display:none!important}
+.sheet{max-width:100%;margin:0;padding:0}
+.sh{border:0;border-bottom:2.5px solid #000;padding:0 0 6pt;margin:0 0 8pt;text-align:left;background:#fff;box-shadow:none;border-radius:0}
+.sh h1{string-set:sheettitle content();font-size:20pt;line-height:1.1;margin:2pt 0 2pt;color:#000}
+.sh .brand{font-size:8pt;letter-spacing:.08em;text-transform:uppercase;color:#333}
+.sh .meta{font-size:8.5pt;margin:0;color:#333}
+.review{font-size:8pt;background:#fff;border:1px solid #000;color:#000;padding:3pt 6pt;margin:5pt 0 0;border-radius:0}
+h2{font-size:12pt;margin:12pt 0 5pt;padding:2pt 0 2pt 6pt;border:0;border-left:4px solid #000;background:#eee;break-after:avoid;page-break-after:avoid;color:#000}
+h2 span{display:none}
+.kf{columns:2;column-gap:16pt}
+.tp{break-inside:avoid;page-break-inside:avoid;border:0;border-left:2.5px solid #000;padding:2pt 0 2pt 7pt;margin:0 0 8pt;background:#fff;box-shadow:none;border-radius:0}
+.tp h3{font-size:10.5pt;margin:0 0 2pt;color:#000;display:block}.tp .ti{display:none}
+.tp ul{margin:2pt 0 0;padding-left:12pt}.tp li{margin:1pt 0}
+.bl{margin:2pt 0;padding:2pt 5pt;background:#fff;border:1px solid #000;border-radius:0;font-size:9.3pt}
+.bl b{background:none;color:#000;border:1px solid #000;padding:0 3pt;margin-right:4pt;font-size:7.5pt;text-transform:uppercase;letter-spacing:.04em}
+.tw{overflow:visible;box-shadow:none;border-radius:0;background:#fff;margin:0 0 8pt;break-inside:avoid;page-break-inside:avoid}
+table{min-width:0!important;width:100%;border-collapse:collapse;font-size:9pt}
+caption{font-weight:700;text-align:left;font-size:9.5pt;padding:0 0 2pt;caption-side:top}
+th{background:#ddd!important;color:#000}th,td{border:1px solid #777;padding:3pt 5pt;min-width:0;word-break:normal;overflow-wrap:normal;hyphens:none;vertical-align:top}
+tbody tr:nth-child(even) td{background:#f4f4f4}
+tr{break-inside:avoid;page-break-inside:avoid}
+.fig{break-inside:avoid;page-break-inside:avoid;border:1px solid #000;border-radius:0;padding:6pt;margin:0 0 9pt;background:#fff}
+.fig svg{max-height:4.6in}.fig .fb{fill:#fff}
+.fig .figimg{max-height:4.4in;width:auto;max-width:100%;object-fit:contain;margin:0 auto;border-radius:0}
+.fig figcaption{font-size:8.5pt;color:#000;text-align:left;margin-top:4pt}
+.figleg{font-size:8.3pt;columns:2;column-gap:14pt;margin:3pt 0 0;padding-left:12pt}.figleg li{break-inside:avoid}
+.figpearl{font-size:8.3pt;margin:3pt 0 0;padding:3pt 6pt;border-top:1px dashed #000}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10pt}
+.box{break-inside:avoid;page-break-inside:avoid;box-shadow:none;border-radius:0;background:#fff;border:1.5px solid #000;padding:2pt 8pt 6pt}
+.box h2{background:none;border:0;padding:0;margin:4pt 0 2pt}
+.box ul{padding-left:12pt;margin:2pt 0}
+.qs{break-inside:avoid;background:#fff;box-shadow:none}.qs h2{margin-top:10pt}
+.qs ol{padding-left:14pt}.qs li{margin:0 0 8pt}
+.srcs{font-size:8pt;color:#000;border-top:1px solid #000;padding-top:4pt;margin-top:10pt}
+.ans{break-before:page;page-break-before:always;border:0;background:#fff;box-shadow:none}
+.ans ol{padding-left:14pt}.ans li{margin:0 0 6pt}
+.sf{position:static;color:#000;font-size:7.5pt;border-top:1px solid #000;padding-top:4pt;margin-top:12pt;text-align:left}
+a{color:#000;text-decoration:none}
+@media screen{
+/* on-screen Print Preview: a letter-size paper look */
+body.pv{background:#8a8a95!important;padding:72px 0 40px}
+body.pv .pvbar{display:flex!important;position:fixed;top:0;left:0;right:0;z-index:60;gap:10px;align-items:center;justify-content:center;padding:10px max(12px,env(safe-area-inset-left));background:#1c1b29;color:#fff;font:600 15px system-ui,sans-serif}
+body.pv .pvbar button,body.pv .pvbar a{min-height:44px;padding:0 18px;border-radius:999px;border:0;font:700 15px system-ui,sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+body.pv .pvbar .pvp{background:#6a5cf0;color:#fff}body.pv .pvbar .pvx{background:#fff;color:#1c1b29}
+body.pv .pvbar span{opacity:.8;font-weight:500}
+body.pv .sheet{width:min(8.5in,calc(100% - 16px));box-sizing:border-box;margin:0 auto;padding:min(.75in,6vw);background:#fff;box-shadow:0 6px 30px rgba(0,0,0,.35)}
+body.pv .ans{border-top:2px dashed #999;margin-top:24pt;padding-top:12pt}
+body.pv .ans::before{content:"— Page break: answers print on the last page —";display:block;text-align:center;font-size:8pt;color:#777;margin-bottom:8pt}
+}
+@media screen and (max-width:640px){body.pv .kf,body.pv .figleg{columns:1}body.pv .two{grid-template-columns:1fr}body.pv .pvbar span{display:none}}
+
+@media print{html,body,body.pv{background:#fff!important;padding:0!important;margin:0!important;box-shadow:none!important}
+ body.pv .sheet,.sheet{width:auto!important;max-width:none!important;margin:0!important;padding:0!important;box-shadow:none!important;background:#fff!important}
+ .pvbar,.bar,.prhint{display:none!important}body.pv .ans::before{content:none!important}body.pv .ans{border-top:0;margin-top:0;padding-top:0}}

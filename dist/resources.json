@@ -1,0 +1,317 @@
+[
+ {
+  "id": "abp-outline",
+  "name": "ABP General Pediatrics Content Outline",
+  "url": "https://www.abp.org/content/content-outlines-subspecialties",
+  "cost": "Free",
+  "type": "Official",
+  "desc": "The official blueprint of what the exam tests, by domain and percentage.",
+  "search": null
+ },
+ {
+  "id": "abp-exam",
+  "name": "ABP Initial Certification: General Pediatrics",
+  "url": "https://www.abp.org/exams/general-pediatrics-certifying-exam",
+  "cost": "Free",
+  "type": "Official",
+  "desc": "Eligibility, registration dates, fees and exam format from the ABP.",
+  "search": null
+ },
+ {
+  "id": "abp-practice",
+  "name": "ABP 2027 Exam Dates & Fees",
+  "url": "https://www.abp.org/exams/exam-dates-and-fees-general-pediatrics",
+  "cost": "Free",
+  "type": "Official",
+  "desc": "Oct 12-14, 2027 exam; registration Jan 13-Mar 31, 2027 (late to May 13); fees.",
+  "search": null
+ },
+ {
+  "id": "prep",
+  "name": "AAP PREP The Curriculum / PREP Self-Assessment",
+  "url": "https://shop.aap.org/pediatricsinreview-prep/",
+  "cost": "Paid (~$300-400/yr; often via residency)",
+  "type": "Qbank",
+  "desc": "AAP's own board-style question bank with critiques and references.",
+  "search": null
+ },
+ {
+  "id": "pir",
+  "name": "Pediatrics in Review",
+  "url": "https://publications.aap.org/pediatricsinreview",
+  "cost": "Paid (residents discounted)",
+  "type": "Journal",
+  "desc": "AAP review journal that maps to the content outline; many PREP critiques cite it.",
+  "search": "https://publications.aap.org/pediatricsinreview/search-results?q={q}"
+ },
+ {
+  "id": "medstudy",
+  "name": "MedStudy Pediatrics Qbank & Core Curriculum",
+  "url": "https://medstudy.com/pediatrics",
+  "cost": "Paid (~$400-800)",
+  "type": "Qbank / Books / Video",
+  "desc": "Board review books, question bank and video lectures.",
+  "search": null
+ },
+ {
+  "id": "boardvitals",
+  "name": "BoardVitals Pediatrics",
+  "url": "https://www.boardvitals.com/pediatric-board-review",
+  "cost": "Paid (~$200-400)",
+  "type": "Qbank",
+  "desc": "Pediatrics board question bank with timed and tutor modes.",
+  "search": null
+ },
+ {
+  "id": "amboss",
+  "name": "AMBOSS",
+  "url": "https://www.amboss.com/us",
+  "cost": "Paid (subscription)",
+  "type": "Qbank / Library",
+  "desc": "Library plus a pediatric board qbank; library articles are searchable.",
+  "search": "https://next.amboss.com/us/search?q={q}"
+ },
+ {
+  "id": "rosh",
+  "name": "Rosh Review Pediatrics",
+  "url": "https://www.roshreview.com/",
+  "cost": "Paid (~$200-400)",
+  "type": "Qbank",
+  "desc": "Illustrated, explanation-heavy question bank for peds boards.",
+  "search": null
+ },
+ {
+  "id": "lywp",
+  "name": "Laughing Your Way to Passing the Pediatric Boards",
+  "url": "https://laughingyourway.com/",
+  "cost": "Paid (~$100-700)",
+  "type": "Books / Course",
+  "desc": "Humor-and-mnemonic-based books, audio and live courses.",
+  "search": null
+ },
+ {
+  "id": "uptodate",
+  "name": "UpToDate",
+  "url": "https://www.uptodate.com/",
+  "cost": "Paid (usually institutional)",
+  "type": "Reference",
+  "desc": "Point-of-care reference; useful for confirming management.",
+  "search": "https://www.uptodate.com/contents/search?search={q}"
+ },
+ {
+  "id": "redbook",
+  "name": "AAP Red Book Online",
+  "url": "https://publications.aap.org/redbook",
+  "cost": "Paid (often institutional; parts free)",
+  "type": "Guideline",
+  "desc": "Report of the Committee on Infectious Diseases; the ID reference for boards.",
+  "search": "https://publications.aap.org/redbook/search-results?q={q}"
+ },
+ {
+  "id": "aap-cpg",
+  "name": "AAP Clinical Practice Guidelines",
+  "url": "https://publications.aap.org/collection/523/Clinical-Practice-Guidelines",
+  "cost": "Free",
+  "type": "Guideline",
+  "desc": "All current AAP CPGs (bili, UTI, febrile infant, AOM, bronchiolitis, HTN...).",
+  "search": "https://publications.aap.org/pediatrics/search-results?q={q}"
+ },
+ {
+  "id": "brightfutures",
+  "name": "Bright Futures (AAP)",
+  "url": "https://www.aap.org/en/practice-management/bright-futures",
+  "cost": "Free",
+  "type": "Guideline",
+  "desc": "Well-child, screening and anticipatory guidance; periodicity schedule.",
+  "search": null
+ },
+ {
+  "id": "periodicity",
+  "name": "AAP Periodicity Schedule (PDF)",
+  "url": "https://downloads.aap.org/AAP/PDF/periodicity_schedule.pdf",
+  "cost": "Free",
+  "type": "Guideline",
+  "desc": "Screening by age: vision, hearing, lipids, lead, depression, etc.",
+  "search": null
+ },
+ {
+  "id": "cdc-imm",
+  "name": "CDC/ACIP Child & Adolescent Immunization Schedule",
+  "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html",
+  "cost": "Free",
+  "type": "Guideline",
+  "desc": "The current schedule, catch-up and contraindication notes.",
+  "search": null
+ },
+ {
+  "id": "cdc-sti",
+  "name": "CDC STI Treatment Guidelines",
+  "url": "https://www.cdc.gov/std/treatment-guidelines/default.htm",
+  "cost": "Free",
+  "type": "Guideline",
+  "desc": "Adolescent STI diagnosis and treatment.",
+  "search": null
+ },
+ {
+  "id": "cdc-mec",
+  "name": "CDC US Medical Eligibility Criteria for Contraception",
+  "url": "https://www.cdc.gov/contraception/hcp/usmec/index.html",
+  "cost": "Free",
+  "type": "Guideline",
+  "desc": "Contraception eligibility for adolescents.",
+  "search": null
+ },
+ {
+  "id": "nrp",
+  "name": "NRP (AAP Neonatal Resuscitation Program)",
+  "url": "https://www.aap.org/en/learning/neonatal-resuscitation-program/",
+  "cost": "Free info / Paid course",
+  "type": "Guideline",
+  "desc": "Neonatal resuscitation algorithm and course.",
+  "search": null
+ },
+ {
+  "id": "bilitool",
+  "name": "BiliTool (2022 AAP thresholds)",
+  "url": "https://bilitool.org/",
+  "cost": "Free",
+  "type": "Tool",
+  "desc": "Phototherapy/exchange thresholds from the 2022 AAP bili guideline.",
+  "search": null
+ },
+ {
+  "id": "pubmed",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/",
+  "cost": "Free",
+  "type": "Literature",
+  "desc": "Search peer-reviewed literature; filter to reviews/free full text.",
+  "search": "https://pubmed.ncbi.nlm.nih.gov/?term={q}+pediatric&filter=pubt.review&filter=simsearch2.ffrft"
+ },
+ {
+  "id": "statpearls",
+  "name": "StatPearls (NCBI Bookshelf)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK430685/",
+  "cost": "Free",
+  "type": "Review",
+  "desc": "Open-access peer-reviewed topic reviews.",
+  "search": "https://www.ncbi.nlm.nih.gov/books/?term={q}+statpearls"
+ },
+ {
+  "id": "pedscases",
+  "name": "PedsCases (podcasts & cases)",
+  "url": "https://www.pedscases.com/",
+  "cost": "Free",
+  "type": "Podcast",
+  "desc": "Peds podcasts, cases and notes by trainees with faculty review.",
+  "search": "https://www.pedscases.com/search/node?keys={q}"
+ },
+ {
+  "id": "picudoc",
+  "name": "PICU Doc On Call",
+  "url": "https://www.picudoconcall.org/",
+  "cost": "Free",
+  "type": "Podcast",
+  "desc": "Case-based pediatric critical care podcast.",
+  "search": null
+ },
+ {
+  "id": "pemplaybook",
+  "name": "PEM Playbook",
+  "url": "https://pemplaybook.org/",
+  "cost": "Free",
+  "type": "Podcast",
+  "desc": "Pediatric emergency medicine podcast.",
+  "search": null
+ },
+ {
+  "id": "pemcincinnati",
+  "name": "PEM Cincinnati",
+  "url": "https://pemcincinnati.com/",
+  "cost": "Free",
+  "type": "Podcast",
+  "desc": "Pediatric emergency medicine podcast and blog.",
+  "search": null
+ },
+ {
+  "id": "pedsrap",
+  "name": "PedsRAP / Pediatrics on Call (AAP)",
+  "url": "https://www.aap.org/en/news-room/aap-voices/podcasts/",
+  "cost": "Free / Paid",
+  "type": "Podcast",
+  "desc": "AAP podcasts including Pediatrics On Call.",
+  "search": null
+ },
+ {
+  "id": "curbsiders",
+  "name": "The Cribsiders",
+  "url": "https://thecurbsiders.com/cribsiders",
+  "cost": "Free",
+  "type": "Podcast",
+  "desc": "Pediatric medicine podcast with show notes.",
+  "search": null
+ },
+ {
+  "id": "openpeds",
+  "name": "OPEN Pediatrics",
+  "url": "https://www.openpediatrics.org/",
+  "cost": "Free",
+  "type": "Video",
+  "desc": "Boston Children's open video lectures and simulations.",
+  "search": null
+ },
+ {
+  "id": "ninja",
+  "name": "Ninja Nerd (YouTube)",
+  "url": "https://www.youtube.com/@NinjaNerdOfficial",
+  "cost": "Free",
+  "type": "YouTube",
+  "desc": "Whiteboard physiology/mechanism lectures.",
+  "search": "https://www.youtube.com/@NinjaNerdOfficial/search?query={q}"
+ },
+ {
+  "id": "osmosis",
+  "name": "Osmosis (YouTube)",
+  "url": "https://www.youtube.com/@osmosis",
+  "cost": "Free",
+  "type": "YouTube",
+  "desc": "Short illustrated disease explainers.",
+  "search": "https://www.youtube.com/@osmosis/search?query={q}"
+ },
+ {
+  "id": "ytsearch",
+  "name": "YouTube: pediatric board review search",
+  "url": "https://www.youtube.com/results?search_query=pediatric+board+review",
+  "cost": "Free",
+  "type": "YouTube",
+  "desc": "General search for peds board review lectures.",
+  "search": "https://www.youtube.com/results?search_query={q}+pediatric+board+review"
+ },
+ {
+  "id": "pir-quiz",
+  "name": "Pediatrics in Review free quizzes (via PubMed free articles)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Pediatr+Rev%22%5Bjour%5D",
+  "cost": "Mixed",
+  "type": "Free questions",
+  "desc": "Older PIR articles and quizzes indexed on PubMed; some free.",
+  "search": null
+ },
+ {
+  "id": "pedsinreviewcases",
+  "name": "AAP PediaLink",
+  "url": "https://shop.aap.org/pedialink/",
+  "cost": "Paid / Free modules",
+  "type": "Course",
+  "desc": "AAP online learning center including board-prep modules.",
+  "search": null
+ },
+ {
+  "id": "abp-faq",
+  "name": "ABP Examination FAQs",
+  "url": "https://www.abp.org/content/examination-faqs",
+  "cost": "Free",
+  "type": "Official",
+  "desc": "Exam length, question count (~330-350), tutorial and test-day rules.",
+  "search": null
+ }
+]

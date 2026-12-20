@@ -1,0 +1,75 @@
+6 ¦ C: Repeat a limited skeletal survey in about 2 weeks
+9 ¦ C: Educate all parents about infant crying and coping strategies
+35 ¦ C: IV fluid resuscitation plus ondansetron, then monitor
+37 ¦ C: Cross-reactive pollen-food allergy syndrome
+66 ¦ C: Incidence and relative risk from follow-up
+78 ¦ C: Independent two-sample t-test for two means
+91 ¦ C: Start IV acyclovir for suspected eczema herpeticum
+111 ¦ C: A topical retinoid plus topical benzoyl peroxide
+112 ¦ C: Oral isotretinoin through a risk-management program, with monitoring
+122 ¦ C: Lichen sclerosus; topical high-potency steroid
+124 ¦ C: Treat clinically with oral amoxicillin, without waiting
+125 ¦ C: Filaggrin loss-of-function mutation, impairing the skin barrier
+128 ¦ C: Oral cephalexin for the bacterial infection
+155 ¦ C: Needle decompression, then a chest tube placement
+158 ¦ C: Intraosseous access, after a failed peripheral attempt
+187 ¦ C: Laryngomalacia; most resolve by 12–24 months of age
+188 ¦ C: Thyroglossal duct cyst, midline and moving with swallowing
+203 ¦ C: Provide confidential care, and encourage talking to parents
+205 ¦ C: Give the transfusion under the emergency exception to consent
+221 ¦ C: No identifiable images without written parental consent
+223 ¦ C: Oral rehydration solution plus zinc supplementation
+224 ¦ C: Treat in the community with ready-to-use therapeutic food
+233 ¦ C: Very severe disease; give first dose and refer urgently
+238 ¦ C: Analgesia and observation, with supportive care
+251 ¦ C: Posterior urethral valves; a voiding cystourethrogram next
+257 ¦ C: Wilms tumor; imaging and urgent oncology referral
+264 ¦ C: Müllerian agenesis, with a normal 46,XX karyotype
+279 ¦ C: Retained vaginal foreign body; removal with irrigation
+280 ¦ C: Oral metronidazole for the infection
+283 ¦ C: Reassurance; usually resolves within 1–2 years
+285 ¦ C: Ceftriaxone IM; add doxycycline if chlamydia not excluded
+287 ¦ C: Start a stimulant; monitor symptoms and tics closely
+297 ¦ C: A bedwetting alarm with motivational support and a diary
+298 ¦ C: Disimpaction, then daily PEG with scheduled toilet sitting
+307 ¦ C: Adjust dose timing; high-calorie meals; monitor growth closely
+318 ¦ C: Disruptive mood dysregulation disorder, with chronic irritability
+322 ¦ C: Habit reversal training, a behavioral therapy
+323 ¦ C: Reassurance and a safe sleep environment for him
+326 ¦ C: Supportive counseling with monitoring for worsening
+331 ¦ C: Motivational interviewing with brief advice and follow-up
+335 ¦ C: Reassess the diagnosis; optimize the dose first
+347 ¦ C: Early ibuprofen with hydration and rest in a dark room
+362 ¦ C: Tuberous sclerosis complex, with ash-leaf macules
+367 ¦ C: Dexamethasone plus vancomycin and ceftriaxone, started now
+370 ¦ C: Acute disseminated encephalomyelitis, after infection
+371 ¦ C: Overnight polysomnography, then a multiple sleep latency test
+375 ¦ C: Airway, head elevation, and osmotic therapy
+376 ¦ C: A 12-lead ECG for arrhythmia or long QT
+387 ¦ C: Reassurance and nasolacrimal massage; probe later if needed
+390 ¦ C: Oral erythromycin; evaluate for pneumonia
+391 ¦ C: Topical antihistamine/mast cell stabilizer drops, as needed
+396 ¦ C: Topical antibiotic and analgesia; no patching
+397 ¦ C: Immediate copious irrigation for 15–30 min, then examine
+401 ¦ C: Primary congenital glaucoma, with corneal haze
+406 ¦ C: Legg-Calvé-Perthes disease of the femoral head
+407 ¦ C: Urgent aspiration, drainage and IV antibiotics
+408 ¦ C: Rest and NSAIDs, with close outpatient follow-up
+409 ¦ C: Pediatric orthopedics referral for a Pavlik harness
+410 ¦ C: Hip ultrasonography at about 6 weeks of age
+413 ¦ C: Reduce by supination and elbow flexion maneuver
+416 ¦ C: Toddler's fracture; immobilize the leg and follow
+418 ¦ C: MRI of the entire spine, to look for a lesion
+424 ¦ C: Activity modification, ice and quadriceps stretching
+439 ¦ C: Hold clearance pending cardiology evaluation first
+448 ¦ C: Low-dose opioid, a fan and upright positioning
+455 ¦ C: A concise emergency information form from the family
+461 ¦ C: McKinney-Vento Act school transport and enrollment rights
+466 ¦ C: Use a qualified medical interpreter for the visit
+477 ¦ C: Bilingual exposure does not by itself cause delay
+478 ¦ C: Honest, concrete words; keep routines in place
+479 ¦ C: Validate; return to school; CBT-based supports
+483 ¦ C: Exclude only for fever or a listed illness
+484 ¦ C: A Plan-Do-Study-Act (PDSA) cycle of small tests
+490 ¦ C: Fix the system, such as separating look-alike products
+494 ¦ C: The Swiss cheese model of layered system defenses

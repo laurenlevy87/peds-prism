@@ -1,0 +1,68 @@
+1 ¦ C: Accidental bruising from normal toddler play
+3 ¦ C: Skeletal survey and abuse evaluation, plus CPS report
+18 ¦ C: Report medical neglect and involve a care team
+21 ¦ C: Examine the twin; obtain a skeletal survey
+25 ¦ C: Document congenital dermal melanocytosis
+32 ¦ C: Likely developing tolerance to egg
+34 ¦ C: Maternal elimination of cow's milk protein, then recheck
+40 ¦ C: Very low CD19+ B cells with low immunoglobulins
+48 ¦ C: A benign rash seen with EBV and amoxicillin
+51 ¦ C: Physiologic nadir as maternal IgG declines
+65 ¦ C: Case-control; suited to rare diseases
+72 ¦ C: Length-time bias
+73 ¦ C: Confounding by parental smoking
+82 ¦ C: 5 per 1,000 children (0.5%)
+87 ¦ C: A strong inverse linear association
+90 ¦ C: Daily emollients plus a low-potency topical steroid for flares
+100 ¦ C: Self-limited infection that may be observed
+103 ¦ C: Guttate psoriasis
+114 ¦ C: Erythema multiforme minor, often HSV-triggered
+153 ¦ C: IV magnesium sulfate
+163 ¦ C: Cefdinir or another oral cephalosporin
+172 ¦ C: Emergent removal by an experienced clinician
+179 ¦ C: Throat culture to confirm before treating
+185 ¦ C: Polysomnography before surgery
+205 ¦ C: Give the transfusion under the emergency exception to consent
+222 ¦ C: Keep confidentiality as law permits; support safety
+225 ¦ C: Hypoalbuminemia with reduced oncotic pressure
+236 ¦ C: Immunization, oral rehydration, better nutrition, hygiene
+245 ¦ C: Physiologic phimosis; avoid forceful retraction
+248 ¦ C: Reassurance; topical estrogen if symptomatic
+255 ¦ C: Treat constipation; institute timed voiding
+270 ¦ C: Combined estrogen-containing pills
+275 ¦ C: Two doses, 6–12 months apart
+291 ¦ C: Continuous observation; urgent mental health evaluation
+299 ¦ C: Admission for stabilization and monitored refeeding
+304 ¦ C: Trauma-focused cognitive behavioral therapy
+305 ¦ C: Screen yearly for depression with a tool like PHQ-A
+324 ¦ C: Reactive attachment disorder
+328 ¦ C: CBT with or without an SSRI
+342 ¦ C: Levetiracetam or lamotrigine
+356 ¦ C: Spinal muscular atrophy; SMN1 mutation
+360 ¦ C: Eye protection, consider steroids, test for Lyme
+382 ¦ C: Urgent ophthalmology referral for retinoblastoma
+383 ¦ C: Amblyopia from anisometropia or strabismus
+425 ¦ C: Anterior cruciate ligament; hemarthrosis
+444 ¦ C: Osteogenesis imperfecta, a type I collagen defect
+445 ¦ C: Osteochondritis dissecans of the capitellum
+448 ¦ C: Low-dose opioid, a fan and upright positioning
+479 ¦ C: Validate; return to school; CBT-based supports
+485 ¦ C: Share of eligible patients given a controller
+497 ¦ C: Teach-back: the parent explains the plan back
+506 ¦ C: Anti-Ro (SSA) antibodies
+533 ¦ C: Hydroxocobalamin, a cyanide binder
+561 ¦ C: One doxycycline dose within 72 hours of tick removal
+567 ¦ C: High-dose IV acyclovir (60 mg/kg/day divided every 8 hours)
+569 ¦ C: Isoniazid window prophylaxis; repeat TST at 8–10 weeks
+579 ¦ C: Albendazole, repeated in 2 weeks; treat household
+601 ¦ C: Repeat the measurement after 1 hour, then decide
+615 ¦ C: Look for secondary causes: UA, creatinine, renal US
+624 ¦ C: Shunt reversal from irreversible pulmonary disease
+645 ¦ C: Watchful waiting and reassurance for the family
+648 ¦ C: Caffeine citrate
+680 ¦ C: Meckel diverticulum; technetium-99m scan
+725 ¦ C: vWF antigen, ristocetin cofactor, factor VIII
+758 ¦ C: Distal renal tubular acidosis (type 1 RTA)
+846 ¦ C: Macrophage activation syndrome in systemic JIA
+871 ¦ C: Give varicella vaccine now, ideally within 3–5 days
+908 ¦ C: Offer a chilled teething ring or gum massage

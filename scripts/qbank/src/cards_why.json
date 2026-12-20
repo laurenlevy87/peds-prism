@@ -1,0 +1,842 @@
+{
+ "nrp-apneic-newborn-with-hr-70-after-initial-steps-next-step": [
+  "Compressions are only for HR <60 after effective ventilation; at HR 70 ventilation comes first.",
+  "Epinephrine is for HR <60 despite ventilation and compressions, so it is too early.",
+  "Volume is for suspected hypovolemia; here the problem is ventilation."
+ ],
+ "nrp-when-do-you-start-chest-compressions-in-nrp": [
+  "HR <100 at birth is a cue to ventilate, not to compress.",
+  "HR <80 after stimulation still calls for ventilation first.",
+  "Apnea at 1 minute is treated with PPV, not compressions."
+ ],
+ "nrp-compression-to-ventilation-ratio-in-nrp": [
+  "15:2 is a pediatric two-rescuer ratio, not the neonatal one.",
+  "30:2 is the single-rescuer ratio for older patients.",
+  "5:1 is not a neonatal ratio; newborn arrest is mostly respiratory, so ventilation is weighted heavily (3:1)."
+ ],
+ "nrp-oxygen-concentration-when-compressions-begin": [
+  "21% is used for initial ventilation; once compressions start the oxygen goes up.",
+  "30% is an intermediate level that this pathway does not use.",
+  "60% is an intermediate level that this pathway does not use."
+ ],
+ "nrp-recommended-delivery-room-temperature": [
+  "18–20 °C is too cold and promotes heat loss in a wet newborn.",
+  "20–22 °C is still below the recommended range.",
+  "27–29 °C risks overheating; the target is 23–25 °C."
+ ],
+ "nrp-thermal-step-for-an-infant-32-weeks-at-delivery": [
+  "A bath causes large evaporative heat loss in a very small infant.",
+  "Drying and swaddling alone does not protect infants under 32 weeks, who lose heat through thin skin.",
+  "Skin-to-skin in a cold room defeats the aim of preventing heat loss."
+ ],
+ "nrp-initial-fio2-for-resuscitating-a-term-infant": [
+  "100% oxygen exposes a term newborn to unneeded oxidative stress.",
+  "50% is higher than needed for a term infant at the start.",
+  "40% is higher than the 21% starting point for a term infant."
+ ],
+ "nrp-where-do-you-place-the-pulse-oximeter-in-the-delivery-ro": [
+  "The left foot is postductal and can read lower than the blood supplying the brain.",
+  "The right foot is postductal as well.",
+  "The left arm can receive postductal blood depending on the ductus; the right hand is reliably preductal."
+ ],
+ "nrp-epinephrine-indication-in-nrp": [
+  "HR <100 after PPV means the ventilation needs correcting first.",
+  "Meconium alone is not an epinephrine indication.",
+  "Apnea at 1 minute is treated with PPV."
+ ],
+ "nrp-preferred-route-and-dose-for-neonatal-epinephrine": [
+  "ET epinephrine is a less reliable backup, and the dose here is too low for that route.",
+  "IM 0.15 mg is not a neonatal dose.",
+  "0.1 mg/kg IV is five times the usual IV dose and risks hypertension and hemorrhage."
+ ],
+ "nrp-nonvigorous-meconium-stained-infant-routine-tracheal-suc": [
+  "Routine intubation and suction has not been shown to improve outcomes and delays ventilation.",
+  "Suctioning at the perineum before the shoulders is no longer recommended.",
+  "Surfactant has no role before breathing and ventilation are established."
+ ],
+ "hepatitis-b-mother-hbsag-positive-newborn-management": [
+  "Waiting a month leaves the infant unprotected during the highest-risk window.",
+  "HBIG alone gives passive protection but no lasting active immunity.",
+  "Maternal viral load does not change the timing; give both within 12 hours."
+ ],
+ "hepatitis-b-mother-s-hbsag-status-unknown-infant-2-kg": [
+  "Waiting for the result wastes the 12-hour window; give the vaccine now.",
+  "HBIG alone lacks active immunization.",
+  "Giving no prophylaxis risks vertical transmission if the mother is positive."
+ ],
+ "hepatitis-b-when-do-you-test-an-infant-of-an-hbsag-mother-af": [
+  "Testing at birth would mostly detect passive maternal or HBIG antibody and is too early.",
+  "At 2 months the series is not finished and HBIG antibody may still be present.",
+  "At 5 years the test is far too late to confirm infant protection."
+ ],
+ "hepatitis-b-can-an-hbsag-mother-breastfeed": [
+  "Breastfeeding is safe once the infant has received the vaccine and HBIG.",
+  "Delaying until 6 months is not necessary.",
+  "Pumping and pasteurizing is not required."
+ ],
+ "vitamin-k-vitamin-k-prophylaxis-at-birth": [
+  "Oral dosing is less reliable at birth; IM is the standard route.",
+  "5 mg IV is more than needed and carries more risk than a single IM dose.",
+  "Breast milk is low in vitamin K, so breastfed infants especially need prophylaxis."
+ ],
+ "vitamin-k-late-vkdb-classic-presentation": [
+  "Formula contains vitamin K, and day-1 bleeding is the early form.",
+  "Infants of diabetic mothers are not a classic late VKDB group.",
+  "Prolonged TPN with antibiotics can lower vitamin K, but the classic late presentation is the breastfed infant who missed prophylaxis."
+ ],
+ "vitamin-k-early-vkdb-24-h-risk-factor": [
+  "Maternal diabetes is not a cause of early VKDB.",
+  "Maternal hypothyroidism is not linked to early VKDB.",
+  "SSRIs cause neonatal adaptation symptoms, not early VKDB."
+ ],
+ "teratogens-isotretinoin-teratogenicity": [
+  "Ebstein anomaly is the classic lithium exposure finding.",
+  "Isotretinoin does not cause only neural tube defects; it produces a pattern of ear, face, CNS and heart defects.",
+  "Vaginal adenocarcinoma is linked to diethylstilbestrol."
+ ],
+ "teratogens-lithium-in-pregnancy-is-linked-to": [
+  "Tetralogy of Fallot is not the classic lithium defect; Ebstein anomaly is.",
+  "Coarctation is not the classic lithium defect.",
+  "VSD is common in general but is not the lithium association."
+ ],
+ "teratogens-valproate-exposure-causes": [
+  "Ebstein anomaly is linked to lithium.",
+  "Limb reduction defects are classically linked to thalidomide.",
+  "Phocomelia is the classic thalidomide finding."
+ ],
+ "teratogens-warfarin-embryopathy": [
+  "Cleft palate is not the hallmark of warfarin embryopathy.",
+  "Absent radius points to thalidomide or syndromes such as TAR and Fanconi.",
+  "Microtia is part of the isotretinoin pattern."
+ ],
+ "teratogens-ace-inhibitors-in-the-2nd-3rd-trimester": [
+  "Neural tube defects are linked to valproate and carbamazepine.",
+  "Ebstein anomaly is linked to lithium.",
+  "Macrosomia is typical of maternal diabetes, not ACE inhibitors."
+ ],
+ "teratogens-fetal-alcohol-syndrome-facial-triad": [
+  "Upslanting fissures with epicanthal folds describe Down syndrome.",
+  "A long philtrum is the opposite of FAS, and macroglossia points to other conditions.",
+  "FAS has short palpebral fissures; hypertelorism with cleft lip points elsewhere."
+ ],
+ "teratogens-phenytoin-exposure": [
+  "Ebstein anomaly is linked to lithium.",
+  "Caudal regression is linked to maternal diabetes.",
+  "Gray baby syndrome is a chloramphenicol toxicity in newborns."
+ ],
+ "gestational-age-tool-for-gestational-age-exam-at-birth": [
+  "Apgar scores describe condition at birth, not gestational age.",
+  "Growth charts plot size and do not determine maturity.",
+  "The Silverman score rates respiratory distress."
+ ],
+ "gestational-age-sole-creases-over-the-whole-foot-firm-ear-ca": [
+  "At 28 weeks there are few sole creases, thin gelatinous skin and soft ear cartilage.",
+  "At 32 weeks creases are limited and ear cartilage is still soft.",
+  "At 34 weeks creases cover only part of the sole and the cartilage is not yet firm."
+ ],
+ "gestational-age-sga-definition": [
+  "<2500 g defines low birth weight, which does not account for gestational age.",
+  "<3rd percentile is a stricter cut-off; the standard SGA definition is <10th.",
+  "<1500 g defines very low birth weight."
+ ],
+ "jaundice-which-neonatal-jaundice-is-always-pathologic": [
+  "Jaundice at day 3 fits physiologic jaundice.",
+  "A day-4 peak in a breastfed baby is the expected physiologic pattern.",
+  "Clearing by 2 weeks is expected in a term infant."
+ ],
+ "jaundice-direct-conjugated-bilirubin-level-that-is-abnormal": [
+  "A direct level of 0.2 is within the normal range.",
+  ">5 mg/dL is well above the abnormal threshold, so it would miss early cholestasis.",
+  "A small detectable direct bilirubin is normal."
+ ],
+ "jaundice-pale-stools-direct-hyperbilirubinemia-at-4-weeks-ur": [
+  "Breast milk jaundice is unconjugated and stools stay pigmented.",
+  "Gilbert syndrome is a mild unconjugated condition.",
+  "Crigler-Najjar is severe unconjugated hyperbilirubinemia."
+ ],
+ "jaundice-breastfeeding-vs-breast-milk-jaundice": [
+  "Neither is primarily hemolytic.",
+  "Breastfeeding does not need to stop for breast milk jaundice if the infant is thriving.",
+  "Breast milk jaundice is unconjugated."
+ ],
+ "jaundice-aap-2022-guideline-phototherapy-thresholds-are-base": [
+  "Weight alone does not set the threshold; gestational age and hour-specific TSB do.",
+  "Visual assessment is unreliable and is not used for thresholds.",
+  "Total bilirubin is used, not direct alone."
+ ],
+ "infant-of-diabetic-mother-classic-cardiac-lesion-in-an-infan": [
+  "Ebstein anomaly is linked to lithium.",
+  "Coarctation is not the classic IDM lesion.",
+  "Pulmonary stenosis is not the classic IDM lesion."
+ ],
+ "infant-of-diabetic-mother-rare-but-specific-malformation-in": [
+  "Gastroschisis is not associated with maternal diabetes.",
+  "Cleft lip is not the specific IDM malformation.",
+  "Polydactyly is not the specific IDM malformation."
+ ],
+ "infant-of-diabetic-mother-metabolic-issues-in-an-infant-of-a": [
+  "Hyperglycemia and hypercalcemia are the opposite of expected IDM findings.",
+  "IDM have hypoglycemia and hypocalcemia; hyperkalemia alone is not the pattern.",
+  "Hypernatremia and hypokalemia are not the IDM pattern."
+ ],
+ "infant-of-diabetic-mother-small-left-colon-syndrome-presenta": [
+  "Bilious emesis at 2 weeks suggests malrotation or volvulus.",
+  "Bloody stools in a preterm infant suggest NEC.",
+  "Projectile vomiting at 4 weeks suggests pyloric stenosis."
+ ],
+ "aap-2011-aap-2011-glucose-target-for-at-risk-infants-at-0-4": [
+  "≥25 mg/dL is the intervention threshold, not the target.",
+  "≥60 mg/dL is higher than the 0–4 h goal.",
+  "≥70 mg/dL is the goal for older infants, not the first hours of life."
+ ],
+ "aap-2011-0-4-h-asymptomatic-glucose-25-after-first-feed": [
+  "Glucagon is not first line here and newborn glycogen stores are limited.",
+  "Discharge without treatment is unsafe with a persistently low glucose.",
+  "Gel can help but a persistently low glucose needs a recheck and then IV dextrose."
+ ],
+ "aap-2011-4-24-h-glucose-35-after-refeeding": [
+  "Repeating feeds indefinitely delays treatment of a glucose that stays low.",
+  "Oral diazoxide is long-term therapy for hyperinsulinism, not an acute step.",
+  "Glucagon is a temporary measure and works poorly in glycogen-depleted newborns."
+ ],
+ "aap-2011-symptomatic-newborn-with-glucose-40": [
+  "Feeding and rechecking delays treatment of a symptomatic infant.",
+  "Glucose gel is not enough for a symptomatic infant.",
+  "Observation is unsafe when there are symptoms."
+ ],
+ "aap-2011-neonatal-hypoglycemia-dextrose-bolus": [
+  "D50 is too hyperosmolar for neonatal veins.",
+  "D25 at this volume is hyperosmolar and risks rebound hypoglycemia.",
+  "D5W at 10 mL/kg gives too much fluid for too little glucose."
+ ],
+ "aap-2011-who-needs-routine-glucose-screening": [
+  "Healthy term AGA infants do not need routine screening.",
+  "C-section delivery alone is not an indication.",
+  "Jaundice alone is not an indication."
+ ],
+ "hyperinsulinism-clue-to-hyperinsulinism": [
+  "High ketones are expected in other forms of hypoglycemia; hyperinsulinism suppresses them.",
+  "Insulin should be inappropriately detectable, not low.",
+  "Elevated lactate suggests a metabolic or mitochondrial disorder."
+ ],
+ "hyperinsulinism-first-line-drug-for-congenital-hyperinsulini": [
+  "Octreotide is a second-line option.",
+  "Glucagon is a temporary bridge.",
+  "Hydrocortisone treats cortisol deficiency, not hyperinsulinism."
+ ],
+ "hyperinsulinism-diazoxide-side-effects": [
+  "The drug treats hypoglycemia; it does not cause it.",
+  "Bradycardia is not a characteristic effect.",
+  "Hepatitis is not a characteristic effect."
+ ],
+ "hyperinsulinism-diazoxide-unresponsive-hyperinsulinism-e-g-a": [
+  "High-dose steroids do not treat hyperinsulinism.",
+  "Insulin would worsen the hypoglycemia.",
+  "Feeds alone cannot meet the glucose need."
+ ],
+ "congenital-rubella-classic-triad-of-congenital-rubella": [
+  "That combination describes congenital toxoplasmosis.",
+  "Periventricular calcification with microcephaly describes CMV.",
+  "Limb hypoplasia with skin scarring describes congenital varicella."
+ ],
+ "congenital-rubella-blueberry-muffin-rash-cataracts": [
+  "Congenital syphilis has a different rash and no cataracts.",
+  "Toxoplasmosis features chorioretinitis.",
+  "Neonatal lupus gives an annular rash and heart block."
+ ],
+ "congenital-infections-periventricular-calcifications-microce": [
+  "Toxoplasmosis shows diffuse calcifications and hydrocephalus.",
+  "Rubella gives cataracts and heart defects.",
+  "Syphilis shows bone changes, rash and hepatosplenomegaly."
+ ],
+ "congenital-infections-diffuse-intracranial-calcifications-hy": [
+  "CMV calcifications are periventricular.",
+  "Rubella gives cataracts and heart defects.",
+  "HSV causes encephalitis or vesicles."
+ ],
+ "shigella-shigella-can-cause-which-neurologic-complication-in": [
+  "Guillain-Barré is associated with Campylobacter.",
+  "Botulism-like paralysis is caused by Clostridium botulinum.",
+  "Bell palsy is more associated with Lyme disease."
+ ],
+ "shigella-treatment-for-severe-shigellosis": [
+  "Ampicillin is unreliable because Shigella resistance is widespread.",
+  "Antimotility agents such as loperamide are avoided because they can worsen invasive disease.",
+  "Severe shigellosis is treated, to shorten illness and reduce spread."
+ ],
+ "shigella-bloody-diarrhea-then-pallor-oliguria-thrombocytopen": [
+  "ITP causes isolated thrombocytopenia without anemia or kidney injury.",
+  "TTP is rare in children and usually has neurologic features.",
+  "Intussusception causes colicky pain and currant-jelly stool."
+ ],
+ "toxic-shock-staph-tss-criteria-features": [
+  "A vesicular rash with normal blood pressure suggests varicella.",
+  "Petechiae alone do not make TSS.",
+  "Target lesions suggest erythema multiforme."
+ ],
+ "toxic-shock-why-add-clindamycin-in-tss": [
+  "Clindamycin does not target Pseudomonas.",
+  "Clindamycin is bacteriostatic, and its benefit here is toxin suppression.",
+  "Clindamycin raises C. difficile risk."
+ ],
+ "toxic-shock-adjunct-for-severe-streptococcal-tss": [
+  "Steroids are not standard adjunct therapy for streptococcal TSS.",
+  "Plasmapheresis is not standard therapy.",
+  "Rituximab has no role."
+ ],
+ "parvovirus-parvovirus-b19-in-a-child-with-sickle-cell": [
+  "Splenic sequestration has high reticulocytes.",
+  "Acute chest syndrome is a different complication.",
+  "Parvovirus causes a drop in hemoglobin with low reticulocytes, not isolated bilirubin elevation."
+ ],
+ "parvovirus-fetal-parvovirus-infection-risk": [
+  "Cataracts suggest congenital rubella.",
+  "Limb hypoplasia suggests congenital varicella.",
+  "Microcephaly suggests CMV or Zika."
+ ],
+ "parvovirus-child-with-erythema-infectiosum-school-exclusion": [
+  "One week of exclusion is unnecessary.",
+  "Contagiousness is before the rash; by rash time it is over.",
+  "Parvovirus is viral and antibiotics do not apply."
+ ],
+ "endocarditis-osler-nodes-vs-janeway-lesions": [
+  "Janeway lesions are painless, so \"both painful\" is wrong.",
+  "This reverses them: Osler nodes are painful immune lesions, and Janeway lesions are painless embolic ones.",
+  "Both are minor criteria (vascular and immunologic phenomena), not major ones."
+ ],
+ "endocarditis-endocarditis-prophylaxis-indication-for-dental": [
+  "An isolated VSD, repaired or not, does not need prophylaxis unless a high-risk feature is present.",
+  "Mitral valve prolapse with a murmur is not a high-risk condition for endocarditis.",
+  "A bicuspid aortic valve is a common valve variant that does not call for prophylaxis."
+ ],
+ "endocarditis-most-common-organism-in-native-valve-pediatric": [
+  "E. coli is a rare cause of native-valve endocarditis in children.",
+  "Candida is uncommon and occurs mainly with central lines or immunosuppression.",
+  "Enterococcus is a less common cause than viridans streptococci and S. aureus."
+ ],
+ "lyme-erythema-migrans-in-a-6-year-old-treatment": [
+  "Amoxicillin is an alternative, but the course is about 14 days, not 28, and doxycycline is acceptable at any age.",
+  "IV ceftriaxone is saved for neurologic or cardiac Lyme disease, not early localized disease.",
+  "Untreated erythema migrans can disseminate, so treatment is recommended."
+ ],
+ "lyme-asymptomatic-tick-bite-ixodes-attached-36-h": [
+  "A 14-day doxycycline course is far longer than any prophylaxis needed and the attachment was short.",
+  "Serology is often negative in the first weeks and is not used after an asymptomatic bite.",
+  "A 3-week amoxicillin course is not used to prevent Lyme disease."
+ ],
+ "lyme-single-dose-prophylaxis-for-high-risk-tick-bite": [
+  "Amoxicillin is not the studied single-dose prophylaxis.",
+  "A 5-day azithromycin course is not the studied prophylaxis.",
+  "Ceftriaxone IM is not used for prophylaxis."
+ ],
+ "lyme-isolated-lyme-facial-palsy-treatment": [
+  "Isolated facial palsy without meningitis does not need 28 days of IV therapy; oral doxycycline is enough.",
+  "Steroids alone leave the infection untreated and may worsen it.",
+  "Without antibiotics the infection can progress to later disease."
+ ],
+ "lyme-lyme-arthritis-presentation": [
+  "Migratory small-joint pain is more typical of acute rheumatic fever.",
+  "A hot, red joint with a high fever suggests septic arthritis, which is more painful.",
+  "Symmetric small-joint hand arthritis suggests juvenile idiopathic arthritis."
+ ],
+ "cairo-bishop-cairo-bishop-laboratory-tls-thresholds": [
+  "Those thresholds are too low to define laboratory TLS.",
+  "Those values are too high, and calcium in TLS is low, not high.",
+  "An elevated LDH is a marker of burden but not a Cairo-Bishop criterion."
+ ],
+ "cairo-bishop-clinical-tls-lab-tls-plus": [
+  "Fever does not make TLS clinical.",
+  "A rising LDH is a laboratory finding, not a clinical complication.",
+  "Neutropenia is a chemotherapy effect, not a TLS complication."
+ ],
+ "cairo-bishop-who-described-the-pediatric-tls-criteria": [
+  "Sidney Farber is known for pioneering childhood leukemia chemotherapy.",
+  "Bishop was a coauthor, but naming him alone leaves out Cairo, who led the pediatric criteria work.",
+  "Donald Pinkel is known for curative leukemia protocols."
+ ],
+ "tls-risk-highest-risk-tumors-for-tls": [
+  "Wilms tumor is a solid tumor with low TLS risk.",
+  "Osteosarcoma is a solid tumor with low TLS risk.",
+  "Low-grade glioma grows slowly and carries very low TLS risk."
+ ],
+ "tls-risk-burkitt-lymphoma-translocation": [
+  "t(9;22) is the Philadelphia chromosome of CML and some ALL.",
+  "t(12;21) is the ETV6-RUNX1 rearrangement of B-cell ALL.",
+  "t(15;17) is the PML-RARA translocation of acute promyelocytic leukemia."
+ ],
+ "tls-prevention-hyperhydration-for-tls-prevention": [
+  "1 L/m² is too little for hyperhydration, and potassium should be avoided.",
+  "Maintenance fluids with potassium are too little and add potassium to a patient at risk of hyperkalemia.",
+  "D5W with bicarbonate is not the recommended prevention fluid."
+ ],
+ "tls-prevention-urine-alkalinization-in-tls": [
+  "Alkalinization is not recommended, so a target pH >7 is wrong.",
+  "It raises the risk of calcium phosphate precipitation and is not given routinely.",
+  "Acetazolamide is not part of routine TLS care."
+ ],
+ "tls-prevention-allopurinol-mechanism-and-limit": [
+  "Allopurinol blocks uric acid formation and does not degrade uric acid that is already present; that is what rasburicase does.",
+  "Increasing uric acid excretion is a uricosuric effect, which allopurinol is not.",
+  "It does not bind phosphate."
+ ],
+ "tls-prevention-rasburicase-mechanism": [
+  "Xanthine oxidase inhibition is the mechanism of allopurinol.",
+  "A uricosuric increases excretion; rasburicase breaks uric acid down.",
+  "Phosphate binders such as sevelamer are a separate drug class."
+ ],
+ "tls-prevention-must-check-before-rasburicase": [
+  "TPMT is tested before thiopurines.",
+  "HLA-B*5801 is tested for allopurinol hypersensitivity risk.",
+  "Haptoglobin is not the safety test; G6PD deficiency is the concern because of hemolysis and methemoglobinemia."
+ ],
+ "tls-labs-uric-acid-sample-handling-after-rasburicase": [
+  "Uric acid keeps degrading in a warm sample, giving a falsely low result.",
+  "Warming the tube speeds that degradation.",
+  "Freezing for 24 h is too slow; the sample is analyzed within hours."
+ ],
+ "tls-labs-asymptomatic-hypocalcemia-with-high-phosphate-in-tl": [
+  "Calcium given with a high phosphate can precipitate in tissues, so it is withheld unless symptomatic.",
+  "Calcium chloride gives the same precipitation risk.",
+  "High-dose oral calcium raises the calcium-phosphate product as well."
+ ],
+ "tls-labs-symptomatic-hypocalcemia-tetany-arrhythmia-in-tls": [
+  "Withholding calcium is unsafe once tetany or arrhythmia are present.",
+  "Bicarbonate lowers ionized calcium and can worsen tetany.",
+  "Phosphate would lower calcium further."
+ ],
+ "tls-labs-indications-for-dialysis-in-tls": [
+  "A uric acid above 8 is usually managed with rasburicase, not dialysis.",
+  "A calcium of 7.2 without symptoms does not need dialysis.",
+  "Prophylactic dialysis is not given for risk alone."
+ ],
+ "oncology-emergencies-anterior-mediastinal-mass-sedation-risk": [
+  "There is a risk, because the mass can compress the airway and heart.",
+  "Seizure is not the main danger.",
+  "Hyperthermia is not the main danger; malignant hyperthermia is unrelated to this risk."
+ ],
+ "oncology-emergencies-fever-with-anc-500-on-chemo": [
+  "Oral amoxicillin is not adequate for neutropenic fever.",
+  "Waiting for cultures delays antibiotics in a patient who can deteriorate quickly.",
+  "Vancomycin alone leaves gram-negative organisms including Pseudomonas untreated."
+ ],
+ "tanner-first-sign-of-puberty-in-girls": [
+  "Menarche occurs about two years after breast budding.",
+  "Pubic hair can be adrenarche and is not the first sign in girls.",
+  "Growth peaks early in puberty, not at the end."
+ ],
+ "tanner-first-sign-of-puberty-in-boys": [
+  "Pubic hair may come from adrenarche and is not the first sign in boys.",
+  "Voice change occurs in mid-to-late puberty.",
+  "Axillary hair appears later."
+ ],
+ "tanner-peak-height-velocity-in-girls-occurs-at": [
+  "After menarche growth has already slowed.",
+  "SMR 5 is late and growth is nearly complete.",
+  "By 16 most girls are past their peak."
+ ],
+ "puberty-precocious-puberty-age-cutoffs": [
+  "Girls <10 and boys <11 would label normal puberty as precocious.",
+  "Girls <6 and boys <7 are too low; the cutoffs are <8 and <9.",
+  "The cutoffs are reversed between the sexes."
+ ],
+ "puberty-delayed-puberty-definition": [
+  "Menarche is a late event and is evaluated by a different cut-off.",
+  "Pubic hair at 11 does not define delay.",
+  "Short stature alone is not delayed puberty."
+ ],
+ "turner-short-girl-no-breast-development-at-14-high-fsh-next": [
+  "Brain MRI is for suspected hypogonadotropic hypogonadism; a high FSH means the ovaries have failed.",
+  "Pelvic ultrasound alone does not identify the cause.",
+  "Bone age alone does not identify the cause."
+ ],
+ "turner-cardiac-lesions-in-turner-syndrome": [
+  "Tetralogy is not the typical Turner lesion.",
+  "AV canal is the typical lesion in Down syndrome.",
+  "Ebstein anomaly is linked to lithium."
+ ],
+ "turner-renal-anomaly-in-turner": [
+  "Polycystic kidneys are not the typical Turner anomaly.",
+  "Bilateral renal agenesis is lethal and is not the Turner finding.",
+  "Wilms tumor is not a Turner association."
+ ],
+ "turner-growth-treatment-in-turner": [
+  "Testosterone is not used in girls with Turner syndrome.",
+  "Oxandrolone alone in infancy is not standard care.",
+  "Turner syndrome has treatable features, so doing nothing is wrong."
+ ],
+ "confidentiality-exceptions-to-adolescent-confidentiality": [
+  "A suspected STI is confidential in most states.",
+  "A contraception request is confidential in most states.",
+  "A parent asking does not override confidentiality unless there is a safety risk."
+ ],
+ "headss-headss-stands-for": [
+  "These are everyday health topics, not the HEADSS domains (Home, Education, Activities, Drugs, Sexuality, Suicide).",
+  "This lists body systems, not a psychosocial interview of the adolescent.",
+  "These are real risk topics but not the HEADSS mnemonic."
+ ],
+ "contraception-most-effective-reversible-contraception-for-te": [
+  "Condoms prevent STIs but are less effective for contraception with typical use.",
+  "Combined pills have a higher failure rate with typical use than LARC.",
+  "Withdrawal has a high typical-use failure rate."
+ ],
+ "contraception-contraindication-to-estrogen-contraceptives": [
+  "Acne is an indication for estrogen contraceptives.",
+  "Dysmenorrhea is an indication for estrogen contraceptives.",
+  "Class I obesity is not a contraindication."
+ ],
+ "contraception-dmpa-depo-concern-in-teens": [
+  "DMPA is not a major cause of venous thromboembolism.",
+  "The effect on fertility is delayed return, not permanent infertility.",
+  "DMPA does not cause hypertension."
+ ],
+ "contraception-most-effective-emergency-contraception": [
+  "A single combined pill is less effective than the copper IUD.",
+  "Doxycycline is not emergency contraception.",
+  "Progesterone injections are not used for emergency contraception."
+ ],
+ "sti-pid-pid-minimum-diagnostic-criteria": [
+  "A fever above 38.3 °C is supportive but not required.",
+  "A positive culture is not required.",
+  "Ultrasound abscess findings are supportive but not required."
+ ],
+ "sti-pid-outpatient-pid-regimen-cdc-2021": [
+  "Azithromycin 1 g once treats chlamydia but not PID.",
+  "Ciprofloxacin is no longer recommended.",
+  "Penicillin G does not cover the likely organisms."
+ ],
+ "sti-pid-uncomplicated-gonorrhea-treatment-150-kg": [
+  "The older 250 mg plus azithromycin regimen is outdated.",
+  "Cefixime alone is less reliable.",
+  "Ciprofloxacin resistance is widespread."
+ ],
+ "sti-pid-preferred-chlamydia-treatment-nonpregnant": [
+  "Ceftriaxone treats gonorrhea.",
+  "Metronidazole treats trichomonas and BV.",
+  "Penicillin is not effective for chlamydia."
+ ],
+ "sti-pid-ruq-pain-with-pid": [
+  "Cholecystitis can cause RUQ pain, but with PID it is perihepatitis.",
+  "Hepatitis A would present with different symptoms and labs.",
+  "Appendicitis causes RLQ pain."
+ ],
+ "eating-disorders-admission-criteria-in-anorexia": [
+  "BMI <20 alone is not a standard admission criterion.",
+  "Amenorrhea alone is not an admission criterion.",
+  "Parental concern alone is not an admission criterion."
+ ],
+ "eating-disorders-refeeding-syndrome-hallmark-lab": [
+  "Hyperkalemia is not the hallmark; the phosphate falls as cells take it up.",
+  "Hypernatremia is not the hallmark.",
+  "Hypercalcemia is not the hallmark."
+ ],
+ "eating-disorders-russell-sign-and-parotid-enlargement-sugges": [
+  "Restrictive anorexia does not involve purging.",
+  "ARFID does not involve self-induced vomiting.",
+  "Binge eating disorder has no compensatory vomiting."
+ ],
+ "eating-disorders-first-line-outpatient-treatment-for-adolesc": [
+  "SSRIs are not first-line for adolescent anorexia.",
+  "Olanzapine alone is not first-line.",
+  "Individual CBT has weaker evidence than family-based treatment in adolescents."
+ ],
+ "endocrine-newborn-ambiguous-genitalia-salt-wasting-at-2-week": [
+  "11-beta hydroxylase deficiency causes hypertension, not salt wasting.",
+  "Androgen insensitivity does not cause virilization.",
+  "5-alpha reductase deficiency does not cause salt wasting."
+ ],
+ "endocrine-dka-fluids-and-insulin-key-point": [
+  "A bolus raises the risk of cerebral edema.",
+  "Bicarbonate is not given routinely.",
+  "Fast hypotonic fluids raise the risk of cerebral edema."
+ ],
+ "endocrine-treatment-for-cerebral-edema-in-dka": [
+  "More insulin does not treat edema.",
+  "Bicarbonate is not a treatment for cerebral edema.",
+  "Dexamethasone is not effective for DKA cerebral edema."
+ ],
+ "endocrine-congenital-hypothyroidism-treatment": [
+  "Waiting for a repeat test delays treatment and risks neurodevelopmental harm.",
+  "Liothyronine is not the treatment for congenital hypothyroidism.",
+  "Iodine is not the treatment unless deficiency is the cause."
+ ],
+ "genetics-down-syndrome-most-common-heart-defect": [
+  "Tetralogy is not the most common lesion in Down syndrome.",
+  "Coarctation is more typical of Turner syndrome.",
+  "Transposition is not the typical Down syndrome lesion."
+ ],
+ "genetics-annual-screen-in-down-syndrome": [
+  "Annual echocardiography is not needed after the initial evaluation.",
+  "Annual brain MRI is not recommended.",
+  "Karyotype is done once."
+ ],
+ "genetics-tall-male-small-firm-testes-gynecomastia": [
+  "Marfan syndrome causes tall stature with arachnodactyly.",
+  "Fragile X causes macroorchidism.",
+  "Kallmann syndrome has anosmia and hypogonadism."
+ ],
+ "genetics-macroorchidism-long-face-id-autism-features": [
+  "Down syndrome brings hypotonia, a flat facial profile and a heart defect, not macroorchidism or a long face.",
+  "Prader-Willi syndrome shows neonatal hypotonia, then hyperphagia and obesity, without macroorchidism.",
+  "Angelman syndrome shows seizures, ataxia and a happy demeanor, without macroorchidism."
+ ],
+ "genetics-infant-hypotonia-poor-feeding-then-hyperphagia-obes": [
+  "Angelman syndrome comes from loss of the maternal 15q11-13 copy and shows seizures, ataxia and absent speech.",
+  "Beckwith-Wiedemann is an overgrowth syndrome with macroglossia, not hypotonia then obesity.",
+  "Rett syndrome shows regression and hand-wringing in girls."
+ ],
+ "genetics-macroglossia-omphalocele-hemihypertrophy": [
+  "Turner syndrome shows short stature, a webbed neck and gonadal dysgenesis, not overgrowth.",
+  "Noonan syndrome shows short stature, a webbed neck and pulmonary stenosis, not overgrowth.",
+  "Down syndrome shows hypotonia and a flat face, not hemihypertrophy or omphalocele."
+ ],
+ "genetics-noonan-syndrome-heart-lesion": [
+  "Coarctation is the classic Turner lesion.",
+  "AVSD is the classic lesion of Down syndrome.",
+  "Ebstein anomaly is linked to maternal lithium."
+ ],
+ "development-age-for-2-word-phrases-50-words": [
+  "At 12 months a child typically has only a few words, so this is too early.",
+  "At 18 months a child usually has about 10–25 words and few two-word phrases.",
+  "At 36 months children speak in sentences; waiting this long would be late."
+ ],
+ "development-pincer-grasp-emerges-at": [
+  "At 4 months infants reach and swipe but do not yet use a pincer grasp.",
+  "At 6 months a raking grasp is expected, not a thumb-index pincer.",
+  "At 15 months a pincer grasp is well established."
+ ],
+ "development-copies-a-circle-at": [
+  "At 2 years most children copy a line, not a circle.",
+  "At 4 years children copy a cross.",
+  "At 5 years children copy a square or triangle."
+ ],
+ "development-red-flag-at-any-age": [
+  "Walking at 14 months is within the normal range.",
+  "Handedness before age 2 can be a concern, but at age 3 it is a normal variation.",
+  "Mild stuttering at 3 years is common and usually resolves."
+ ],
+ "immunizations-mmr-live-vaccine-contraindications": [
+  "Egg allergy is not a contraindication to MMR.",
+  "A breastfeeding mother can safely receive MMR.",
+  "A mild upper respiratory infection is not a reason to delay MMR."
+ ],
+ "immunizations-nirsevimab-for-rsv-prevention": [
+  "Limiting to infants <29 weeks leaves most eligible infants unprotected.",
+  "Monthly palivizumab is not the approach for healthy infants; a single long-acting antibody dose is given.",
+  "Limiting to infants with CHD excludes most infants who should receive it."
+ ],
+ "immunizations-rotavirus-vaccine-age-limits": [
+  "Rotavirus vaccine has strict age limits because of intussusception risk.",
+  "Starting at 6 months is too late.",
+  "Starting at 12 months is far too late."
+ ],
+ "cardiology-kawasaki-ivig-timing-and-dose": [
+  "1 g/kg is too low, and day 20 is far too late to prevent coronary changes.",
+  "Steroids alone do not replace IVIG as the main therapy.",
+  "Aspirin alone does not lower coronary artery risk as much as IVIG."
+ ],
+ "cardiology-cyanotic-newborn-egg-on-a-string-x-ray": [
+  "Tetralogy of Fallot gives a boot-shaped heart.",
+  "TAPVR with obstruction gives a snowman or small heart with congested lungs.",
+  "Truncus arteriosus shows increased pulmonary markings, often with a right aortic arch."
+ ],
+ "cardiology-innocent-still-murmur-features": [
+  "A harsh holosystolic murmur suggests a VSD or other pathologic lesion.",
+  "A diastolic murmur is almost always pathologic.",
+  "Still murmur quiets, not louder, when the child stands."
+ ],
+ "gi-projectile-nonbilious-vomiting-at-4-weeks-electrolytes": [
+  "Hyperchloremic acidosis is the opposite of the pyloric stenosis picture.",
+  "Hyperkalemia is not expected; vomiting causes hypokalemia.",
+  "Respiratory alkalosis is not the primary disturbance; the alkalosis is metabolic."
+ ],
+ "gi-bilious-emesis-in-a-newborn-immediate-study": [
+  "Abdominal ultrasound is the study for pyloric stenosis, which is nonbilious.",
+  "Barium enema is not the first study for bilious vomiting.",
+  "Observation is unsafe because volvulus can cause bowel ischemia."
+ ],
+ "gi-celiac-screening-test": [
+  "Stool guaiac tests for blood, not celiac disease.",
+  "Anti-gliadin IgG alone has poor sensitivity and specificity.",
+  "HLA typing has a high negative predictive value but is not the first test."
+ ],
+ "renal-nephrotic-syndrome-most-common-in-children": [
+  "FSGS is less common than minimal change disease in young children.",
+  "Membranous nephropathy is uncommon in children.",
+  "IgA nephropathy is nephritic, not nephrotic."
+ ],
+ "renal-post-strep-gn-complement-pattern": [
+  "Both C3 and C4 are low in lupus nephritis.",
+  "C3 is low in PSGN, not normal.",
+  "C3 is decreased in PSGN, not high."
+ ],
+ "renal-first-febrile-uti-2-24-mo-imaging": [
+  "VCUG in all children is no longer recommended.",
+  "DMSA is not a routine first imaging.",
+  "CT is not used for first imaging because of radiation and poor specificity."
+ ],
+ "renal-henoch-sch-nlein-iga-vasculitis-long-term-follow-up": [
+  "Echo is for Kawasaki disease.",
+  "Colonoscopy has no role in routine follow-up.",
+  "The concern is renal involvement, not platelet counts."
+ ],
+ "uti-2026-catheter-culture-threshold": [
+  "≥50,000 CFU/mL is the cut-off for suprapubic or higher-threshold samples.",
+  "≥100,000 CFU/mL is the older cut-off for voided samples.",
+  "Any growth is too sensitive and would include contaminants."
+ ],
+ "uti-2026-oral-route": [
+  "IV therapy until afebrile for 24 h is unnecessary for a well-appearing infant who is drinking.",
+  "Daily IM ceftriaxone is no better than oral therapy.",
+  "Admission for IV therapy for 48 h is unnecessary."
+ ],
+ "uti-2026-duration-febrile-toddler": [
+  "10–14 days is the older, longer course.",
+  "3 days is too short for a febrile UTI.",
+  "21 days is far longer than needed."
+ ],
+ "uti-2026-duration-cystitis": [
+  "10 days is longer than needed for afebrile cystitis.",
+  "14 days is longer than needed for cystitis.",
+  "A single dose is too short."
+ ],
+ "uti-2026-vur-prophylaxis": [
+  "Prophylaxis until VUR resolves is not routine for low-grade reflux.",
+  "Two years of prophylaxis is not recommended for every case.",
+  "Sex is not the criterion for prophylaxis."
+ ],
+ "ccmv-2026-failed-hearing-screen": [
+  "CMV IgM is unreliable and 2 months is too late for PCR.",
+  "Repeating the ABR delays the testing window of the first 21 days.",
+  "Head CT is not the first step."
+ ],
+ "ccmv-2026-who-else-to-test": [
+  "Maternal GBS colonization is not a CMV risk factor.",
+  "Breech delivery is not a CMV risk factor.",
+  "Physiologic jaundice is not a trigger; direct hyperbilirubinemia would be."
+ ],
+ "ccmv-2026-valganciclovir": [
+  "IV ganciclovir for 2 weeks is not the current oral 6-month regimen.",
+  "Foscarnet is not first-line for congenital CMV.",
+  "Observation alone is not recommended for moderate to severe disease."
+ ],
+ "ccmv-2026-isolated-snhl": [
+  "A 6-month course is for moderate to severe disease, not isolated hearing loss.",
+  "Never treating ignores the option of a shorter course after shared decision-making.",
+  "IVIG has no role in congenital CMV."
+ ],
+ "covid-2026-27-toddler": [
+  "Restricting it to high-risk children is not the current recommendation for 6–23 months.",
+  "The recommendation includes children under 2.",
+  "Daycare attendance is not the criterion."
+ ],
+ "covid-2026-27-school-age": [
+  "It is not contraindicated in a healthy 8-year-old.",
+  "A mandatory 2-dose series is not required.",
+  "It is not limited to age 12 and older."
+ ],
+ "rawmilk-2026-pregnancy-listeria": [
+  "Rotavirus is not linked to raw milk in pregnancy.",
+  "Botulism is not a fetal risk in this setting.",
+  "Group A strep is not the classic risk."
+ ],
+ "rawmilk-2026-hus": [
+  "Campylobacter causes reactive arthritis, not HUS.",
+  "Salmonella can cause osteomyelitis in sickle cell disease, not this picture.",
+  "Norovirus causes watery diarrhea, not HUS."
+ ],
+ "oral-adol-2026-athlete": [
+  "Counseling is still advised even without caries.",
+  "Fluoride varnish is an early-childhood measure, but older children still need fluoride toothpaste and a mouthguard.",
+  "Prevention is advised even without pain."
+ ],
+ "rsv-2026-second-season-preterm": [
+  "This child qualifies, so \"no antibody\" is wrong.",
+  "Clesrovimab is not recommended for a second season.",
+  "Born at less than 32 weeks, the child qualifies without chronic lung disease."
+ ],
+ "rsv-2026-second-season-trisomy21": [
+  "Protection from the first season does not last into the second.",
+  "The maternal RSV vaccine is for pregnant patients, not infants.",
+  "Monthly palivizumab is not the recommended product."
+ ],
+ "rsv-2026-product-second-season": [
+  "Clesrovimab is not approved for a second season.",
+  "The two products are not interchangeable in this setting.",
+  "Palivizumab is not the preferred product."
+ ],
+ "rsv-2026-maternal-14d": [
+  "A maternal dose less than 14 days before delivery does not protect the infant adequately.",
+  "Waiting leaves the infant unprotected.",
+  "A maternal booster is not recommended."
+ ],
+ "rsv-2026-prior-infection": [
+  "Natural immunity after RSV infection is not complete.",
+  "Waiting until next season leaves protection gaps.",
+  "Hospitalization is not required to qualify."
+ ],
+ "rsv-2026-repeat-bypass": [
+  "Bypass removes antibody, so protection does not last 5 months.",
+  "Palivizumab is not the preferred product here.",
+  "Delaying leaves the infant unprotected."
+ ],
+ "flu-2026-two-doses": [
+  "One dose is not enough for first-time vaccination at that age.",
+  "The 2-dose rule extends beyond age 2 to age 8.",
+  "Three doses are not needed."
+ ],
+ "flu-2026-egg-allergy": [
+  "Egg allergy is not a reason to avoid influenza vaccine.",
+  "An egg-free vaccine is not required.",
+  "Skin testing is not needed."
+ ],
+ "flu-2026-laiv": [
+  "LAIV is not preferred under 5 with recent wheezing.",
+  "A wheezing history matters even if the child is not wheezing today.",
+  "Adding oseltamivir to LAIV is not appropriate."
+ ],
+ "flu-2026-antiviral-highrisk": [
+  "Antivirals can still be started after 48 h in high-risk patients.",
+  "Treatment does not depend on a positive test.",
+  "Amoxicillin does not treat influenza."
+ ],
+ "flu-2026-baloxavir": [
+  "Baloxavir is not for infants.",
+  "It is not limited to hospitalized children.",
+  "It is not used for prophylaxis under 3 months."
+ ],
+ "flu-2026-chemoprophylaxis": [
+  "Prophylaxis is not generally given under 3 months.",
+  "Baloxavir is not for infants.",
+  "Influenza vaccine is not given under 6 months."
+ ],
+ "flu-2026-febrile-seizure": [
+  "A febrile seizure history is not a contraindication.",
+  "There is no boxed warning for Guillain-Barré.",
+  "LAIV is not given under 2 years."
+ ],
+ "cap-2026-effusion-imaging": [
+  "CT with contrast is not the first imaging choice.",
+  "MRI is not the first choice.",
+  "Repeating an x-ray adds little information."
+ ],
+ "cap-2026-small-effusion": [
+  "A chest tube is not needed for a small uncomplicated effusion.",
+  "VATS is not needed for a small effusion.",
+  "Thoracentesis is not needed in all cases."
+ ],
+ "cap-2026-empyema-first-line": [
+  "Primary VATS is not the first-line approach.",
+  "A large-bore tube without a fibrinolytic is not preferred.",
+  "DNase is not routinely added."
+ ],
+ "parental-sud-2026-tox": [
+  "Universal screening is not recommended.",
+  "A court order is not required.",
+  "Secret testing is unethical."
+ ],
+ "parental-sud-2026-posc": [
+  "Reporting and removal is not the default for a mother stable on treatment.",
+  "Stopping buprenorphine is unsafe.",
+  "Formula-only is not indicated."
+ ]
+}

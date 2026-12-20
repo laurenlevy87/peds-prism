@@ -1,0 +1,29 @@
+30 ¦ C: Check peanut IgE or a skin test before introducing peanut ¦ 1: Avoid peanut-containing foods until at least age 3 years ¦ 2: Delay introduction until 12 months without any testing ¦ 3: Give a large first dose of peanut at home without testing ¦ 4: Introduce peanut only once the child reaches school age
+31 ¦ 1: True peanut allergy; avoid all peanuts ¦ 2: Eosinophilic esophagitis from peanut ¦ 3: Contact dermatitis from peanut exposure ¦ 4: Celiac disease with positive peanut tests
+32 ¦ 1: A permanent egg allergy that will persist ¦ 2: Nonallergic egg food intolerance ¦ 3: A false-positive test result ¦ 4: An unrelated drug reaction
+33 ¦ C: Give vaccines routinely with no special precautions ¦ 1: Withhold MMR until the egg allergy resolves ¦ 2: Give vaccines in the hospital setting only ¦ 3: Skip influenza vaccine in every egg-allergic child ¦ 4: Premedicate with oral steroids before vaccines
+34 ¦ 1: Colonoscopy with biopsies right away ¦ 2: Stop breastfeeding abruptly with no plan ¦ 3: Empiric antibiotics for the bloody stools ¦ 4: Urgent surgical consultation for the bleeding
+35 ¦ 1: IM epinephrine alone as the only therapy ¦ 2: Antihistamines alone as the only therapy ¦ 3: Oral rehydration at home and observation ¦ 4: Empiric antibiotics for suspected infection
+36 ¦ 1: Barium swallow only to look for rings ¦ 2: Serum total IgE to confirm the diagnosis ¦ 3: Esophageal manometry to confirm the diagnosis ¦ 4: PPI trial without any biopsy
+37 ¦ C: Cross-reactive pollen-food allergy ¦ 1: Celiac disease from gluten exposure ¦ 2: Eosinophilic esophagitis from apples ¦ 3: True apple IgE-mediated anaphylaxis ¦ 4: Gastroesophageal reflux after eating
+38 ¦ C: Avoid live vaccines and urgently refer for stem cell transplant evaluation ¦ 1: Give MMR early to build immunity ¦ 2: Observe and reassess at the next visit ¦ 3: Give oral steroids to boost the immune response ¦ 4: Start growth hormone for the poor growth
+39 ¦ 1: Standard karyotype only, as a first test ¦ 2: Sweat chloride testing for cystic fibrosis ¦ 3: MRI of the brain to screen for anomalies ¦ 4: Repeat the newborn screen only
+40 ¦ C: Markedly reduced CD19+ B cells and low immunoglobulins of all classes ¦ 1: Markedly low CD3 T cells with normal B cells ¦ 2: Markedly elevated IgE with eosinophilia ¦ 3: Absent complement C3 with normal immunoglobulins ¦ 4: Normal immunoglobulins and normal B cells
+41 ¦ 1: Quantitative serum IgG level ¦ 2: CD4 T-cell count by flow cytometry ¦ 3: Sweat chloride test for cystic fibrosis ¦ 4: Serum complement C3 level
+42 ¦ C: STAT3 hyper-IgE syndrome ¦ 1: Atopic dermatitis alone ¦ 2: Chronic granulomatous disease ¦ 3: Wiskott-Aldrich syndrome ¦ 4: Selective IgA deficiency
+44 ¦ 1: Serum total IgE level ¦ 2: Dihydrorhodamine flow assay ¦ 3: CD4 T-cell count ¦ 4: Tonsil size on exam
+45 ¦ C: Total IgA with IgG-based tests (deamidated gliadin or tTG IgG) ¦ 1: tTG-IgA alone without a total IgA level ¦ 2: Endomysial IgA antibody alone ¦ 3: Stool test for fecal fat and antigens ¦ 4: No screening is needed in this patient
+46 ¦ C: C1 esterase inhibitor concentrate or a bradykinin antagonist ¦ 1: Antihistamines at standard doses ¦ 2: Intramuscular epinephrine as the only treatment ¦ 3: High-dose oral and IV steroids ¦ 4: Intravenous antibiotics for presumed infection
+47 ¦ C: Refer for a direct oral amoxicillin challenge if low risk ¦ 1: Lifelong avoidance of all penicillins ¦ 2: Skin test everyone with epinephrine on hand ¦ 3: Use vancomycin routinely for all infections ¦ 4: Ignore the label and prescribe freely
+48 ¦ C: A non-allergic rash associated with EBV and amoxicillin ¦ 1: IgE-mediated anaphylaxis to amoxicillin ¦ 2: Stevens-Johnson syndrome from the drug ¦ 3: Measles with the typical exanthem ¦ 4: Scarlet fever from group A strep
+49 ¦ 1: Anaphylaxis with hypotension ¦ 2: Kawasaki disease with fever ¦ 3: Septic arthritis of the joint ¦ 4: Acute viral hepatitis
+50 ¦ C: Risk of a serious future reaction is low ¦ 1: Venom immunotherapy is mandatory ¦ 2: Avoid all outdoor activity for life ¦ 3: Daily oral steroids during summer ¦ 4: Give epinephrine now for this reaction
+51 ¦ C: Physiologic nadir as maternal IgG declines ¦ 1: Bruton agammaglobulinemia ¦ 2: Severe combined immunodeficiency ¦ 3: Common variable immunodeficiency ¦ 4: HIV infection acquired at birth
+52 ¦ C: Avoid live vaccines in severe T-cell defects ¦ 1: Give MMR at the routine age ¦ 2: Give varicella vaccine as scheduled ¦ 3: Give oral polio vaccine as planned ¦ 4: Withhold every vaccine, including inactivated
+56 ¦ C: PPV falls markedly and NPV rises, with unchanged likelihood ratios ¦ 1: PPV rises and NPV falls, with unchanged LRs ¦ 2: Sensitivity and specificity both fall ¦ 3: The likelihood ratios both fall ¦ 4: PPV and NPV are both unchanged
+60 ¦ C: High sensitivity, so few affected children are missed ¦ 1: High specificity, so few healthy children are flagged ¦ 3: Low cost and ease of use only ¦ 4: A high negative likelihood ratio
+61 ¦ 1: Both sensitivity and specificity increase ¦ 3: Both sensitivity and specificity decrease ¦ 4: Neither sensitivity nor specificity changes
+65 ¦ C: Case-control; efficient for rare diseases ¦ 1: Cohort; efficient for rare outcomes
+66 ¦ C: Incidence and relative risk of asthma ¦ 1: Prevalence odds ratio of asthma only ¦ 2: Randomization of the exposure groups ¦ 4: An odds ratio of asthma only
+67 ¦ C: Cross-sectional study; prevalence ¦ 1: Cohort study; incidence ¦ 2: Case-control study; odds ratio ¦ 3: Randomized trial; efficacy ¦ 4: Meta-analysis; pooled effect
+68 ¦ 1: A large sample size alone ¦ 2: Use of a placebo comparator ¦ 3: Intention-to-treat analysis ¦ 4: Matching controls on age and sex

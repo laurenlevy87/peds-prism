@@ -1,0 +1,11 @@
+/* v71: tutor answer area gets its own scrollbar; mode selector + ask box stay put */
+.v-tutor .tpane{position:sticky;top:var(--stTop,60px);align-self:start;height:calc(100dvh - var(--tpTop,200px) - var(--tabH,0px) - 12px);display:flex;flex-direction:column;min-height:360px}
+.v-tutor .tpane>.seglbl,.v-tutor .tpane>#modes,.v-tutor .tpane>form.ask,.v-tutor .tpane>.row,.v-tutor .tpane>:not(#chat){flex:0 0 auto}
+.v-tutor .tpane #modes.segs{position:static}
+.v-tutor .tpane>#chat{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-gutter:stable;padding-right:6px;scroll-padding-top:8px;border-radius:14px}
+.v-tutor .tpane>form.ask{position:static;bottom:auto;margin-top:6px}
+.v-tutor #chat::-webkit-scrollbar{width:10px}.v-tutor #chat::-webkit-scrollbar-thumb{background:#c9c5ee;border-radius:10px;border:2px solid transparent;background-clip:padding-box}
+.v-tutor #chat::-webkit-scrollbar-track{background:transparent}
+.v-tutor #chat{scrollbar-color:#c9c5ee transparent;scrollbar-width:auto}
+@media (max-width:767px){.v-tutor .tpane{min-height:300px}.v-tutor .tpane>.seglbl{display:none}}
+@media print{.v-tutor .tpane{position:static;height:auto}.v-tutor .tpane>#chat{overflow:visible}}

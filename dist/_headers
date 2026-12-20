@@ -1,0 +1,11 @@
+# Cloudflare Pages headers (replaces the [[headers]] blocks in netlify.toml)
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/sw.js
+  Cache-Control: no-cache
+/*.js
+  Cache-Control: no-cache
+/*.css
+  Cache-Control: no-cache

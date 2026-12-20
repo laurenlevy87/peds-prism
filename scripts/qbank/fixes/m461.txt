@@ -1,0 +1,54 @@
+461 ¦ C: McKinney-Vento Act school transport
+468 ¦ C: Infection screen, lead, anemia, development
+469 ¦ C: Counseling, mood screen, school supports
+470 ¦ C: Parenting education, contraception, school help
+471 ¦ C: Store firearms unloaded and locked
+472 ¦ C: Listen; assess safety; involve parents, school
+475 ¦ C: Early childhood programs; WIC and Head Start
+478 ¦ C: Honest, concrete words; keep routines
+479 ¦ C: Validate; return to school; CBT supports
+482 ¦ C: Full screening, catch-up vaccines, tests
+483 ¦ C: Exclude only for fever or a listed illness
+487 ¦ C: Non-random variation; process has changed
+492 ¦ C: Daily review of line need; chlorhexidine
+498 ¦ C: Weight-based computerized order entry
+499 ¦ C: An SPC chart with adequate baseline data
+508 ¦ C: Pharyngeal or esophageal muscle weakness
+511 ¦ C: Graded exercise, CBT, sleep hygiene
+513 ¦ C: Localized scleroderma (linear morphea) ¦ 1: Vitiligo, with depigmented patches of skin ¦ 2: Tinea corporis, a fungal skin infection ¦ 3: Lichen sclerosus, a genital skin condition ¦ 4: Alopecia areata, with patchy hair loss
+515 ¦ C: Arthritis follows a GI or genitourinary infection ¦ 1: Joint aspirate is frankly purulent in most cases ¦ 2: It needs IV antibiotics for 6 weeks, always ¦ 3: It is always due to HIV infection in children ¦ 4: It needs urgent surgical drainage of the joint
+516 ¦ C: Urgent hip ultrasound/aspiration; orthopedics ¦ 1: Send home on an NSAID with follow-up in a week ¦ 2: MRI scheduled for next week, as an outpatient ¦ 3: Start oral steroids at the visit, then recheck ¦ 4: Reassure and observe at home, with a call-back
+519 ¦ C: Sodium bicarbonate; urine alkalinization; levels ¦ 1: Intubate and hyperventilate immediately, at once ¦ 2: Acetazolamide to alkalinize the urine, by IV ¦ 3: Activated charcoal only, with no other care given ¦ 4: Flumazenil to reverse the toxicity, given by IV
+520 ¦ C: Deferoxamine for symptomatic ingestions ¦ 1: Activated charcoal for the iron, as it binds iron ¦ 2: Succimer by mouth for 5 days, as a chelator ¦ 3: N-acetylcysteine as an antidote, by infusion ¦ 4: Observation only, with no treatment at all
+522 ¦ C: Atropine and pralidoxime after decontamination ¦ 1: Physostigmine, after decontamination of the skin ¦ 2: Neostigmine, after decontamination of the skin ¦ 3: Flumazenil, after decontamination of the skin ¦ 4: Albuterol alone for the wheeze, after a wash
+524 ¦ C: Supportive care with airway protection ¦ 1: Flumazenil fully reverses all of the effects ¦ 2: Beta-blockers treat the bradycardia, safely ¦ 3: It is harmless in toddlers, in any dose ¦ 4: Dialysis is routinely required for toxicity
+526 ¦ C: Secure the airway; early endoscopy ¦ 1: Induce vomiting at the scene, to clear the base ¦ 2: Give vinegar to neutralize the base, by mouth ¦ 3: Give activated charcoal by mouth, then observe ¦ 4: Discharge if asymptomatic after 1 hour of watching
+527 ¦ C: Honey if ≥12 months; do not delay removal ¦ 1: Wait 24 hours for the battery to pass by itself ¦ 2: Induce vomiting to expel the battery, at the scene ¦ 3: Give cathartics to speed its passage, at home ¦ 4: Order a contrast swallow study first, then decide
+528 ¦ C: Urgent evaluation and removal ¦ 1: Discharge to await passage, with follow-up films ¦ 2: Give laxatives and observe at home, for days ¦ 3: Repeat the film in a week, then decide again ¦ 4: Induce vomiting at the clinic, to expel them
+529 ¦ C: Succimer chelation; remove the source ¦ 1: Dietary calcium alone for 6 months, then recheck ¦ 2: Observation and recheck in a year, at the visit ¦ 3: Gastric lavage with saline, in the emergency room ¦ 4: Penicillamine as first-line therapy, by mouth
+530 ¦ C: Confirm by venous sample; notify health dept ¦ 1: Ignore it since it is below the treatment level ¦ 2: Start chelation based on the capillary value alone ¦ 3: Recheck in 5 years at school entry, as routine ¦ 4: Prescribe iron only, with no source search at home
+531 ¦ C: 100% oxygen; measure carboxyhemoglobin ¦ 1: Reassure given the normal pulse oximetry value ¦ 2: Room air and observation for several hours ¦ 3: Give methylene blue at once, by IV infusion ¦ 4: Give hydroxocobalamin at once, by IV infusion
+533 ¦ C: Hydroxocobalamin ¦ 1: Methylene blue, a reducing agent ¦ 2: Naloxone, an opioid antagonist ¦ 3: N-acetylcysteine, a glutathione source ¦ 4: Atropine, an anticholinergic
+534 ¦ C: Fomepizole; consider dialysis and folate ¦ 1: Activated charcoal by mouth, as the main therapy ¦ 2: N-acetylcysteine infusion, over 21 hours ¦ 3: Naloxone IV boluses, repeated as needed ¦ 4: Flumazenil IV boluses, repeated as needed
+536 ¦ C: IV calcium; high-dose insulin euglycemia therapy ¦ 1: A digoxin infusion to raise the heart rate ¦ 2: A beta-blocker to slow the heart rate further ¦ 3: Adenosine for the bradycardia, as a rapid bolus ¦ 4: Flumazenil IV boluses, repeated as needed
+537 ¦ C: Chemical pneumonitis from aspiration ¦ 1: Hepatic necrosis, as seen in acetaminophen ¦ 2: Esophageal stricture, as seen in lye ingestion ¦ 3: Acute renal failure, as seen in ethylene glycol ¦ 4: Severe hypoglycemia, as seen in sulfonylureas
+538 ¦ C: Call Poison Control immediately; no emesis ¦ 1: Induce vomiting with ipecac syrup, at home ¦ 2: Give milk and observe at home, for symptoms ¦ 3: Wait for symptoms to develop, then call ¦ 4: Give activated charcoal at home, before calling
+539 ¦ C: CNS depression; airway compromise; observe ¦ 1: No complications, since it is just laundry soap ¦ 2: Hypercalcemia within hours of the ingestion ¦ 3: Liver failure only, within the first 24 hours ¦ 4: Hypoglycemia only, within the first 24 hours
+542 ¦ C: Amoxicillin-clavulanate ¦ 1: Repeat high-dose amoxicillin, 90 mg/kg/day ¦ 2: Oral azithromycin, for 5 days of treatment ¦ 3: Oral ciprofloxacin, for 10 days of treatment ¦ 4: Oral cephalexin, for 10 days of treatment
+543 ¦ C: Watchful waiting with a safety-net plan, or antibiotics ¦ 1: Immediate IV ceftriaxone with admission to hospital ¦ 2: CT of the temporal bone to look for mastoiditis ¦ 3: Antibiotics only if drainage appears after 2 weeks ¦ 4: Decongestant and antihistamine without any analgesia
+544 ¦ C: Oral penicillin V or amoxicillin, 10 days ¦ 1: Oral azithromycin for 5 days, in all patients ¦ 2: Symptomatic care only, with no antibiotic at all ¦ 3: Oral cephalexin for 3 days, as a short course ¦ 4: Oral ciprofloxacin for 10 days, as first-line
+545 ¦ C: Throat culture to confirm before treating ¦ 1: Start amoxicillin for 10 days empirically, now ¦ 2: No further testing; the rapid test rules out strep ¦ 3: Send an anti-streptolysin O titer from the blood ¦ 4: Give a single dose of benzathine penicillin now
+547 ¦ C: Benzathine penicillin G every 4 weeks for ≥10 years ¦ 1: Oral penicillin V twice daily for 1 year, then stop ¦ 2: Prophylaxis only before dental procedures, not else ¦ 3: No prophylaxis since the pharyngitis was treated ¦ 4: Daily azithromycin for 5 years only, then stop it
+549 ¦ C: Outpatient high-dose amoxicillin ¦ 1: Azithromycin for 5 days, as an outpatient ¦ 2: IM ceftriaxone with admission to the ward ¦ 3: Oral oseltamivir, for presumed influenza ¦ 4: Observation without antibiotics, at home
+550 ¦ C: Azithromycin ¦ 1: Amoxicillin, high-dose ¦ 2: Ceftriaxone, parenteral ¦ 3: Oseltamivir, antiviral ¦ 4: Clindamycin, oral
+551 ¦ C: IV ampicillin or ceftriaxone; chest ultrasound ¦ 1: Oral amoxicillin and discharge with follow-up in 48 hours ¦ 2: Azithromycin alone for presumed atypical pneumonia ¦ 3: Chest CT with contrast first, delaying antibiotics ¦ 4: IV diuretics for presumed heart failure, then film
+552 ¦ C: Admit; monitor apnea; PCR; azithromycin ¦ 1: Discharge with oral erythromycin and recheck ¦ 2: Albuterol and oral dexamethasone, then discharge ¦ 3: IV ceftriaxone for presumed sepsis, then admit ¦ 4: Observation; antibiotics do not help after 1 week
+556 ¦ C: Household and daycare contacts in the past 7 days ¦ 1: Only the parents, as the closest relatives of her ¦ 2: Only unvaccinated people, regardless of the exposure ¦ 3: All hospital staff who cared for her, at any time ¦ 4: No one, since vaccinating the patient is enough
+557 ¦ C: Blood, urine, CSF cultures; antibiotics; admit ¦ 1: Discharge with 24-hour follow-up if the markers are normal ¦ 2: Give oral amoxicillin and observe at home, then recheck ¦ 3: Urine culture only; no lumbar puncture, then discharge ¦ 4: Defer testing until the fever has lasted 48 hours
+558 ¦ C: LP, cultures, parenteral antibiotics, admit ¦ 1: Reassure and discharge; the urinalysis is normal ¦ 2: Start oral antibiotics and recheck in a week ¦ 3: Repeat inflammatory markers in 6 hours, then decide ¦ 4: Obtain only a chest radiograph, then discharge home
+560 ¦ C: Oral doxycycline 14–21 days; no LP ¦ 1: Oral prednisone alone for presumed Bell palsy ¦ 2: A single dose of doxycycline as for tick-bite prophylaxis ¦ 3: MRI of the brain and 4 weeks of IV ceftriaxone for all ¦ 4: No antibiotics, as Bell palsy is self-limited
+561 ¦ C: One doxycycline dose within 72 hours of removal ¦ 1: Amoxicillin for 14 days given after any tick bite ¦ 2: Order Lyme serology today and treat only if positive ¦ 3: No intervention or monitoring, as the risk is zero ¦ 4: A 21-day course of doxycycline after tick removal
+562 ¦ C: Start doxycycline immediately; do not wait ¦ 1: Wait for convalescent IgG titers before treating ¦ 2: Chloramphenicol as the first-line agent, in all ¦ 3: Amoxicillin for 10 days for the rash, by mouth ¦ 4: Oral prednisone for the rash and fever, at home
+563 ¦ C: Start combination antiretrovirals; send HIV NAT now ¦ 1: Send an HIV antibody test and wait before any therapy ¦ 2: Give no treatment unless the infant becomes symptomatic ¦ 3: Zidovudine alone for 2 days after delivery, then stop it ¦ 4: Repeat the maternal CD4 count and defer all therapy
+568 ¦ C: Positive; ≥5 mm counts for a close contact ¦ 1: Negative; the cutoff for a close contact is ≥10 mm ¦ 2: Negative; repeat only if symptoms later develop ¦ 3: Start four-drug therapy for presumed active disease ¦ 4: Give BCG vaccine to protect against future infection
+569 ¦ C: Isoniazid window prophylaxis; repeat TST at 8–10 weeks ¦ 1: Reassure and repeat the TST in 1 year at a well visit ¦ 2: Start four-drug therapy for presumed active tuberculosis ¦ 3: Give BCG vaccine to prevent progression to disease ¦ 4: No treatment at all, since the TST is negative here

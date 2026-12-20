@@ -1,0 +1,12 @@
+21 ¦ C: Examine the twin; get a skeletal survey ¦ 3: Discharge the twin with the family, no follow-up
+34 ¦ C: Maternal cow's milk protein elimination
+236 ¦ C: Immunization, oral rehydration, nutrition, hygiene
+786 ¦ C: Subgaleal bleed: resuscitate, transfuse, correct coagulopathy
+798 ¦ C: Higher risk of cold stress, low glucose, jaundice
+801 ¦ C: Anemia of prematurity: low EPO, rapid growth; restrict transfusion
+898 ¦ C: Obesity (class 1); lifestyle care; screen for comorbidity
+903 ¦ C: Developmental screening at 9, 18, 30 months; autism 18, 24
+769 ¦ C: Initial steps, then begin positive pressure ventilation
+786 ¦ C: Subgaleal bleed: resuscitate, transfuse, treat coagulopathy ¦ 1: Reassure the family; this is caput succedaneum, benign
+801 ¦ C: Anemia of prematurity: low EPO; restrictive transfusion
+681 ¦ C: Allergic proctocolitis; eliminate maternal dairy

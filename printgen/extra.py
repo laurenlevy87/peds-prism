@@ -1,0 +1,16 @@
+X={
+'prev':('Car seat stages',['Stage','Until'],[['Rear-facing','Seat limit (as long as possible)'],['Forward-facing harness','Seat limit'],['Booster','Belt fits, about 4′9″'],['Back seat','13 years']]),
+'id':('Meningitis by age',['Age','Usual organisms','Empiric'],[['<1 mo','GBS, E. coli, Listeria','Ampicillin + cefotaxime/gentamicin'],['1 mo and older','Pneumococcus, meningococcus','Vancomycin + ceftriaxone']]),
+'gen':('Trisomy comparison',['Trisomy','Key features'],[['21','Hypotonia, AV canal, duodenal atresia'],['18','Clenched fists, rocker-bottom feet, VSD'],['13','Holoprosencephaly, cleft, polydactyly']]),
+'mbh':('SSRIs approved in youth',['Drug','Indication and age'],[['Fluoxetine','Depression ≥8 y'],['Escitalopram','Depression ≥12 y'],['Sertraline','OCD ≥6 y'],['Duloxetine','Generalized anxiety ≥7 y']]),
+'emerg':('PALS drug doses',['Drug','Dose'],[['Epinephrine (arrest)','0.01 mg/kg IV/IO'],['Adenosine','0.1 mg/kg, then 0.2'],['Amiodarone','5 mg/kg'],['Glucose','D10 5 mL/kg'],['Defibrillation','2, then 4 J/kg']]),
+'allergy':('IgE vs non-IgE food reactions',['Feature','IgE-mediated','FPIES'],[['Onset','Minutes to 2 h','1–4 h'],['Symptoms','Hives, wheeze, anaphylaxis','Repetitive vomiting, pallor'],['Skin test','Usually positive','Negative'],['Acute treatment','Epinephrine','Fluids, ondansetron']]),
+'gi':('Crohn vs ulcerative colitis',['Feature','Crohn','UC'],[['Location','Mouth to anus, skip lesions','Rectum upward, continuous'],['Depth','Transmural','Mucosal'],['Perianal disease','Common','Rare'],['Associated','Fistulas, strictures','PSC']]),
+'endo':('Hypo- vs hyperthyroid',['Feature','Hypothyroid','Hyperthyroid'],[['Growth','Slows','Tall, advanced bone age'],['Heart rate','Slow','Fast'],['Weight','Gain','Loss'],['Treatment','Levothyroxine','Methimazole']]),
+'neuro':('Simple vs complex febrile seizure',['Feature','Simple','Complex'],[['Type','Generalized','Focal'],['Length','<15 min','≥15 min'],['Number in 24 h','One','More than one']]),
+'msk':('Hip problems by age',['Condition','Age','Key test'],[['DDH','Newborn–infant','Ultrasound <4–6 mo'],['Transient synovitis','3–8 y','Clinical, ultrasound'],['Perthes','4–8 y','X-ray'],['SCFE','10–16 y','Frog-leg lateral X-ray']]),
+'derm':('Newborn rash guide',['Rash','Timing','Meaning'],[['Erythema toxicum','Day 1–3','Benign'],['Pustular melanosis','At birth','Benign'],['Neonatal acne','2–4 wk','Benign'],['Vesicles','Any','HSV until proven otherwise']]),
+'pulm':('TTN vs RDS vs MAS',['Feature','TTN','RDS','MAS'],[['Baby','Term, C-section','Preterm','Post-term'],['X-ray','Fluid in fissures','Ground glass','Patchy'],['Course','24–72 h','Days','Risk of PPHN']]),
+'abuse':('Abuse work-up under 2',['Test','Why'],[['Skeletal survey','Hidden fractures'],['Head imaging','Occult brain injury'],['Eye exam','Retinal hemorrhages'],['LFTs, lipase, UA','Abdominal injury']]),
+'hypo':('Hypoglycemia causes',['Pattern','Think'],[['Low ketones, high GIR','Hyperinsulinism'],['Low ketones, low FFA OK','Fatty acid oxidation'],['Micropenis, midline defects','Hypopituitarism'],['Short, transient','Prematurity, IDM, SGA']]),
+}

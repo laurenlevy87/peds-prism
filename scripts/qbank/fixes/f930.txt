@@ -1,0 +1,33 @@
+930 ¦ C: Start a daily low-dose inhaled corticosteroid ¦ 1: Increase the albuterol use before activity ¦ 2: Start daily oral montelukast alone as preferred ¦ 3: Start daily oral prednisone for control
+931 ¦ C: Supportive care with suctioning and hydration ¦ 1: Scheduled albuterol nebulizations every 4 hours ¦ 2: Chest radiograph and empiric antibiotics ¦ 3: A 3-day course of oral dexamethasone
+932 ¦ C: A single dose of oral dexamethasone ¦ 1: Oral amoxicillin for 10 days at home ¦ 2: Scheduled nebulized albuterol every 4 hours ¦ 3: Codeine-based cough suppressant at night
+934 ¦ C: Sweat chloride test ¦ 1: High-resolution chest CT ¦ 2: Stool culture for pathogens ¦ 3: Serum total IgE level
+935 ¦ C: Correct the dehydration and metabolic alkalosis ¦ 1: Immediate surgery before any fluids ¦ 2: Barium swallow in all patients first ¦ 3: Begin antireflux therapy with a PPI
+936 ¦ C: Abdominal ultrasonography ¦ 1: Upper GI series with barium ¦ 2: Stool culture for enteric pathogens ¦ 3: Colonoscopy under sedation
+937 ¦ C: Rectal suction biopsy ¦ 1: Sweat chloride testing ¦ 2: Abdominal CT with contrast ¦ 3: Upper endoscopy with biopsies
+938 ¦ C: Tissue transglutaminase IgA with total IgA ¦ 1: Stool ova and parasite examination ¦ 2: Sweat chloride testing first ¦ 3: Start a gluten-free diet before testing
+939 ¦ C: Disimpaction, then daily polyethylene glycol ¦ 1: Daily mineral oil as the only measure ¦ 2: Daily enemas as long-term maintenance ¦ 3: Dietary fiber alone, with no laxative
+940 ¦ C: Abdominal ultrasonography ¦ 1: Barium enema for the appendix ¦ 2: Plain abdominal film only ¦ 3: Immediate CT scan in every child
+941 ¦ C: Reassure; no further testing needed ¦ 1: Echocardiogram for every murmur ¦ 2: Antibiotic prophylaxis for dental work ¦ 3: Activity restriction until cleared
+942 ¦ C: IV immune globulin with aspirin ¦ 1: Oral amoxicillin for 10 days ¦ 2: Corticosteroids alone for 2 weeks ¦ 3: Warfarin for anticoagulation
+943 ¦ C: Vagal maneuver, such as an ice pack to the face ¦ 1: IV digoxin as the first step ¦ 2: Immediate defibrillation, unsynchronized ¦ 3: Carotid sinus massage in infants
+944 ¦ C: Prostaglandin E1 infusion ¦ 1: Indomethacin to close the duct ¦ 2: Digoxin for contractility ¦ 3: Furosemide alone for edema
+945 ¦ C: Place the child in the knee-chest position ¦ 1: Give a diuretic for the spell ¦ 2: Give a beta agonist by nebulizer ¦ 3: Give high-dose dopamine infusion
+946 ¦ C: Continuous IV infusion, 0.05–0.1 units/kg/hour, no bolus ¦ 1: A large IV insulin bolus at the start ¦ 2: Subcutaneous long-acting insulin only ¦ 3: Delay insulin for 24 hours
+947 ¦ C: Low T4 and elevated TSH ¦ 1: High T4 and low TSH ¦ 2: Low cortisol and high ACTH ¦ 3: High calcium and low PTH
+949 ¦ C: Constitutional delay of growth and puberty ¦ 1: Growth hormone deficiency ¦ 2: Turner syndrome ¦ 3: Primary hypothyroidism
+950 ¦ C: 17-hydroxyprogesterone level ¦ 1: Serum cortisol alone ¦ 2: Sweat chloride testing ¦ 3: TSH and free T4
+951 ¦ C: Fasting lipids, ALT and glucose screening ¦ 1: No testing is needed ¦ 2: A thyroid ultrasound for all ¦ 3: Growth hormone stimulation testing
+952 ¦ C: Limit milk to <24 oz and give oral iron ¦ 1: Transfuse red cells today ¦ 2: Vitamin B12 injections ¦ 3: No treatment is needed
+953 ¦ C: Urgent evaluation with culture and prompt parenteral antibiotics ¦ 1: Acetaminophen and observe at home ¦ 2: Oral antibiotics at home only ¦ 3: Await the culture before treating
+954 ¦ C: Observation, with treatment for significant bleeding ¦ 1: Immediate splenectomy for all ¦ 2: Platelet transfusion for all ¦ 3: Chemotherapy as for leukemia
+955 ¦ C: Confirm with a venous blood lead ¦ 1: Start chelation therapy now ¦ 2: Ignore the result entirely ¦ 3: Repeat the test in 5 years
+956 ¦ C: Catheterization or suprapubic aspiration ¦ 1: Bag collection of urine ¦ 2: A clean-catch sample, not possible ¦ 3: Skip the urine testing
+959 ¦ C: Supportive care ¦ 1: Ciprofloxacin for the infection ¦ 2: Loperamide for the diarrhea ¦ 3: Platelet transfusion for the count
+960 ¦ C: Autism-specific screening such as the M-CHAT-R/F ¦ 1: A venous lead level screening ¦ 2: A fasting cholesterol screening ¦ 3: A Snellen vision acuity chart
+961 ¦ C: DTaP, IPV, MMR and varicella boosters ¦ 1: Hepatitis A series start ¦ 2: HPV vaccine only ¦ 3: Rotavirus vaccine doses
+962 ¦ C: Supine on a firm, flat surface in the parents' room ¦ 1: Prone positioning to prevent reflux ¦ 2: In the parents' bed for easier feeds ¦ 3: Soft bedding to keep the baby warm
+966 ¦ C: Observe 36–48 hours with serial exams and vital signs ¦ 1: Discharge at 12 hours of age ¦ 2: Routine full sepsis workup and antibiotics ¦ 3: No monitoring after discharge
+967 ¦ C: Full evaluation with cultures, admission and empiric antibiotics ¦ 1: Reassure and discharge home ¦ 2: Acetaminophen and recheck in a day ¦ 3: Outpatient oral antibiotics only
+968 ¦ C: Penicillin or amoxicillin ¦ 1: Azithromycin as first line ¦ 2: Ciprofloxacin for 10 days ¦ 3: No treatment is needed
+969 ¦ C: High-dose amoxicillin ¦ 1: Azithromycin for 5 days ¦ 2: Ciprofloxacin ear drops only ¦ 3: Oral cephalexin first-line

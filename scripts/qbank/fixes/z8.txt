@@ -1,0 +1,22 @@
+930 ¦ C: Start a daily low-dose inhaled corticosteroid (ICS)
+931 ¦ C: Supportive care with nasal suctioning and hydration
+934 ¦ C: Sweat chloride test for CF
+936 ¦ C: Abdominal ultrasonography, first
+937 ¦ C: Rectal suction biopsy (first)
+940 ¦ C: Abdominal ultrasonography first
+941 ¦ C: Reassure; no further testing is needed now
+943 ¦ C: Vagal maneuver, such as ice applied to the face
+944 ¦ C: Prostaglandin E1 infusion at once
+946 ¦ C: Continuous IV insulin 0.05–0.1 units/kg/h; no bolus given
+947 ¦ C: Low T4 and a markedly high TSH
+949 ¦ C: Constitutional delay of growth and puberty (CDGP)
+950 ¦ C: 17-hydroxyprogesterone level, serum
+952 ¦ C: Limit milk to <24 oz/day; give oral iron
+955 ¦ C: Confirm with a venous blood lead level, first
+959 ¦ C: Supportive care and hydration
+961 ¦ C: DTaP, IPV, MMR, and varicella booster doses
+963 ¦ C: 400 IU vitamin D daily
+965 ¦ C: Phototherapy if needed
+966 ¦ C: Observe 36–48 hours; serial exams and vital signs
+967 ¦ C: Full evaluation, cultures, admit, empiric antibiotics
+969 ¦ C: High-dose amoxicillin, 10 days

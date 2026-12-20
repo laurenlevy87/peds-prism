@@ -1,0 +1,52 @@
+307 ¦ C: Adjust timing; high-calorie meals; monitor growth
+313 ¦ C: Serotonin syndrome: stop serotonergic drugs
+320 ¦ C: School psychoeducational evaluation; literacy help
+323 ¦ C: Reassurance and a safe sleep environment
+327 ¦ C: Use simple, concrete words; avoid 'sleeping'
+329 ¦ C: Check TSH and free T4 first
+331 ¦ C: Motivational interviewing and advice
+332 ¦ C: Rebound hypertension; abrupt clonidine stop
+334 ¦ C: Validate him; involve school; screen for depression
+335 ¦ C: Reassess diagnosis; optimize the dose
+336 ¦ C: Screen with a validated tool; refer
+338 ¦ C: Long-acting coverage; supervised licensing
+346 ¦ C: Hemoglobin and ferritin (iron deficiency)
+348 ¦ C: Counsel on weak evidence; offer CBT and lifestyle
+351 ¦ C: Urgent neuroimaging; neurosurgery consult
+353 ¦ C: Spinal ultrasound for tethered cord
+354 ¦ C: Folic acid 4 mg daily from 1 month before
+357 ¦ C: Duchenne dystrophy; dystrophin gene test
+373 ¦ C: MECP2
+374 ¦ C: Therapeutic hypothermia within 6 hours
+375 ¦ C: Airway, head elevation, osmotic therapy
+376 ¦ C: 12-lead ECG for arrhythmia
+377 ¦ C: Reassurance with serial head circumference
+378 ¦ C: Sagittal craniosynostosis; craniofacial referral
+379 ¦ C: Emergent whole-spine MRI; neurosurgery consult
+381 ¦ C: Acetylcholine receptor antibody testing ¦ 1: Muscle biopsy for dystrophin staining and CK ¦ 2: Lumbar puncture with CSF protein and cell count ¦ 3: Serum creatine kinase level, only, repeated ¦ 4: MRI of the cervical spine, only, with contrast
+385 ¦ C: Refer to ophthalmology now; risk of amblyopia
+386 ¦ C: Urgent neuroimaging for raised ICP
+394 ¦ C: Preseptal cellulitis; oral antibiotics
+395 ¦ C: Orbital floor fracture; muscle entrapment
+396 ¦ C: Topical antibiotic, analgesia; no patching
+515 ¦ C: Arthritis follows a GI or GU infection
+536 ¦ C: IV calcium; high-dose insulin therapy
+543 ¦ C: Watchful waiting with safety-net plan, or antibiotics
+570 ¦ C: No contact sports or heavy lifting for 3–4 weeks ¦ 1: Start amoxicillin to treat the pharyngitis and shorten illness ¦ 2: Give a 2-week prednisone course to shorten the illness ¦ 3: Return to football in 1 week once afebrile and well ¦ 4: Start oral acyclovir to reduce EBV viral shedding
+572 ¦ C: MMR vaccine within 72 hours of exposure ¦ 1: IVIG now, with no vaccine given at all ¦ 2: Observation without any intervention, at home ¦ 3: Vitamin A alone for 2 days, as a single therapy ¦ 4: Oral ribavirin for 7 days, started at once
+574 ¦ C: Incision and drainage, with pus culture ¦ 1: Oral cephalexin alone, with no drainage done ¦ 2: IV vancomycin and admission, with no drainage ¦ 3: Warm compresses only for 2 weeks, then recheck ¦ 4: Topical mupirocin alone, with no drainage done
+576 ¦ C: Supportive hydration; no antibiotics or antimotility drugs ¦ 1: Oral ciprofloxacin for 7 days to prevent HUS ¦ 2: Loperamide for symptoms while awaiting culture ¦ 3: Oral metronidazole for 7 days to lower HUS risk ¦ 4: IV ceftriaxone for presumed bacteremia, with admission
+577 ¦ C: Antibiotics due to young age and bacteremia risk ¦ 1: No antibiotics are ever indicated for any Salmonella ¦ 2: Give loperamide for symptom control and discharge ¦ 3: Obtain a surgical consultation for presumed typhlitis ¦ 4: Give IV immune globulin to neutralize the toxin
+579 ¦ C: Albendazole, repeated in 2 weeks; treat household ¦ 1: Oral metronidazole for 7 days to the child alone ¦ 2: Oral ivermectin for 10 days to the child alone ¦ 3: Topical permethrin cream applied to the whole body ¦ 4: No treatment, as the infection is self-limiting
+581 ¦ C: Rabies immune globulin plus the vaccine series ¦ 1: Observe the child for 10 days, as for a dog bite ¦ 2: Give the rabies vaccine series alone, no immune globulin ¦ 3: No treatment, as there was no visible wound ¦ 4: Order rabies antibody titers; treat only if positive
+584 ¦ C: IV ampicillin-sulbactam; contrast CT; ENT ¦ 1: Oral amoxicillin for 10 days at home, with review in a week ¦ 2: Lumbar puncture to evaluate for presumed meningitis ¦ 3: Reassurance and discharge for viral pharyngitis ¦ 4: High-dose corticosteroids with overnight observation
+585 ¦ C: Three sets of blood cultures from separate sites ¦ 1: Start empiric antibiotics and obtain cultures later ¦ 2: Order an ASO titer to look for a streptococcal cause ¦ 3: Obtain a single blood culture from the central line ¦ 4: Order a lumbar puncture for CSF cultures first
+587 ¦ C: Treat as possible congenital syphilis; IV penicillin G ¦ 1: Observe without testing the infant, as the mother was treated ¦ 2: Oral amoxicillin for 7 days as the treatment of choice ¦ 3: Treat with ceftriaxone for 3 days as standard therapy ¦ 4: Repeat testing at 12 months and treat only if positive
+588 ¦ C: Acute bacterial sinusitis; amoxicillin or observation ¦ 1: Order a CT of the sinuses to confirm the diagnosis first ¦ 2: Prescribe a decongestant and antihistamine as first-line ¦ 3: Give IV ceftriaxone and admit to the hospital for care ¦ 4: Reassure the family that all colds last up to 3 weeks
+589 ¦ C: Admit to ICU; IVIG and steroids after excluding infection ¦ 1: Outpatient acetaminophen and recheck in a few days ¦ 2: Oral antibiotics for 7 days and discharge home ¦ 3: Antiviral therapy alone, with no immunomodulation ¦ 4: Plasma exchange as first-line therapy for all patients
+590 ¦ C: Reassurance; no further testing is needed ¦ 1: Echocardiogram to be safe, in all such children ¦ 2: Chest radiograph and ECG now, as a screen ¦ 3: Prophylactic antibiotics before dental work ¦ 4: Referral for cardiac catheterization, at once
+592 ¦ C: Large VSD; left-to-right shunt grows as PVR falls ¦ 1: Tetralogy of Fallot with a right-to-left shunt and cyanosis ¦ 2: Transposition with a restrictive atrial communication ¦ 3: Coarctation of the aorta with differential blood pressures ¦ 4: An innocent flow murmur that will disappear on its own
+596 ¦ C: Knee-chest position, oxygen, and calming him ¦ 1: Give IV furosemide to reduce pulmonary congestion ¦ 2: Administer digoxin to improve myocardial contractility ¦ 3: Start a prostaglandin E1 infusion immediately ¦ 4: Lay him flat and leave him alone to settle down
+597 ¦ C: Prostaglandin E1, then balloon atrial septostomy ¦ 1: Intubation and 100% oxygen alone, with no other step ¦ 2: Indomethacin to close the ductus arteriosus ¦ 3: Diuretics and fluid restriction for presumed heart failure ¦ 4: Inhaled nitric oxide and pulmonary vasodilators alone
+598 ¦ C: Ductus arteriosus closure, which supplies systemic flow ¦ 1: Closure of the foramen ovale, limiting mixing in the circulation ¦ 2: Overwhelming sepsis from group B Streptococcus infection ¦ 3: Persistent pulmonary hypertension from meconium aspiration ¦ 4: Anomalous left coronary artery causing myocardial ischemia
+599 ¦ C: Cyanotic congenital heart disease; fixed shunt ¦ 1: Primary parenchymal lung disease such as RDS ¦ 2: Methemoglobinemia from nitrite exposure ¦ 3: Polycythemia with normal oxygen saturation ¦ 4: Anemia with low oxygen-carrying capacity

@@ -1,0 +1,20 @@
+// Pronunciation normalization for the whiteboard voice: node tests/speak.test.mjs  (prints before/after with -v)
+import { speakable } from '../functions/_lib/speak.js';
+let pass = 0, fail = 0; const V = process.argv.includes('-v');
+const has = (src, ...want) => { const out = speakable(src); const bad = want.filter(w => w.startsWith('!') ? out.includes(w.slice(1)) : !out.includes(w)); if (bad.length) { fail++; console.log('FAIL', JSON.stringify(src), '->', JSON.stringify(out), 'missing/unexpected:', bad); } else pass++; if (V) console.log(src + '\n   -> ' + out); };
+has('The PaO2 is 55 and PaCO2 60 on FiO2 of 40%, SpO2 88%.', 'P A O 2 is 55', 'P A C O 2 60', 'F I O 2 of 40 percent', 'S P O 2 88 percent', '!PaO2', '!pow');
+has('SaO2 and SpO2 differ.', 'S A O 2', 'S P O 2');
+has('Give 10 mg/kg/dose PO q6h PRN, max 4 g/day.', '10 milligrams per kilogram per dose', 'P O every 6 hours P R N', '4 grams per day');
+has('Check a CBC, CMP, BMP, CRP, ESR, LFTs, TSH and UA.', 'C B C', 'C M P', 'B M P', 'C R P', 'E S R', "L F T's", 'T S H', 'U A');
+has('EKG/ECG, MRI, CT, CSF, IgE, IgA, HIV, RSV, ABG, BUN, WBC.', 'E K G', 'M R I', 'C T', 'C S F', 'I G E', 'I G A', 'H I V', 'R S V', 'A B G', 'B U N', 'W B C');
+has('Admit to the NICU, not the PICU; GERD, ELISA, MRSA, VACTERL, CHARGE, APGAR, SIDS, DKA.', 'nick-you', 'pick-you', 'gerd', 'eliza', 'mersa', 'vac-terl', 'charge', 'app-gar', 'sids', 'D K A');
+has('Bolus 20 mL/kg IV over 5-10 min; IM ceftriaxone; NPO.', '20 milliliters per kilogram I V over 5 to 10 minutes', 'I M ceftriaxone', 'N P O');
+has('Na 128 mEq/L, K 6.5, Cl 100, glucose <40 mg/dL.', 'sodium 128 milliequivalents per liter', 'potassium 6.5', 'chloride 100', 'less than 40 milligrams per deciliter');
+has('HbA1c ≥6.5% and Hgb 7 g/dL.', 'hemoglobin A 1 C greater than or equal to 6.5 percent', 'hemoglobin 7 grams per deciliter');
+has('WBC 9,000/µL, platelets 50 ×10^9/L, temp 38.5 °C, BP 90/60 mmHg, ANC ≤500.', '9,000 per microliter', 'A N C less than or equal to 500', '50 times ten to the ninth per liter', '38.5 degrees Celsius', '90/60 millimeters of mercury', 'less than or equal to 500');
+has('Amoxicillin 45 mg/kg BID vs TID vs QID; 2 mcg/kg; 1 mg/kg.', 'twice daily versus three times daily versus four times daily', '2 micrograms per kilogram', '1 milligram per kilogram');
+has('Dosed in mg/kg, ± 5, 4–6 weeks, q4-6h.', 'milligrams per kilogram', 'plus or minus 5', '4 to 6 weeks', 'every 4 to 6 hours');
+has('The LIVER MAKES bile, you moron. What the FUCK? WTF.', 'liver makes bile', 'fuck', 'W T F', '!L I V E R');
+has('Type IV hypersensitivity; T4; IGF-1; IVIG; G6PD.', 'Type 4', 'T 4', 'I G F 1', 'I V I G', 'G 6 P D');
+has('Give it a day, 2 g of protein, CBCs.', 'Give it a day', '2 grams of protein', "C B C's");
+console.log('speak unit: ' + pass + ' passed, ' + fail + ' failed'); process.exit(fail ? 1 : 0);

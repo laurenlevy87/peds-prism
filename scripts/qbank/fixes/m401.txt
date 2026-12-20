@@ -1,0 +1,27 @@
+400 ¦ C: Regular slit-lamp screening exams
+404 ¦ C: Highly specific for abusive head trauma
+405 ¦ C: Non-weight-bearing; AP and frog-leg films
+407 ¦ C: Urgent aspiration, drainage, antibiotics
+409 ¦ C: Pediatric orthopedics for a Pavlik harness
+410 ¦ C: Ultrasonography at 6 weeks of age
+412 ¦ C: Urgent orthopedic reduction and pinning
+413 ¦ C: Reduce by supination and elbow flexion
+416 ¦ C: Toddler's fracture; immobilize
+419 ¦ C: Serial Ponseti casts, then tenotomy and bracing
+420 ¦ C: Reassurance; no inserts or treatment needed
+424 ¦ C: Activity modification, ice, stretching
+428 ¦ C: Spondylolysis; MRI or SPECT; rest from sport ¦ 1: Lumbar disc herniation; discectomy ¦ 2: Scheuermann disease; surgery at once ¦ 3: Ankylosing spondylitis; TNF inhibitor ¦ 4: Muscle strain; return to sport at once
+432 ¦ C: Reassurance and comfort for growing pains
+433 ¦ C: MRI, blood cultures, anti-staphylococcal antibiotics
+439 ¦ C: Hold clearance pending cardiology evaluation
+440 ¦ C: Lower HDL; premature growth plate closure
+446 ¦ C: Hospice allows concurrent disease-directed and comfort care ¦ 1: Hospice requires stopping all disease-directed therapy ¦ 2: Palliative care can start only when death is days away ¦ 3: Palliative care and hospice are the same service ¦ 4: Hospice must be delivered only within a hospital
+448 ¦ C: Low-dose opioid, a fan and positioning ¦ 1: High-flow oxygen alone for the hypoxemia seen ¦ 2: Intubation and mechanical ventilation at once ¦ 3: Benzodiazepine alone, with opioids avoided ¦ 4: Scheduled antibiotics for the persistent cough
+451 ¦ C: Normalize grief; follow up; watch for complicated grief
+452 ¦ C: Truthful, age-appropriate information; child life
+453 ¦ C: A care coordinator and a shared written plan
+455 ¦ C: A concise emergency information form ¦ 1: A hospital discharge bill from last year's stay ¦ 2: A verbal report from a sibling who came along ¦ 3: The school lunch menu for the current week ¦ 4: No documents would be of any use to the team
+456 ¦ C: Plan early; assess self-care; name an adult provider ¦ 1: Transfer abruptly at the 18th birthday, by letter ¦ 2: Wait until a crisis forces the move to adult care ¦ 3: Exclude the patient from all of the planning ¦ 4: Stop all follow-up at age 18, without a handoff
+457 ¦ C: A validated behavioral pain scale; seek causes ¦ 1: Assume that it is only a behavioral problem ¦ 2: Increase the sedatives at bedtime, as needed ¦ 3: Do nothing, since it is her baseline behavior ¦ 4: Restrain him during the episodes, for safety
+458 ¦ C: Weigh burdens and benefits against the family's goals ¦ 1: Insist on tube placement now, as the only option ¦ 2: Refuse placement under any circumstance, ever ¦ 3: Delay the decision indefinitely, without discussing ¦ 4: Ask the child to make the decision on her own
+459 ¦ C: Reassure; reposition; consider glycopyrrolate ¦ 1: Deep suction repeatedly, to clear secretions ¦ 2: Intubation for airway protection at the bedside ¦ 3: Stop all comfort measures to avoid more fluid ¦ 4: IV fluid boluses for secretions, hourly

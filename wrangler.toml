@@ -1,0 +1,33 @@
+# Peds Prism on Cloudflare Pages (static dist/ + Pages Functions in functions/).
+name = "peds-prism"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-05-01"
+compatibility_flags = ["nodejs_compat"]
+
+# One KV namespace holds everything, with key prefixes: users:, sessions:, sync:, feedback:, fbrate:
+# Production uses peds-prism-prod; preview deployments use a separate peds-prism-preview namespace.
+# (local `wrangler pages dev` simulates KV and ignores these ids)
+[[kv_namespaces]]
+binding = "PRISM"
+id = "900de38ad40c4e228c1afbcc3da7e0f5"
+
+[env.preview]
+[[env.preview.kv_namespaces]]
+binding = "PRISM"
+id = "579d8819b3a7456da0daf1369d489eb2"
+
+# Plain variables (non-secret). Secrets are set with `wrangler pages secret put NAME --project-name peds-prism`:
+#   ANTHROPIC_API_KEY (tutor + studio), FEEDBACK_ADMIN_KEY (>= 24 chars), optional OPENAI_TTS_KEY / ELEVENLABS_API_KEY.
+[vars]
+# ALLOWED_ORIGINS = "https://your-custom-domain.example"   # extra origins allowed for POST/PUT, comma separated
+# OWNER_EMAILS = "you@example.com"                          # label only; enables /api/admin/comp
+# Private per-account feature allowlist (comma-separated emails). Left empty in the public repository;
+# the production value is configured in the Cloudflare Pages project settings, not here.
+# LEVY_EXPORT_EMAILS = "owner@example.com"
+
+# Free tutor fallback: Workers AI is used when no ANTHROPIC_API_KEY secret exists.
+[ai]
+binding = "AI"
+
+[env.preview.ai]
+binding = "AI"

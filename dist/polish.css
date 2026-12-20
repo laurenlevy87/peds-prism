@@ -1,0 +1,37 @@
+/* Layout polish v1 (Oct 27 2026): tutor two-pane, aligned page heads, symmetric gutters. Loaded last. */
+/* 1. Page head: title/subtitle flush with the content edge; back button + crumb share one row */
+body:not(.focus) .phead{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:8px;align-items:center;margin:4px 0 24px}
+body:not(.focus) .phead>div{display:contents}
+body:not(.focus) .phead .back{grid-column:1;grid-row:1;min-width:36px;min-height:36px;margin:0 0 0 -8px;display:flex;align-items:center;justify-content:center}
+body:not(.focus) .phead .crumbs{grid-column:2;grid-row:1;margin:0}
+body:not(.focus) .phead .ptitle{grid-column:1/-1;grid-row:2;margin:4px 0 0}
+body:not(.focus) .phead .psub{grid-column:1/-1;grid-row:3;margin-top:4px}
+body:not(.focus) .phead.top .back{display:none}
+/* 2. Copyright line: centred under the content, same width as the cards */
+.crt{max-width:none!important;text-align:center;margin:24px auto 0}
+/* 3. Tutor: stage never sits empty at the bottom on phones; two-pane from iPad portrait up */
+@media (max-width:767px){body:not(.vplaying) #stage{display:none}}
+@media (min-width:768px){
+  body[data-view=tutor].focus main{max-width:1120px;padding-left:24px;padding-right:24px}
+  body[data-view=tutor].focus .phead{margin-left:-24px;margin-right:-24px;padding-left:24px;padding-right:24px}
+  .v-tutor{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:24px;align-items:start}
+  .v-tutor>.phead,.v-tutor>.tsw,.v-tutor>.crt{grid-column:1/-1}
+  .v-tutor>.tpane{grid-column:1;grid-row:3;min-width:0}
+  .v-tutor>#stage,body.vplaying .v-tutor>#stage{grid-column:2;grid-row:3;position:sticky;top:76px;left:auto;right:auto;bottom:auto;z-index:1;display:block;max-height:calc(100vh - 100px);overflow-y:auto;background:var(--s1);border:1px solid var(--bd);border-radius:22px;padding:16px;box-shadow:var(--sh)}
+  .v-tutor>.crt{grid-row:4}
+  .stage-empty{display:block;text-align:center;padding:24px 8px}
+  #stage .diagram svg{width:100%;max-width:100%!important;height:auto}
+  #stage .diagram.big svg{width:100%!important;max-width:none!important;max-height:none}
+  #chat .watch.dup{display:none}#stage .watch{margin:0}#stage .vgrid{grid-template-columns:1fr 1fr!important}#stage .vcard:first-child{grid-column:1/-1}
+  .v-tutor .tpane #modes.segs{position:sticky;top:76px;z-index:4;background:var(--s1);flex-wrap:wrap;overflow:visible}
+  .v-tutor:has(#stage .diagram) #chat .diagram{display:none}
+  #modes.segs{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:6px}#modes.segs .seg{min-width:0}
+  .scene{min-height:0}.scene .diagram.big svg{max-height:none}
+}
+/* 4. Equal-width chips in wrapped tab rows */
+.sl-tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:8px;padding:2px 0 10px}
+.sl-tabs .chip{justify-content:center;text-align:center}
+/* 5. Figures hub: search/chips align with the card grid on tablet */
+@media (min-width:700px){.fh-top{padding-left:0;padding-right:0}}
+.pn-bar[hidden],[hidden].pn-bar{display:none!important}
+@media (min-width:700px){.st-jump{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));overflow:visible}.st-jump .chip{text-align:center}}

@@ -1,0 +1,35 @@
+9 ¦ C: Educate all parents about infant crying and coping
+35 ¦ C: IV fluid resuscitation plus ondansetron
+37 ¦ C: Cross-reactive pollen-food allergy
+78 ¦ C: Independent two-sample t-test ¦ 1: Chi-square test for two proportions ¦ 2: Paired t-test for matched samples ¦ 3: Pearson correlation coefficient, r ¦ 4: Log-rank test for survival curves
+112 ¦ C: Oral isotretinoin via a risk-management program
+122 ¦ C: Lichen sclerosus; topical steroid ¦ 1: Candida; topical nystatin alone, for a week ¦ 2: Sexual abuse; no treatment is needed here ¦ 3: Psoriasis; topical calcipotriene, twice daily ¦ 4: Vitiligo; observation only, with sun protection
+124 ¦ C: Treat clinically with oral amoxicillin
+125 ¦ C: Filaggrin loss-of-function mutation ¦ 1: STS gene deletion, X-linked recessive ¦ 2: CFTR gene mutation, chloride channel defect ¦ 3: NF1 gene mutation, neurofibromin loss ¦ 4: KRT5 gene mutation, keratin defect
+158 ¦ C: Intraosseous access now ¦ 1: Continue peripheral attempts for 10 minutes ¦ 2: Central line insertion first, by a surgeon ¦ 3: Rectal drug administration instead, at once ¦ 4: Subcutaneous epinephrine injection, then wait
+188 ¦ C: Thyroglossal duct cyst, midline ¦ 1: Branchial cleft cyst of the neck, lateral ¦ 2: Cystic hygroma of the neck, soft and large ¦ 3: Reactive cervical lymph node, tender ¦ 4: Dermoid cyst of the neck, submental
+224 ¦ C: Treat in the community with ready-to-use food ¦ 1: Hospitalize for parenteral nutrition at the start of care
+233 ¦ C: Very severe disease; refer urgently
+238 ¦ C: Analgesia and observation
+251 ¦ C: Posterior urethral valves; VCUG next ¦ 1: Bilateral reflux; DMSA scan next, at once ¦ 4: Renal agenesis; MRI of the spine, at once
+264 ¦ C: Müllerian agenesis, 46,XX ¦ 1: Complete androgen insensitivity, 46,XY ¦ 2: Turner syndrome with streak gonads, 45,X ¦ 3: Imperforate hymen with hematocolpos, bulging ¦ 4: Polycystic ovary syndrome, with hirsutism
+280 ¦ C: Oral metronidazole for the infection ¦ 1: Oral fluconazole 150 mg, as one dose ¦ 2: IM ceftriaxone, as a single injection ¦ 3: Oral acyclovir, for five days, daily ¦ 4: Oral azithromycin, 1 g as a single dose
+285 ¦ C: Ceftriaxone IM; add doxycycline if needed
+318 ¦ C: Disruptive mood dysregulation disorder
+322 ¦ C: Habit reversal training ¦ 1: Topical corticosteroids to the nails, daily ¦ 2: Oral griseofulvin for 6 weeks, by mouth ¦ 3: Haloperidol at low doses, nightly ¦ 4: Observation only, with no therapy at all
+331 ¦ C: Motivational interviewing with brief advice
+347 ¦ C: Early ibuprofen with hydration and rest
+371 ¦ C: Overnight polysomnography, then MSLT ¦ 1: Brain MRI alone, without a sleep study done ¦ 2: Routine EEG while awake, in the clinic only ¦ 3: Thyroid function tests only, as the work-up ¦ 4: A parent-kept sleep diary only, with no testing
+387 ¦ C: Reassurance and nasolacrimal massage
+406 ¦ C: Legg-Calvé-Perthes disease ¦ 1: Slipped capital femoral epiphysis, in adolescents ¦ 2: Septic arthritis of the hip, with fever ¦ 3: Transient synovitis of the hip, after a virus ¦ 4: Developmental dysplasia of the hip, in infants
+418 ¦ C: MRI of the entire spine ¦ 1: Bracing now at the visit, full time ¦ 2: Observation only for now, no imaging ¦ 3: Repeat scoliometer in 1 year, at clinic ¦ 4: Nothing; typical idiopathic scoliosis, so reassure
+461 ¦ C: McKinney-Vento Act school transport
+494 ¦ C: The Swiss cheese model of defenses ¦ 1: The Hawthorne effect, as seen in studies of staff
+498 ¦ C: Weight-based computerized order entry
+503 ¦ C: Macrophage activation syndrome, a hemophagocytic state ¦ 1: Bacterial infection only, such as sepsis, at once ¦ 2: Drug fever from the NSAIDs, as a drug reaction ¦ 3: Flare of the joint disease, as seen before ¦ 4: Immune thrombocytopenia, presenting as a new disease
+549 ¦ C: Outpatient high-dose amoxicillin
+681 ¦ C: Allergic proctocolitis; eliminate the protein
+720 ¦ C: Chronic transfusion therapy
+855 ¦ C: NSAIDs and close follow-up ¦ 2: IV vancomycin for septic hip, after aspiration ¦ 3: Immobilization in a spica cast, for weeks ¦ 4: Surgical pinning of the femoral head, urgent
+860 ¦ C: Behçet disease ¦ 1: Herpes simplex infection, recurrent ¦ 2: Crohn disease only, with no vasculitis ¦ 3: Kawasaki disease, with fever 5 days ¦ 4: Hand-foot-mouth disease, from enterovirus
+927 ¦ C: Cyanotic breath-holding spell; reassure

@@ -1,0 +1,1042 @@
+[
+ {
+  "id": "moca-asthma-a-7-year-old-has-cough-and-wheeze-on-4-d",
+  "topic": "Pulmonology",
+  "subtopic": "Asthma",
+  "front": "A 7-year-old has cough and wheeze on 4 days per week and wakes at night twice a month. He uses albuterol and takes no controller. Best next step?",
+  "back": "Start a daily low-dose inhaled corticosteroid",
+  "why": "Persistent asthma needs a daily controller; ICS is first-line.",
+  "distractors": [
+   "Increase albuterol use",
+   "Start a daily oral montelukast alone as preferred",
+   "Start oral prednisone daily"
+  ],
+  "distractor_why": [
+   "Reliever alone does not control persistence.",
+   "Less effective than ICS.",
+   "Not for maintenance."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "NHLBI: 2020 Focused Updates to the Asthma Management Guidelines",
+  "url": "https://www.nhlbi.nih.gov/health-topics/all-publications-and-resources/2020-focused-updates-asthma-management-guidelines",
+  "updated": "2026-10-26",
+  "domain": "pulm",
+  "difficulty": "easy",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-bronchiolitis-a-4-month-old-has-3-days-of-rhinorrhea",
+  "topic": "Pulmonology",
+  "subtopic": "Bronchiolitis",
+  "front": "A 4-month-old has 3 days of rhinorrhea, cough and wheeze, a respiratory rate of 50 and an SpO2 of 97% in room air. He is feeding well. Management?",
+  "back": "Supportive care with nasal suctioning and hydration",
+  "why": "AAP guidance: supportive care; no routine bronchodilators, steroids or chest films.",
+  "distractors": [
+   "Albuterol nebulizations",
+   "Chest radiograph and antibiotics",
+   "Oral dexamethasone"
+  ],
+  "distractor_why": [
+   "No sustained benefit in bronchiolitis.",
+   "Not indicated in typical bronchiolitis.",
+   "No benefit."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "AAP Clinical Practice Guideline: The Diagnosis, Management, and Prevention of Bronchiolitis (2014)",
+  "url": "https://doi.org/10.1542/peds.2014-2742",
+  "updated": "2026-10-26",
+  "domain": "pulm",
+  "difficulty": "easy",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-croup-a-2-year-old-has-a-barking-cough-and-str",
+  "topic": "Pulmonology",
+  "subtopic": "Croup",
+  "front": "A 2-year-old has a barking cough and stridor at rest after a cold. Which treatment is most appropriate?",
+  "back": "A single dose of dexamethasone",
+  "why": "Corticosteroids reduce airway edema even in mild croup; add epinephrine if severe.",
+  "distractors": [
+   "Oral amoxicillin",
+   "Albuterol",
+   "Cough suppressant"
+  ],
+  "distractor_why": [
+   "Viral illness.",
+   "Does not treat subglottic edema.",
+   "Not effective."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "MedlinePlus (NIH): Croup",
+  "url": "https://medlineplus.gov/croup.html",
+  "updated": "2026-10-26",
+  "domain": "pulm",
+  "difficulty": "easy",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-pertussis-a-3-week-old-has-paroxysmal-cough-with-a",
+  "topic": "Pulmonology",
+  "subtopic": "Pertussis",
+  "front": "A 3-week-old has paroxysmal cough with apnea and cyanosis, no fever, and a white-cell count of 28,000 with lymphocytosis. What is the best treatment?",
+  "back": "Azithromycin",
+  "why": "Macrolides are first-line; azithromycin is preferred in young infants.",
+  "distractors": [
+   "Amoxicillin",
+   "Ceftriaxone",
+   "Oral steroids"
+  ],
+  "distractor_why": [
+   "Not effective.",
+   "Not first-line.",
+   "Not recommended."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "MedlinePlus (NIH): Whooping Cough (Pertussis)",
+  "url": "https://medlineplus.gov/whoopingcough.html",
+  "updated": "2026-10-26",
+  "domain": "pulm",
+  "difficulty": "medium",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-cystic-fibrosis-a-newborn-s-screen-shows-an-elevated-imm",
+  "topic": "Pulmonology",
+  "subtopic": "Cystic fibrosis",
+  "front": "A newborn's screen shows an elevated immunoreactive trypsinogen. What is the next test?",
+  "back": "Sweat chloride test",
+  "why": "Positive screens are confirmed with sweat testing (and/or CFTR genotyping).",
+  "distractors": [
+   "Chest CT",
+   "Stool culture",
+   "Serum IgE"
+  ],
+  "distractor_why": [
+   "Not diagnostic.",
+   "No.",
+   "No."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "MedlinePlus (NIH): Cystic Fibrosis",
+  "url": "https://medlineplus.gov/cysticfibrosis.html",
+  "updated": "2026-10-26",
+  "domain": "pulm",
+  "difficulty": "medium",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-pyloric-stenosis-a-5-week-old-has-nonbilious-projectile-v",
+  "topic": "Gastroenterology",
+  "subtopic": "Pyloric stenosis",
+  "front": "A 5-week-old has nonbilious projectile vomiting after every feed and is hungry afterward. Which pre-operative step is the priority?",
+  "back": "Correct dehydration and the hypochloremic metabolic alkalosis",
+  "why": "Surgery is not urgent; resuscitate first.",
+  "distractors": [
+   "Immediate surgery",
+   "Barium swallow in all",
+   "Begin antireflux therapy"
+  ],
+  "distractor_why": [
+   "Surgery follows correction.",
+   "Ultrasound is the preferred study.",
+   "Will not treat obstruction."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "MedlinePlus (NIH): Pyloric stenosis in infants",
+  "url": "https://medlineplus.gov/ency/article/000970.htm",
+  "updated": "2026-10-26",
+  "domain": "gi",
+  "difficulty": "easy",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-intussusception-a-10-month-old-has-episodic-inconsolable",
+  "topic": "Gastroenterology",
+  "subtopic": "Intussusception",
+  "front": "A 10-month-old has episodic inconsolable crying with drawn-up legs, vomiting and a currant-jelly stool. Which study is best to confirm the diagnosis?",
+  "back": "Abdominal ultrasonography",
+  "why": "Ultrasound shows the target sign with high sensitivity; air enema then treats.",
+  "distractors": [
+   "Upper GI series",
+   "Stool culture",
+   "Colonoscopy"
+  ],
+  "distractor_why": [
+   "Not first line.",
+   "Doesn't diagnose.",
+   "Not appropriate."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "MedlinePlus (NIH): Bowel Obstruction",
+  "url": "https://medlineplus.gov/intestinalobstruction.html",
+  "updated": "2026-10-26",
+  "domain": "gi",
+  "difficulty": "medium",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-hirschsprung-disease-a-term-newborn-has-not-passed-meconium-",
+  "topic": "Gastroenterology",
+  "subtopic": "Hirschsprung disease",
+  "front": "A term newborn has not passed meconium by 48 hours and has abdominal distension; a rectal exam leads to explosive stool. Which test confirms the diagnosis?",
+  "back": "Rectal suction biopsy",
+  "why": "Absence of ganglion cells confirms Hirschsprung disease.",
+  "distractors": [
+   "Sweat chloride",
+   "Abdominal CT",
+   "Upper endoscopy"
+  ],
+  "distractor_why": [
+   "For CF.",
+   "Not diagnostic.",
+   "No."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "MedlinePlus (NIH): Hirschsprung disease",
+  "url": "https://medlineplus.gov/ency/article/001140.htm",
+  "updated": "2026-10-26",
+  "domain": "gi",
+  "difficulty": "medium",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-celiac-disease-a-3-year-old-has-chronic-diarrhea-diste",
+  "topic": "Gastroenterology",
+  "subtopic": "Celiac disease",
+  "front": "A 3-year-old has chronic diarrhea, distension and poor weight gain. What is the best initial test?",
+  "back": "Tissue transglutaminase IgA with total IgA",
+  "why": "tTG-IgA is the preferred screen while on a gluten-containing diet.",
+  "distractors": [
+   "Stool ova and parasites",
+   "Sweat chloride",
+   "Start a gluten-free diet first"
+  ],
+  "distractor_why": [
+   "Low yield.",
+   "Not suggested.",
+   "Makes testing unreliable."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "MedlinePlus (NIH): Celiac Disease",
+  "url": "https://medlineplus.gov/celiacdisease.html",
+  "updated": "2026-10-26",
+  "domain": "gi",
+  "difficulty": "medium",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-constipation-a-3-year-old-withholds-stool-and-has-fec",
+  "topic": "Gastroenterology",
+  "subtopic": "Constipation",
+  "front": "A 3-year-old withholds stool and has fecal soiling and a large rectal mass of stool. What is the best management?",
+  "back": "Disimpaction followed by daily polyethylene glycol maintenance",
+  "why": "Treat impaction first, then maintenance.",
+  "distractors": [
+   "Daily mineral oil only",
+   "Daily enemas",
+   "Dietary fiber alone"
+  ],
+  "distractor_why": [
+   "Not preferred in young children.",
+   "Maintenance should be oral.",
+   "Insufficient for impaction."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "NASPGHAN/ESPGHAN Evaluation and Treatment of Functional Constipation in Infants and Children (2014)",
+  "url": "https://doi.org/10.1097/MPG.0000000000000266",
+  "updated": "2026-10-26",
+  "domain": "gi",
+  "difficulty": "easy",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-appendicitis-an-8-year-old-has-24-hours-of-periumbili",
+  "topic": "Gastroenterology",
+  "subtopic": "Appendicitis",
+  "front": "An 8-year-old has 24 hours of periumbilical pain that migrated to the right lower quadrant, fever and vomiting. Which first imaging study is recommended?",
+  "back": "Abdominal ultrasonography",
+  "why": "Ultrasound avoids radiation; CT/MRI if inconclusive.",
+  "distractors": [
+   "Barium enema",
+   "Plain film only",
+   "Immediate CT in all"
+  ],
+  "distractor_why": [
+   "Not used.",
+   "Poor sensitivity.",
+   "Ultrasound first."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "MedlinePlus (NIH): Appendicitis",
+  "url": "https://medlineplus.gov/appendicitis.html",
+  "updated": "2026-10-26",
+  "domain": "gi",
+  "difficulty": "easy",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-innocent-murmur-a-healthy-5-year-old-has-a-soft-vibrato",
+  "topic": "Cardiology",
+  "subtopic": "Innocent murmur",
+  "front": "A healthy 5-year-old has a soft, vibratory grade 2/6 systolic murmur at the left lower sternal border that fades when he sits up. What is the best response?",
+  "back": "Reassure; no further testing",
+  "why": "Features are typical of Still murmur.",
+  "distractors": [
+   "Echocardiogram",
+   "Antibiotic prophylaxis",
+   "Activity restriction"
+  ],
+  "distractor_why": [
+   "Not needed.",
+   "No.",
+   "No."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "MedlinePlus (NIH): Congenital Heart Defects",
+  "url": "https://medlineplus.gov/congenitalheartdefects.html",
+  "updated": "2026-10-26",
+  "domain": "cards",
+  "difficulty": "easy",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-kawasaki-disease-a-3-year-old-has-had-fever-for-6-days-wi",
+  "topic": "Cardiology",
+  "subtopic": "Kawasaki disease",
+  "front": "A 3-year-old has had fever for 6 days with bilateral nonexudative conjunctivitis, cracked lips, rash and cervical adenopathy. Which treatment prevents coronary aneurysms?",
+  "back": "Intravenous immune globulin with aspirin",
+  "why": "IVIG within 10 days reduces coronary risk.",
+  "distractors": [
+   "Oral amoxicillin",
+   "Corticosteroids alone",
+   "Warfarin"
+  ],
+  "distractor_why": [
+   "Not infectious.",
+   "Not first-line.",
+   "No."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "AHA Scientific Statement: Diagnosis, Treatment, and Long-Term Management of Kawasaki Disease (2017)",
+  "url": "https://doi.org/10.1161/CIR.0000000000000484",
+  "updated": "2026-10-26",
+  "domain": "cards",
+  "difficulty": "medium",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-svt-a-2-month-old-is-pale-and-irritable-with",
+  "topic": "Cardiology",
+  "subtopic": "SVT",
+  "front": "A 2-month-old is pale and irritable with a regular heart rate of 260 and a narrow-complex rhythm. Perfusion is adequate. What is the first intervention?",
+  "back": "Vagal maneuver such as an ice pack to the face",
+  "why": "Then IV adenosine if it fails; synchronized cardioversion if unstable.",
+  "distractors": [
+   "Digoxin",
+   "Defibrillation",
+   "Carotid massage"
+  ],
+  "distractor_why": [
+   "Not for acute.",
+   "Wrong energy/rhythm.",
+   "Not in infants."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "MedlinePlus (NIH): Arrhythmia",
+  "url": "https://medlineplus.gov/arrhythmia.html",
+  "updated": "2026-10-26",
+  "domain": "cards",
+  "difficulty": "medium",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-coarctation-a-6-day-old-develops-poor-feeding-and-sh",
+  "topic": "Cardiology",
+  "subtopic": "Coarctation",
+  "front": "A 6-day-old develops poor feeding and shock. Femoral pulses are absent, and blood pressure is lower in the legs. What should be started?",
+  "back": "Prostaglandin E1 infusion",
+  "why": "Keeps the ductus open for ductal-dependent systemic flow.",
+  "distractors": [
+   "Indomethacin",
+   "Digoxin",
+   "Furosemide only"
+  ],
+  "distractor_why": [
+   "Closes the ductus.",
+   "No.",
+   "Doesn't restore flow."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "MedlinePlus (NIH): Congenital Heart Defects",
+  "url": "https://medlineplus.gov/congenitalheartdefects.html",
+  "updated": "2026-10-26",
+  "domain": "cards",
+  "difficulty": "hard",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-tetralogy-of-fallot-a-known-toddler-with-tetralogy-becomes-d",
+  "topic": "Cardiology",
+  "subtopic": "Tetralogy of Fallot",
+  "front": "A known toddler with tetralogy becomes deeply cyanotic and irritable after crying. What is the first maneuver?",
+  "back": "Place the child in the knee-chest position",
+  "why": "Increases systemic vascular resistance and reduces right-to-left shunting.",
+  "distractors": [
+   "Give a diuretic",
+   "Give a beta agonist",
+   "Give high-dose dopamine"
+  ],
+  "distractor_why": [
+   "Not helpful.",
+   "Not helpful.",
+   "Vasodilates and worsens shunt."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "MedlinePlus (NIH): Tetralogy of Fallot",
+  "url": "https://medlineplus.gov/ency/article/001567.htm",
+  "updated": "2026-10-26",
+  "domain": "cards",
+  "difficulty": "hard",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-dka-after-initial-fluid-resuscitation-a-chi",
+  "topic": "Endocrinology",
+  "subtopic": "DKA",
+  "front": "After initial fluid resuscitation, a child with DKA (pH 7.1, glucose 480) is given insulin. What route and dosing are recommended?",
+  "back": "Continuous intravenous infusion at about 0.05-0.1 units/kg/hour without a bolus",
+  "why": "Avoid bolus insulin because of cerebral edema risk.",
+  "distractors": [
+   "A large IV insulin bolus",
+   "Subcutaneous long-acting only",
+   "Delay insulin 24 h"
+  ],
+  "distractor_why": [
+   "Increases risk.",
+   "Too slow.",
+   "Harmful."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State",
+  "url": "https://doi.org/10.1111/pedi.13406",
+  "updated": "2026-10-26",
+  "domain": "endo",
+  "difficulty": "medium",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-congenital-hypothyroidism-a-3-week-old-has-prolonged-jaundic",
+  "topic": "Endocrinology",
+  "subtopic": "Congenital hypothyroidism",
+  "front": "A 3-week-old has prolonged jaundice, constipation, a large posterior fontanelle and an umbilical hernia. Which labs are expected?",
+  "back": "Low T4 and elevated TSH",
+  "why": "Treat promptly with levothyroxine to protect neurodevelopment.",
+  "distractors": [
+   "High T4 and low TSH",
+   "Low cortisol",
+   "High calcium"
+  ],
+  "distractor_why": [
+   "Hyperthyroid pattern.",
+   "No.",
+   "No."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "AAP/ATA/LWPES Clinical Report: Update of Newborn Screening and Therapy for Congenital Hypothyroidism (2006)",
+  "url": "https://doi.org/10.1542/peds.2006-0915",
+  "updated": "2026-10-26",
+  "domain": "endo",
+  "difficulty": "medium",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-precocious-puberty-a-6-year-old-girl-has-breast-development",
+  "topic": "Endocrinology",
+  "subtopic": "Precocious puberty",
+  "front": "A 6-year-old girl has breast development, rapid growth and an advanced bone age. Which treatment is used for central precocious puberty?",
+  "back": "A GnRH agonist",
+  "why": "It suppresses the pituitary-gonadal axis.",
+  "distractors": [
+   "Estrogen",
+   "Growth hormone",
+   "Levothyroxine"
+  ],
+  "distractor_why": [
+   "Worsens.",
+   "No.",
+   "No."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "MedlinePlus (NIH): Puberty",
+  "url": "https://medlineplus.gov/puberty.html",
+  "updated": "2026-10-26",
+  "domain": "endo",
+  "difficulty": "medium",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-constitutional-delay-a-healthy-14-year-old-boy-is-short-with",
+  "topic": "Endocrinology",
+  "subtopic": "Constitutional delay",
+  "front": "A healthy 14-year-old boy is short with no pubertal signs, has a delayed bone age and his father reached full height late. What is the diagnosis?",
+  "back": "Constitutional delay of growth and puberty",
+  "why": "Typical pattern; reassurance and monitoring.",
+  "distractors": [
+   "Growth hormone deficiency",
+   "Turner syndrome",
+   "Hypothyroidism"
+  ],
+  "distractor_why": [
+   "Would not delay puberty alone.",
+   "Female condition.",
+   "No symptoms."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "AAP HealthyChildren: Delayed Puberty",
+  "url": "https://www.healthychildren.org/English/ages-stages/gradeschool/puberty/Pages/Delayed-Puberty.aspx",
+  "updated": "2026-10-26",
+  "domain": "endo",
+  "difficulty": "easy",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-cah-a-10-day-old-with-ambiguous-genitalia-4",
+  "topic": "Endocrinology",
+  "subtopic": "CAH",
+  "front": "A 10-day-old with ambiguous genitalia (46,XX) has vomiting, hyponatremia and hyperkalemia. Which test is diagnostic?",
+  "back": "17-hydroxyprogesterone level",
+  "why": "21-hydroxylase deficiency causes salt-wasting crisis.",
+  "distractors": [
+   "Serum cortisol alone",
+   "Sweat chloride",
+   "TSH"
+  ],
+  "distractor_why": [
+   "Not diagnostic.",
+   "No.",
+   "No."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "Endocrine Society Clinical Practice Guideline: Congenital Adrenal Hyperplasia due to Steroid 21-Hydroxylase Deficiency (2018)",
+  "url": "https://doi.org/10.1210/jc.2018-01865",
+  "updated": "2026-10-26",
+  "domain": "endo",
+  "difficulty": "hard",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-obesity-a-10-year-old-has-a-bmi-at-the-97th-perc",
+  "topic": "Endocrinology",
+  "subtopic": "Obesity",
+  "front": "A 10-year-old has a BMI at the 97th percentile. Which evaluation is recommended?",
+  "back": "Fasting lipids, ALT and glucose screening for comorbidities",
+  "why": "Obesity guidelines recommend screening for comorbidities.",
+  "distractors": [
+   "No testing",
+   "Thyroid ultrasound",
+   "Growth hormone testing"
+  ],
+  "distractor_why": [
+   "Misses disease.",
+   "No.",
+   "No."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "AAP Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With Obesity (2023)",
+  "url": "https://doi.org/10.1542/peds.2022-060640",
+  "updated": "2026-10-26",
+  "domain": "endo",
+  "difficulty": "medium",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-iron-deficiency-a-12-month-old-drinks-32-oz-of-cow-s-mil",
+  "topic": "Hematology-Oncology",
+  "subtopic": "Iron deficiency",
+  "front": "A 12-month-old drinks 32 oz of cow's milk daily and has a hemoglobin of 8.5 g/dL with microcytosis. What is the management?",
+  "back": "Limit milk to <24 oz and give oral iron",
+  "why": "Cow's milk displaces iron-rich foods.",
+  "distractors": [
+   "Transfuse",
+   "Vitamin B12",
+   "No treatment"
+  ],
+  "distractor_why": [
+   "Not required.",
+   "Not indicated.",
+   "Needs treatment."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "AAP Clinical Report: Diagnosis and Prevention of Iron Deficiency and Iron-Deficiency Anemia in Infants and Young Children (2010)",
+  "url": "https://doi.org/10.1542/peds.2010-2576",
+  "updated": "2026-10-26",
+  "domain": "heme",
+  "difficulty": "easy",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-sickle-cell-disease-an-18-month-old-with-hbss-has-a-temperat",
+  "topic": "Hematology-Oncology",
+  "subtopic": "Sickle cell disease",
+  "front": "An 18-month-old with HbSS has a temperature of 39.5 C. What is the appropriate management?",
+  "back": "Urgent evaluation with blood culture and prompt parenteral antibiotics",
+  "why": "Functional asplenia puts these children at risk for sepsis.",
+  "distractors": [
+   "Acetaminophen and observe",
+   "Oral antibiotics at home",
+   "Await the culture"
+  ],
+  "distractor_why": [
+   "Delays treatment.",
+   "Insufficient.",
+   "Treat first."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "NHLBI (NIH): Sickle Cell Disease",
+  "url": "https://www.nhlbi.nih.gov/health/sickle-cell-disease",
+  "updated": "2026-10-26",
+  "domain": "heme",
+  "difficulty": "medium",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-itp-a-well-appearing-4-year-old-has-petechia",
+  "topic": "Hematology-Oncology",
+  "subtopic": "ITP",
+  "front": "A well-appearing 4-year-old has petechiae and a platelet count of 12,000/uL two weeks after a viral illness. No mucosal bleeding. What is a reasonable approach?",
+  "back": "Observation, with treatment reserved for significant bleeding",
+  "why": "Most childhood ITP resolves spontaneously.",
+  "distractors": [
+   "Immediate splenectomy",
+   "Platelet transfusion",
+   "Chemotherapy"
+  ],
+  "distractor_why": [
+   "Not first line.",
+   "Not for ITP without bleeding.",
+   "No."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "NHLBI (NIH): Immune Thrombocytopenia (ITP)",
+  "url": "https://www.nhlbi.nih.gov/health/immune-thrombocytopenia",
+  "updated": "2026-10-26",
+  "domain": "heme",
+  "difficulty": "medium",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-lead-a-2-year-old-has-a-capillary-blood-lead",
+  "topic": "Hematology-Oncology",
+  "subtopic": "Lead",
+  "front": "A 2-year-old has a capillary blood lead of 5 ug/dL on screening. What is the next step?",
+  "back": "Confirm with a venous blood lead",
+  "why": "Capillary results at or above the reference value are confirmed venously.",
+  "distractors": [
+   "Chelation now",
+   "Ignore",
+   "Repeat in 5 years"
+  ],
+  "distractor_why": [
+   "Not indicated.",
+   "Above reference.",
+   "Too late."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "MedlinePlus (NIH): Lead Poisoning",
+  "url": "https://medlineplus.gov/leadpoisoning.html",
+  "updated": "2026-10-26",
+  "domain": "heme",
+  "difficulty": "medium",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-uti-a-3-month-old-girl-has-a-fever-of-39-c-a",
+  "topic": "Nephrology, Fluids, and Electrolytes",
+  "subtopic": "UTI",
+  "front": "A 3-month-old girl has a fever of 39 C and no source. How should urine be obtained?",
+  "back": "Catheterization or suprapubic aspiration",
+  "why": "Bag specimens are unreliable.",
+  "distractors": [
+   "Bag collection",
+   "Clean-catch not possible",
+   "Skip urine"
+  ],
+  "distractor_why": [
+   "Contamination.",
+   "Not feasible.",
+   "Missed UTI."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "AAP Clinical Practice Guideline: Urinary Tract Infection in Febrile Infants and Young Children 2-24 Months (2011)",
+  "url": "https://doi.org/10.1542/peds.2011-1330",
+  "updated": "2026-10-26",
+  "domain": "renal",
+  "difficulty": "medium",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-nephrotic-syndrome-a-4-year-old-has-periorbital-edema-4-p",
+  "topic": "Nephrology, Fluids, and Electrolytes",
+  "subtopic": "Nephrotic syndrome",
+  "front": "A 4-year-old has periorbital edema, 4+ proteinuria, hypoalbuminemia and normal creatinine and blood pressure. What is the initial treatment?",
+  "back": "Oral prednisone",
+  "why": "Most childhood nephrotic syndrome is steroid sensitive minimal change disease.",
+  "distractors": [
+   "Renal biopsy first",
+   "Furosemide alone",
+   "Cyclophosphamide"
+  ],
+  "distractor_why": [
+   "Not needed initially.",
+   "Does not treat cause.",
+   "Not first-line."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "MedlinePlus (NIH): Kidney Diseases",
+  "url": "https://medlineplus.gov/kidneydiseases.html",
+  "updated": "2026-10-26",
+  "domain": "renal",
+  "difficulty": "medium",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-psgn-a-7-year-old-has-cola-colored-urine-ede",
+  "topic": "Nephrology, Fluids, and Electrolytes",
+  "subtopic": "PSGN",
+  "front": "A 7-year-old has cola-colored urine, edema and hypertension two weeks after pharyngitis. Which lab finding is expected?",
+  "back": "Low C3 complement",
+  "why": "Immune complexes consume complement; it recovers within weeks.",
+  "distractors": [
+   "Low creatinine",
+   "High albumin",
+   "Normal urinalysis"
+  ],
+  "distractor_why": [
+   "No.",
+   "No.",
+   "No."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "MedlinePlus (NIH): Poststreptococcal glomerulonephritis",
+  "url": "https://medlineplus.gov/ency/article/000503.htm",
+  "updated": "2026-10-26",
+  "domain": "renal",
+  "difficulty": "medium",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-hus-a-3-year-old-has-bloody-diarrhea-for-5-d",
+  "topic": "Nephrology, Fluids, and Electrolytes",
+  "subtopic": "HUS",
+  "front": "A 3-year-old has bloody diarrhea for 5 days, then pallor, oliguria and schistocytes on smear. What is the management?",
+  "back": "Supportive care; avoid antibiotics and antimotility agents",
+  "why": "Antibiotics may increase toxin release in STEC infection.",
+  "distractors": [
+   "Ciprofloxacin",
+   "Loperamide",
+   "Platelet transfusion"
+  ],
+  "distractor_why": [
+   "Risk.",
+   "Risk.",
+   "Not routine."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "MedlinePlus (NIH): E. coli Infections",
+  "url": "https://medlineplus.gov/ecoliinfections.html",
+  "updated": "2026-10-26",
+  "domain": "renal",
+  "difficulty": "hard",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-autism-screening-at-the-18-month-visit-which-screening-s",
+  "topic": "Preventive Pediatrics/Well-Child Care",
+  "subtopic": "Autism screening",
+  "front": "At the 18-month visit, which screening should be done for every child?",
+  "back": "Autism-specific screening such as the M-CHAT-R/F",
+  "why": "AAP recommends autism screening at 18 and 24 months.",
+  "distractors": [
+   "Lead level",
+   "Cholesterol",
+   "Vision acuity chart"
+  ],
+  "distractor_why": [
+   "Not at this age.",
+   "No.",
+   "No."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "AAP Clinical Report: Identification, Evaluation, and Management of Children With Autism Spectrum Disorder (2020)",
+  "url": "https://doi.org/10.1542/peds.2019-3447",
+  "updated": "2026-10-26",
+  "domain": "prev",
+  "difficulty": "easy",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-immunizations-which-vaccines-are-routinely-due-at-the",
+  "topic": "Preventive Pediatrics/Well-Child Care",
+  "subtopic": "Immunizations",
+  "front": "Which vaccines are routinely due at the 4- to 6-year visit?",
+  "back": "DTaP, IPV, MMR and varicella boosters",
+  "why": "Final doses before school entry.",
+  "distractors": [
+   "Hepatitis A series start",
+   "HPV only",
+   "Rotavirus"
+  ],
+  "distractor_why": [
+   "Earlier.",
+   "Not at 4.",
+   "Infants only."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "CDC Child and Adolescent Immunization Schedule",
+  "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html",
+  "updated": "2026-10-26",
+  "domain": "prev",
+  "difficulty": "medium",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-safe-sleep-what-sleep-arrangement-for-a-2-month-old",
+  "topic": "Preventive Pediatrics/Well-Child Care",
+  "subtopic": "Safe sleep",
+  "front": "What sleep arrangement for a 2-month-old reduces SIDS risk?",
+  "back": "Supine on a firm, flat surface in the parents' room, without bed sharing",
+  "why": "AAP 2022 recommendations.",
+  "distractors": [
+   "Prone for reflux",
+   "In the parents' bed",
+   "Soft bedding"
+  ],
+  "distractor_why": [
+   "Raises risk.",
+   "Raises risk.",
+   "Raises risk."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "AAP Policy: Sleep-Related Infant Deaths, 2022 Recommendations",
+  "url": "https://doi.org/10.1542/peds.2022-057990",
+  "updated": "2026-10-26",
+  "domain": "prev",
+  "difficulty": "easy",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-vitamin-d-what-daily-supplement-should-an-exclusiv",
+  "topic": "Preventive Pediatrics/Well-Child Care",
+  "subtopic": "Vitamin D",
+  "front": "What daily supplement should an exclusively breastfed term infant receive?",
+  "back": "400 IU vitamin D",
+  "why": "Human milk is low in vitamin D.",
+  "distractors": [
+   "Daily iron only at birth",
+   "Vitamin C",
+   "Fluoride drops at birth"
+  ],
+  "distractor_why": [
+   "Iron from 4 months.",
+   "No.",
+   "Not at birth."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "AAP Clinical Report: Prevention of Rickets and Vitamin D Deficiency in Infants, Children, and Adolescents (2008)",
+  "url": "https://doi.org/10.1542/peds.2008-1862",
+  "updated": "2026-10-26",
+  "domain": "prev",
+  "difficulty": "easy",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-newborn-hearing-a-newborn-does-not-pass-the-hearing-scre",
+  "topic": "Preventive Pediatrics/Well-Child Care",
+  "subtopic": "Newborn hearing",
+  "front": "A newborn does not pass the hearing screen on repeat testing. By what age should diagnostic audiology be done?",
+  "back": "3 months",
+  "why": "1-3-6: screen by 1 month, diagnose by 3, intervene by 6.",
+  "distractors": [
+   "12 months",
+   "6 months",
+   "24 months"
+  ],
+  "distractor_why": [
+   "Too late.",
+   "Too late.",
+   "Too late."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "Joint Committee on Infant Hearing: Year 2019 Position Statement",
+  "url": "https://digitalcommons.usu.edu/jehdi/vol4/iss2/1/",
+  "updated": "2026-10-26",
+  "domain": "prev",
+  "difficulty": "medium",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-jaundice-a-36-hour-old-term-breastfed-infant-is-j",
+  "topic": "Fetal and Neonatal Medicine",
+  "subtopic": "Jaundice",
+  "front": "A 36-hour-old term breastfed infant is jaundiced and the total bilirubin is above the phototherapy threshold for age. What is the treatment?",
+  "back": "Phototherapy",
+  "why": "Treat per hour-specific threshold to prevent neurotoxicity.",
+  "distractors": [
+   "Stop breastfeeding",
+   "Water supplementation",
+   "Sunlight exposure"
+  ],
+  "distractor_why": [
+   "Not required.",
+   "Doesn't lower bilirubin.",
+   "Not recommended."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "AAP Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant >=35 Weeks (2022)",
+  "url": "https://doi.org/10.1542/peds.2022-058859",
+  "updated": "2026-10-26",
+  "domain": "neo",
+  "difficulty": "medium",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-group-b-strep-a-well-appearing-term-newborn-s-mother-i",
+  "topic": "Fetal and Neonatal Medicine",
+  "subtopic": "Group B strep",
+  "front": "A well-appearing term newborn's mother is GBS-positive and received penicillin 2 hours before delivery without chorioamnionitis. What is the management?",
+  "back": "Observe for at least 36-48 hours with serial exams and vital signs",
+  "why": "Intrapartum prophylaxis under 4 hours is inadequate; observation is recommended.",
+  "distractors": [
+   "Discharge at 12 hours",
+   "Routine full sepsis workup and antibiotics",
+   "No monitoring"
+  ],
+  "distractor_why": [
+   "Too early.",
+   "Not necessary in a well infant.",
+   "Unsafe."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "AAP Clinical Report: Management of Infants at Risk for Group B Streptococcal Disease (2019)",
+  "url": "https://doi.org/10.1542/peds.2019-1881",
+  "updated": "2026-10-26",
+  "domain": "neo",
+  "difficulty": "hard",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-febrile-infant-a-3-week-old-has-a-temperature-of-38-4-c",
+  "topic": "Fetal and Neonatal Medicine",
+  "subtopic": "Febrile infant",
+  "front": "A 3-week-old has a temperature of 38.4 C and looks well. What is recommended?",
+  "back": "Full evaluation including blood, urine and CSF cultures, hospital admission and empiric antibiotics",
+  "why": "Infants younger than 29 days are managed as high risk.",
+  "distractors": [
+   "Reassure and discharge",
+   "Acetaminophen",
+   "Outpatient oral antibiotics"
+  ],
+  "distractor_why": [
+   "Unsafe.",
+   "Masks.",
+   "Insufficient."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "AAP Clinical Practice Guideline: Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old (2021)",
+  "url": "https://doi.org/10.1542/peds.2021-052228",
+  "updated": "2026-10-26",
+  "domain": "neo",
+  "difficulty": "hard",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-strep-pharyngitis-an-8-year-old-has-fever-sore-throat-to",
+  "topic": "Infectious Diseases",
+  "subtopic": "Strep pharyngitis",
+  "front": "An 8-year-old has fever, sore throat, tonsillar exudates, no cough and a positive rapid strep test. What is the treatment?",
+  "back": "Penicillin or amoxicillin",
+  "why": "Prevents rheumatic fever; narrow-spectrum is first-line.",
+  "distractors": [
+   "Azithromycin first line",
+   "Ciprofloxacin",
+   "No treatment"
+  ],
+  "distractor_why": [
+   "Not first-line without allergy.",
+   "Not appropriate.",
+   "Treat."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "IDSA Clinical Practice Guideline for Group A Streptococcal Pharyngitis (2012)",
+  "url": "https://doi.org/10.1093/cid/cis629",
+  "updated": "2026-10-26",
+  "domain": "id",
+  "difficulty": "easy",
+  "exam": "moca",
+  "type": "moca"
+ },
+ {
+  "id": "moca-acute-otitis-media-an-18-month-old-has-fever-ear-pain-and",
+  "topic": "Infectious Diseases",
+  "subtopic": "Acute otitis media",
+  "front": "An 18-month-old has fever, ear pain and a bulging, erythematous tympanic membrane. What is the first-line antibiotic?",
+  "back": "High-dose amoxicillin (80-90 mg/kg/day)",
+  "why": "Amoxicillin is first-line absent recent use or allergy.",
+  "distractors": [
+   "Azithromycin",
+   "Ciprofloxacin drops",
+   "Cephalexin"
+  ],
+  "distractor_why": [
+   "Less effective.",
+   "No.",
+   "Poor coverage."
+  ],
+  "source": "Original vignette (Peds Prism), aligned to AAP/major-guideline facts",
+  "cite": "AAP Clinical Practice Guideline: Diagnosis and Management of Acute Otitis Media (2013)",
+  "url": "https://doi.org/10.1542/peds.2012-3488",
+  "updated": "2026-10-26",
+  "domain": "id",
+  "difficulty": "easy",
+  "exam": "moca",
+  "type": "moca"
+ }
+]

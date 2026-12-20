@@ -1,0 +1,46 @@
+175 ¦ C: Acute bacterial sinusitis; amoxicillin ¦ 3: Order a sinus aspirate for culture first, in clinic
+176 ¦ C: Contrast orbital CT, IV antibiotics, ENT consult
+181 ¦ C: Drainage plus antibiotics covering GAS and anaerobes ¦ 1: Oral penicillin and recheck in a week, at home, then reassess ¦ 4: Observation with analgesics only, for several more days
+183 ¦ C: Refer for tonsillectomy ¦ 1: Prescribe monthly penicillin prophylaxis for a year
+187 ¦ C: Laryngomalacia; most resolve by 12–24 months ¦ 2: Vascular ring; barium swallow study only, then discharge ¦ 3: Vocal cord paralysis; immediate surgery now, at once ¦ 4: Croup; dexamethasone and discharge home today
+190 ¦ C: Nontuberculous mycobacterial adenitis; excision
+191 ¦ C: Rinse gently, reimplant, and see a dentist now ¦ 1: Wrap in dry tissue for transport to the dentist ¦ 2: Place the tooth in tap water for the trip over ¦ 4: Wait for a dental appointment sometime next week
+193 ¦ C: Fluoride smear twice daily; dental home by age 1 ¦ 4: Refer to a dentist first at age 5 years, not before
+194 ¦ C: No bedtime bottle; limit sugary drinks; fluoride paste ¦ 1: Switch to milk in the bottle at bedtime for comfort
+195 ¦ C: Special bottles, feeding evaluation, cleft team ¦ 2: Delay referral until 12 months of age to see how it goes ¦ 3: Start nasogastric feeds by default from birth for all ¦ 4: Plan for repair surgery at 3 days of age in the nursery
+196 ¦ C: Eustachian tube dysfunction from palatal muscle defects ¦ 1: Underlying primary immunodeficiency in the child ¦ 4: Adenoid hypertrophy alone causing nasal obstruction ¦ 2: Allergic disease with chronic rhinitis at baseline ¦ 3: Excess breastfeeding in the supine position, per se
+197 ¦ C: Instill mineral oil or lidocaine to kill or immobilize it ¦ 1: Irrigate with water immediately to flush it out of the ear ¦ 2: Instill hydrogen peroxide into the canal to kill it first ¦ 3: Blindly probe the canal with a cotton swab at once, to grab it ¦ 4: Observe until the insect leaves the ear on its own, with no care
+203 ¦ C: Provide confidential care; encourage parents
+205 ¦ C: Give the transfusion, emergency exception ¦ 2: Wait for a court order before acting at all, even in extremis ¦ 4: Transfer to another hospital without treating first
+206 ¦ C: Continue talks; involve ethics and social work ¦ 2: Discharge the family from the practice at once, today
+208 ¦ C: Explore reasons; support teen; involve parents ¦ 1: Respect the refusal as a mature minor decision, and stop the insulin ¦ 2: Seek an immediate court order to force treatment on the teen
+209 ¦ C: The emergency exception; delay risks life or limb ¦ 1: Wait until a parent is located to give consent to treatment ¦ 2: Obtain a court order before any treatment is started at all ¦ 4: Defer all treatment until the child wakes up from sedation
+210 ¦ C: Tell the family, apologize, treat harm, report
+212 ¦ C: Defer testing until the child can decide as an adult ¦ 1: Test now to relieve the parents' anxiety about the result ¦ 3: Refuse to discuss genetics with the family at all, ever ¦ 4: Test only if the child is sad or anxious about the question
+214 ¦ C: Involve ethics; time-limited trial with communication ¦ 2: Disregard the parents' views entirely, as a general rule ¦ 3: Seek a court order immediately to proceed at once, without talks
+215 ¦ C: Maintain the relationship; address concerns ¦ 1: Dismiss them from the practice immediately, in writing ¦ 2: Vaccinate the infant without parental consent, in clinic ¦ 3: Report the family to child protective services right away ¦ 4: Stop discussing vaccines with them altogether, from now on
+216 ¦ C: IRB approval, parental permission, and child assent ¦ 1: Consent from the investigator alone is enough, per the rule ¦ 3: Payment to the child in lieu of any consent from the parent
+217 ¦ C: Break confidentiality to ensure his safety ¦ 4: Share his statement on social media for help from others
+218 ¦ C: Provide confidential care; urge a trusted adult ¦ 1: Refuse to see her without a parent present in the room ¦ 2: Call her parents against her wishes at once, by phone
+220 ¦ C: A trained organ procurement representative ¦ 1: The treating physician who declared the death ¦ 2: A social worker with no donation training ¦ 3: A member of another patient's family, as a peer
+221 ¦ C: No identifiable images without written consent ¦ 1: Posting is fine if the face is hidden in the image ¦ 2: Posting is fine if only initials are shown on the film ¦ 3: Posting is fine if the date is removed from the film ¦ 4: Verbal permission from a parent is enough for posting
+222 ¦ C: Keep confidentiality as law permits; support safety ¦ 1: Tell the parents immediately without her consent, as a duty
+224 ¦ C: In the community with ready-to-use food ¦ 1: Hospitalize for parenteral nutrition at the start of care
+230 ¦ C: Protection against severe TB, e.g. meningeal ¦ 1: Complete prevention of pulmonary TB in adults and children ¦ 2: Prevention of HIV acquisition in infants born to mothers ¦ 3: Prevention of measles in the first year of life, as with MMR ¦ 4: Prevention of malaria in the first year of life, as a vaccine
+234 ¦ C: Catch-up vaccines, infection screening, nutrition ¦ 1: Assume all the vaccines were given overseas, per history
+236 ¦ C: Immunization, oral rehydration, better nutrition ¦ 1: Routine antibiotics for every fever in young children
+237 ¦ C: Emergent urology consultation ¦ 4: Urine culture and discharge to home with follow-up
+146 ¦ C: Cool with water 20 minutes; analgesia; IV fluids ¦ 1: Apply ice directly to the burned area to cool the skin ¦ 2: Rub butter or oil over the burn site to protect it ¦ 3: Withhold analgesia until the burn heals, to avoid masking ¦ 4: Pop the blisters routinely at the scene to drain fluid
+147 ¦ C: Report suspected abuse; full evaluation ¦ 1: Accept the history given, since scalds are common ¦ 4: Refer to dermatology only for burn care and follow-up
+149 ¦ C: Rescue breaths with oxygen first ¦ 1: Abdominal thrusts to expel the water from the lungs ¦ 2: Defibrillation as the very first step in all cases ¦ 3: Wait for EMS before giving any care to the child
+150 ¦ C: Alternate 5 back blows with 5 chest thrusts ¦ 1: Abdominal thrusts (Heimlich) in the infant ¦ 2: Blind finger sweeps of the mouth to find it ¦ 3: Give sips of water to flush it down the throat ¦ 4: Wait to see if she coughs it up on her own
+151 ¦ C: Give IV or IO dextrose once access is obtained ¦ 4: Give a normal saline bolus alone, then recheck later ¦ 3: Wait to recheck the glucose in 1 hour, with no treatment
+152 ¦ C: Hypertonic saline or mannitol; slow the fluids
+155 ¦ C: Needle decompression, then chest tube ¦ 1: Obtain a chest radiograph first, before intervening ¦ 2: Intubate and wait for imaging first, then decide ¦ 4: Give a fluid bolus alone for the shock and observe
+156 ¦ C: Shared decision-making, brief observation, CPR teaching ¦ 1: Admit for 48 hours of polysomnography testing ¦ 2: Routine chest radiograph and ECG for all infants ¦ 3: Start a home apnea monitor for the infant at once ¦ 4: Prescribe acid suppression empirically for all infants
+159 ¦ C: Isotonic crystalloid bolus of 20 mL/kg ¦ 1: Oral rehydration solution alone at home, then recheck
+161 ¦ C: High-dose amoxicillin or observation with analgesia ¦ 1: Ceftriaxone IM daily for 3 days at once, as first-line ¦ 2: A single dose of azithromycin, then stop treatment ¦ 3: Tympanocentesis with culture first, always, in all cases ¦ 4: An oral decongestant and antihistamine, daily
+164 ¦ C: Audiology evaluation; tubes if hearing loss ¦ 1: Antibiotics for 10 days for the effusion, then recheck
+165 ¦ C: He meets recurrent AOM criteria; tubes may help ¦ 3: He should have adenoidectomy alone first, with no tubes
+166 ¦ C: Topical antibiotic-steroid drops and analgesia ¦ 1: Oral amoxicillin for 10 days at home, with rest ¦ 2: Daily cotton-swab cleaning of the canal, with water ¦ 3: Tympanostomy tube placement right now, at the clinic ¦ 4: Observation without any treatment at all, then recheck
+169 ¦ C: Diagnostic audiology by 3 months; CMV test

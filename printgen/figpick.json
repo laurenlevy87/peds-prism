@@ -1,0 +1,352 @@
+{
+"prev": [
+[
+"mchat",
+"Autism screening: M-CHAT-R/F and next steps"
+],
+[
+"sleep",
+"Sleep needs, safe sleep and common sleep problems"
+],
+[
+"hearing",
+"Hearing: newborn screening timeline, risk factors and loss types"
+],
+[
+"vaxPrec",
+"Vaccine contraindications vs. precautions"
+]
+],
+"neo": [
+[
+"torch",
+"Congenital infections (TORCH and more)"
+],
+[
+"respDist",
+"Neonatal respiratory distress: which cause?"
+],
+[
+"nrp",
+"Delivery room resuscitation (NRP)"
+],
+[
+"hypoTree",
+"Neonatal hypoglycemia: when to feed, when to give IV glucose"
+]
+],
+"hypo": [
+[
+"hypoTree",
+"Neonatal hypoglycemia: when to feed, when to give IV glucose"
+],
+[
+"hypoGIR",
+"Glucose infusion rate calculator for the hypoglycemic newborn"
+],
+[
+"hypoCrit",
+"Critical sample: sorting persistent hypoglycemia by the labs"
+]
+],
+"adol": [
+[
+"stiTable",
+"STIs and PID: presentation and CDC first-line treatment"
+],
+[
+"crafft",
+"CRAFFT substance use screen and risk response"
+],
+[
+"eatingDx",
+"Eating disorders: stabilize, admit, refeed"
+],
+[
+"contra",
+"Contraception chooser (US MEC) and emergency contraception"
+]
+],
+"id": [
+[
+"febrile",
+"Febrile infant 8\u201360 days"
+],
+[
+"stiTable",
+"STIs and PID: presentation and CDC first-line treatment"
+],
+[
+"csf",
+"CSF patterns: bacterial, viral, TB, fungal and normal"
+],
+[
+"vax",
+"Vaccine schedule grid"
+]
+],
+"heme": [
+[
+"scd",
+"Sickle cell disease: lifespan timeline and emergencies"
+],
+[
+"bleed",
+"Bleeding disorders: PT, PTT and platelets"
+],
+[
+"tls",
+"Tumor lysis cascade"
+],
+[
+"peds_onc",
+"Pediatric cancers: clues, markers and tumor lysis"
+]
+],
+"gen": [
+[
+"inborn",
+"Metabolic crisis in a newborn: first labs to read"
+]
+],
+"mbh": [
+[
+"phqa",
+"Depression and suicide-risk screening: PHQ-A and ASQ"
+],
+[
+"sleep",
+"Sleep needs, safe sleep and common sleep problems"
+],
+[
+"mchat",
+"Autism screening: M-CHAT-R/F and next steps"
+],
+[
+"crafft",
+"CRAFFT substance use screen and risk response"
+]
+],
+"abuse": [
+[
+"fxAbuse",
+"Fractures and abusive head trauma: how specific is the finding?"
+],
+[
+"tenFaces",
+"Bruising screen: TEN-4-FACESp"
+],
+[
+"toxicStress",
+"Adverse childhood experiences and toxic stress"
+]
+],
+"emerg": [
+[
+"shock",
+"Shock: recognize the type and treat first"
+],
+[
+"pecarn",
+"Minor head trauma: PECARN rules"
+],
+[
+"palsDose",
+"PALS dose calculator by weight (and age-based estimates)"
+],
+[
+"burn",
+"Burn surface area (Lund-Browder) and fluid planning"
+]
+],
+"dev": [
+[
+"milestones",
+"Developmental milestones timeline (CDC 2022)"
+],
+[
+"miles",
+"Milestones timeline"
+]
+],
+"allergy": [
+[
+"peanut",
+"Early peanut introduction (NIAID 2017 addendum)"
+],
+[
+"anaphylaxis",
+"Anaphylaxis: recognize, dose epinephrine, observe"
+],
+[
+"pid",
+"Primary immunodeficiency: pattern recognition"
+],
+[
+"foodAllergy",
+"Adverse food reactions: IgE, non-IgE and mimics"
+]
+],
+"cards": [
+[
+"cyanoticChd",
+"Cyanotic newborn: sorting the congenital heart lesions"
+],
+[
+"murmur",
+"Murmurs: innocent versus pathologic"
+],
+[
+"kawasaki",
+"Kawasaki disease: complete or incomplete?"
+],
+[
+"heartAtlas",
+"Heart anatomy and congenital heart lesions"
+]
+],
+"pulm": [
+[
+"cf",
+"Cystic fibrosis: newborn screen, sweat test and treatment"
+],
+[
+"pna",
+"Community-acquired pneumonia: treat, admit, and manage effusions"
+],
+[
+"bronchiolitis",
+"Bronchiolitis: what helps, what doesn\u2019t, and prevention"
+],
+[
+"asthmaLadder",
+"Asthma: stepwise therapy by age (NAEPP 2020)"
+]
+],
+"gi": [
+[
+"vomiting",
+"Infant vomiting: bilious, pyloric stenosis, reflux and allergy"
+],
+[
+"ibd",
+"IBD: Crohn disease versus ulcerative colitis"
+],
+[
+"cholestasis",
+"Neonatal cholestasis: find biliary atresia early"
+],
+[
+"celiac",
+"Celiac disease: who to test and how to confirm"
+]
+],
+"renal": [
+[
+"hus",
+"Hemolytic uremic syndrome: from bloody diarrhea to dialysis"
+],
+[
+"nephro",
+"Nephrotic versus nephritic syndromes"
+],
+[
+"fluidCalc",
+"Maintenance fluids and dehydration calculator"
+],
+[
+"naTree",
+"Sodium disorders: hyponatremia and hypernatremia"
+]
+],
+"endo": [
+[
+"thyroid",
+"Thyroid disorders in children"
+],
+[
+"hypoTree",
+"Neonatal hypoglycemia: when to feed, when to give IV glucose"
+],
+[
+"puberty",
+"Puberty: early, late and variants"
+],
+[
+"insulin",
+"Insulin dosing calculator (education)"
+]
+],
+"neuro": [
+[
+"hypotonia",
+"The floppy infant: central versus peripheral hypotonia"
+],
+[
+"febSz",
+"Febrile seizure: simple versus complex and what to do"
+],
+[
+"statusEp",
+"Status epilepticus: timed stepwise treatment"
+],
+[
+"headache",
+"Pediatric headache: red flags, migraine and IIH"
+]
+],
+"msk": [
+[
+"concussion",
+"Concussion: return to learn and return to play"
+],
+[
+"limp",
+"The limping child: causes by age and the Kocher criteria"
+],
+[
+"jones",
+"Acute rheumatic fever: revised Jones criteria (2015)"
+],
+[
+"scoliosis",
+"Adolescent idiopathic scoliosis: Cobb angle and skeletal maturity"
+]
+],
+"derm": [
+[
+"hemangioma",
+"Infantile hemangioma: who needs treatment or work-up"
+],
+[
+"neoRash",
+"Newborn rashes and birthmarks: benign or not"
+],
+[
+"acne",
+"Acne: a stepwise treatment ladder"
+],
+[
+"skinInf",
+"Skin infections and infestations"
+]
+],
+"res": [
+[
+"stats2x2",
+"2\u00d72 table: sensitivity, specificity, PPV, NPV, LR"
+],
+[
+"qiPdsa",
+"QI and patient safety: PDSA, run charts, error science"
+],
+[
+"consentTree",
+"Consent, assent and refusal: who decides?"
+],
+[
+"biasTypes",
+"Bias and error: types and fixes"
+]
+]
+}

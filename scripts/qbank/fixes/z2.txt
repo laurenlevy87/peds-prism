@@ -1,0 +1,75 @@
+498 ¦ C: Weight-based computerized order entry with dose checks
+503 ¦ C: Macrophage activation syndrome, a hemophagocytic state
+520 ¦ C: Deferoxamine for symptomatic iron ingestions
+529 ¦ C: Succimer chelation; remove the lead source at home
+530 ¦ C: Confirm by venous sample; notify the health department
+533 ¦ C: Hydroxocobalamin, a cyanide binder
+536 ¦ C: IV calcium; high-dose insulin euglycemia therapy
+541 ¦ C: High-dose amoxicillin for 10 days
+544 ¦ C: Oral penicillin V or amoxicillin for 10 days
+545 ¦ C: Throat culture to confirm before any treatment
+549 ¦ C: Outpatient high-dose amoxicillin, with follow-up
+551 ¦ C: IV ampicillin or ceftriaxone; chest ultrasound if needed
+554 ¦ C: Vancomycin plus ceftriaxone (or cefotaxime) empirically
+557 ¦ C: Blood, urine and CSF cultures; antibiotics; admit
+558 ¦ C: LP, cultures, parenteral antibiotics; admit to hospital
+560 ¦ C: Oral doxycycline for 14–21 days; no LP needed
+561 ¦ C: One doxycycline dose within 72 hours of tick removal
+570 ¦ C: No contact sports or heavy lifting for 3–4 weeks; rest
+592 ¦ C: Large VSD; left-to-right shunt grows as PVR falls
+596 ¦ C: Knee-chest position, oxygen, and calm him down
+601 ¦ C: Repeat the measurement after 1 hour, then decide
+602 ¦ C: IVIG 2 g/kg once, plus high-dose aspirin
+609 ¦ C: She has a Wolff-Parkinson-White pattern (delta wave)
+614 ¦ C: Stage 1 hypertension; confirm and recheck soon
+616 ¦ C: Once at 9–11 years, again at 17–21 years
+622 ¦ C: Furosemide; fortified feeds for added calories
+630 ¦ C: Secure the airway first; then IV ceftriaxone
+633 ¦ C: Mild persistent asthma; start a daily low-dose ICS
+634 ¦ C: Daily and as-needed ICS-formoterol (SMART)
+636 ¦ C: Inhaled short-acting beta-agonist before exercise
+637 ¦ C: Obstruction with marked reversibility; asthma
+645 ¦ C: Watchful waiting and reassurance for the family
+649 ¦ C: BPD: oxygen at 28 days and at 36 weeks PMA
+653 ¦ C: Intubation and orogastric tube decompression
+658 ¦ C: RLQ ultrasound and surgical consultation
+659 ¦ C: Rectal suction biopsy; no ganglion cells seen
+672 ¦ C: Optimize feeding; repeat bilirubin as scheduled
+679 ¦ C: Cut juice and sorbitol; add fat and fiber
+681 ¦ C: Allergic proctocolitis; eliminate the dietary protein
+691 ¦ C: IV mannitol or 3% saline; slow fluids; evaluate
+703 ¦ C: GnRH agonist after brain imaging is done
+704 ¦ C: Premature thelarche; benign; follow-up visit
+720 ¦ C: Chronic transfusion therapy, as secondary prophylaxis
+731 ¦ C: Smear and flow cytometry; urgent oncology referral
+741 ¦ C: Irradiation of the cellular blood product before use
+743 ¦ C: Anticoagulation with LMWH, then transition to oral
+745 ¦ C: Oral prednisone for 4–6 weeks; no biopsy needed
+746 ¦ C: Streptococcus pneumoniae; give IV antibiotics
+758 ¦ C: Distal renal tubular acidosis (type 1 RTA)
+762 ¦ C: Stage 2 hypertension; refer and treat soon
+774 ¦ C: Blood culture; ampicillin and gentamicin at once
+778 ¦ C: TTN; resolves within 24–72 hours with support
+780 ¦ C: NPO, decompression, IV antibiotics, serial exams
+790 ¦ C: Repeat the screen in 1 hour, then reassess
+796 ¦ C: Shared decisions with viral suppression and monitoring
+800 ¦ C: Transplacental maternal TSH-receptor antibodies
+816 ¦ C: Mostly de novo FGFR3 mutations; older paternal age
+828 ¦ C: Age-appropriate peanut foods at home near 6 months
+831 ¦ C: Upper endoscopy with ≥15 eosinophils per hpf
+836 ¦ C: Severe combined immunodeficiency, a T-cell defect
+837 ¦ C: Dihydrorhodamine flow cytometry of oxidative burst
+848 ¦ C: Anti-double-stranded DNA or anti-Smith antibodies
+850 ¦ C: Muscle enzymes, myositis antibodies, muscle MRI
+855 ¦ C: NSAIDs and close follow-up if afebrile and well
+860 ¦ C: Behçet disease, with recurrent oral ulcers
+869 ¦ C: One early MMR now; two doses from 12 months
+880 ¦ C: Continue the routine schedule as planned
+891 ¦ C: Start iron-rich foods: meat or fortified cereal
+892 ¦ C: Avoid honey until after 12 months: botulism risk
+899 ¦ C: Fasting lipids, ALT and glucose assessment
+900 ¦ C: Inadequate caloric intake; take a feeding history
+913 ¦ C: A four-sided fence with a self-latching gate
+919 ¦ C: Wait for readiness signs at 18–30 months of age
+926 ¦ C: Stay calm, set limits, use brief time-outs, praise
+927 ¦ C: Cyanotic breath-holding spell; reassure the parents

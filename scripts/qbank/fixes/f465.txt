@@ -1,0 +1,41 @@
+465 ¦ C: Within 30 days of placement ¦ 1: Within 1 year of placement ¦ 2: Only at the annual well visit ¦ 3: When symptoms develop ¦ 4: Within 6 months of placement
+466 ¦ C: Use a qualified medical interpreter ¦ 1: Use the child as interpreter ¦ 2: Use gestures and pictures ¦ 3: Pretend to understand ¦ 4: Reschedule for another day
+467 ¦ C: About 1 hour daily of high-quality programming with co-viewing ¦ 1: Unlimited educational apps ¦ 2: No limit on any media ¦ 3: 4 hours with the parent absent ¦ 4: Add evening TV as a reward
+468 ¦ C: Screen for HBV/HCV, HIV, TB, parasites, lead, anemia and development ¦ 1: Routine exam only, with no labs ¦ 2: Only vaccines at the first visit ¦ 3: Genetic panel only for the child ¦ 4: No labs unless he is symptomatic
+469 ¦ C: Supportive counseling, mental health screening and linkage to school supports ¦ 1: Punish the child harder for acting out ¦ 2: Do nothing and wait for release ¦ 3: Start antipsychotics for the behavior ¦ 4: Recommend isolation from other children
+470 ¦ C: Parenting education, contraception counseling, school support and depression screening ¦ 1: Refer for adoption only ¦ 2: Focus only on newborn care ¦ 3: Avoid discussing contraception ¦ 4: Judge her decisions openly
+471 ¦ C: Store firearms unloaded and locked, with ammunition stored separately ¦ 1: Hide the gun in a better spot ¦ 2: Teach the child not to touch it ¦ 3: Keep it loaded for protection ¦ 4: Use a gun-shaped toy lock only
+472 ¦ C: Listen, assess safety and mental health, and involve parents and school ¦ 1: Tell him to fight back at school ¦ 2: Prescribe an analgesic for pain ¦ 3: Ignore it as normal behavior ¦ 4: Delete all of his accounts
+473 ¦ C: Acute stress or post-traumatic stress disorder ¦ 1: ADHD, inattentive type ¦ 2: Autism spectrum disorder ¦ 3: Schizophrenia with psychosis ¦ 4: Bipolar disorder, manic episode
+474 ¦ C: Reassure it isn't their fault, keep routines, avoid conflict, keep both parents involved ¦ 1: Hide the divorce from the child ¦ 2: Blame the other parent openly ¦ 3: Make the child choose a parent ¦ 4: Change schools immediately
+475 ¦ C: Early childhood programs and linkage to benefits such as WIC and Head Start ¦ 1: Wait until school entry ¦ 2: Vitamin supplements only ¦ 3: Behavioral punishments at home ¦ 4: Antipsychotic medication
+476 ¦ C: Non-pharmacologic care, treat NAS as needed, and a plan of safe care ¦ 1: Discharge immediately with no plan ¦ 2: Always separate mother and baby ¦ 3: Always withhold breastfeeding ¦ 4: Give no follow-up after discharge
+477 ¦ C: Bilingual exposure does not cause language delay ¦ 1: Speak only English at home ¦ 2: Delay is expected in bilingual children ¦ 3: Stop one of the languages ¦ 4: A hearing test is never needed
+478 ¦ C: Use honest, concrete language, encourage feelings, and keep routines ¦ 1: Say that she went to sleep ¦ 2: Avoid talking about the death ¦ 3: Send her to boarding school ¦ 4: Medicate with a sedative
+479 ¦ C: Validate, return to school promptly, and use CBT supports for anxiety ¦ 1: Keep home until symptoms stop ¦ 2: Endoscopy for the abdominal pain ¦ 3: A benzodiazepine before school ¦ 4: Homeschool permanently
+480 ¦ C: Impaired school, sleep, relationships or mood despite attempts to cut back ¦ 1: Playing games with friends weekly ¦ 2: Owning a game console at home ¦ 3: Enjoying gaming after school ¦ 4: Knowing the rules of the game well
+481 ¦ C: Check a blood lead level and counsel on safe renovation ¦ 1: Check hemoglobin only ¦ 2: Prescribe iron supplements ¦ 3: Skip testing for now ¦ 4: Test a hair sample for lead
+482 ¦ C: Comprehensive screening, catch-up vaccines, infection testing and trauma care ¦ 1: Treat as any other new patient ¦ 2: No testing is needed ¦ 3: Give only vaccines at the visit ¦ 4: Isolate the family at home
+483 ¦ C: Exclude only for fever, inability to participate, or listed conditions ¦ 1: Always exclude any ill child ¦ 2: Never exclude any child ¦ 3: Exclude for 2 weeks after any illness ¦ 4: Only with a doctor's note
+484 ¦ C: A Plan-Do-Study-Act (PDSA) cycle ¦ 1: A randomized controlled trial ¦ 2: A case-control study ¦ 3: A systematic review ¦ 4: A cohort study
+485 ¦ C: Percentage of eligible patients given a controller at discharge ¦ 1: 30-day readmission rate for asthma ¦ 2: Patient satisfaction score ¦ 3: Length of stay in the hospital ¦ 4: Asthma mortality rate
+486 ¦ C: The rate of return visits or readmission within 72 hours ¦ 1: Average length of stay ¦ 2: Percent of children on the new pathway ¦ 3: Number of staff trained ¦ 4: Number of beds on the unit
+487 ¦ C: Non-random variation, a signal that the process has changed ¦ 1: Normal random variation in the data ¦ 2: Measurement error only ¦ 3: Selection bias in sampling ¦ 4: Confounding by indication
+488 ¦ C: A fishbone diagram ¦ 1: A Pareto chart ¦ 2: A funnel plot ¦ 3: A run chart ¦ 4: A forest plot
+489 ¦ C: Failure Modes and Effects Analysis (FMEA) ¦ 1: Root cause analysis (RCA) ¦ 2: A case-control study ¦ 3: A meta-analysis ¦ 4: A cost-effectiveness analysis
+490 ¦ C: Focus on system fixes, such as separating look-alike products ¦ 1: Terminate the nurse who erred ¦ 2: Ignore the event entirely ¦ 3: Blame the patient's family ¦ 4: Provide individual retraining only
+492 ¦ C: Daily review of line necessity and chlorhexidine skin antisepsis ¦ 1: Routine weekly line replacement ¦ 2: Prophylactic systemic antibiotics ¦ 3: Frequent blood draws from the line ¦ 4: Leaving lines in until discharge
+494 ¦ C: The Swiss cheese model ¦ 1: The Hawthorne effect ¦ 2: The Pareto principle ¦ 3: Bayes theorem ¦ 4: Lead-time bias
+496 ¦ C: Routine chest radiographs and bronchodilators ¦ 1: Nasal suctioning to clear the nose ¦ 2: Oxygen when he is hypoxemic ¦ 3: Hydration support when needed ¦ 4: Observation of the child at home
+497 ¦ C: Teach-back: ask the parent to explain the plan in their own words ¦ 1: Ask 'Do you understand?' ¦ 2: Provide a printed pamphlet only ¦ 3: Speak faster to cover more ¦ 4: Use medical terms for accuracy
+498 ¦ C: Weight-based computerized order entry with pharmacist verification ¦ 1: Handwritten orders for dosing ¦ 2: Using trailing zeros on orders ¦ 3: Verbal orders for all doses ¦ 4: Rounding all doses to whole numbers
+499 ¦ C: A statistical process control chart with enough baseline data ¦ 1: Compare a single before-and-after average ¦ 2: Report anecdotes from the staff ¦ 3: Survey patients only after the change ¦ 4: Rely on expert opinion alone
+500 ¦ C: IgA vasculitis ¦ 1: Immune thrombocytopenia ¦ 2: Meningococcemia ¦ 3: Acute leukemia ¦ 4: Kawasaki disease
+501 ¦ C: Ophthalmology for slit-lamp exam for uveitis ¦ 1: Cardiology for echocardiogram ¦ 2: Nephrology for biopsy ¦ 3: Otolaryngology for hearing ¦ 4: Dermatology for skin exam
+502 ¦ C: Systemic juvenile idiopathic arthritis ¦ 1: Kawasaki disease ¦ 2: Infectious mononucleosis ¦ 3: Systemic lupus erythematosus ¦ 4: Acute rheumatic fever
+503 ¦ C: Macrophage activation syndrome ¦ 1: Bacterial infection only ¦ 2: Drug fever from NSAIDs ¦ 3: Flare of the joint disease ¦ 4: Immune thrombocytopenia
+504 ¦ C: Anti-dsDNA and anti-Smith antibodies ¦ 1: ANA alone is specific ¦ 2: Rheumatoid factor and anti-CCP ¦ 3: ASO titer and anti-DNase B ¦ 4: HLA-B27 and ESR
+505 ¦ C: Renal biopsy to guide therapy for lupus nephritis ¦ 1: Observe with repeat urine in a year ¦ 2: NSAIDs for the proteinuria ¦ 3: Antibiotics for 10 days ¦ 4: Plasma exchange for all patients
+506 ¦ C: Anti-Ro (SSA) antibodies ¦ 1: Anti-dsDNA antibodies ¦ 2: Anti-histone antibodies ¦ 3: Anti-centromere antibodies ¦ 4: Anti-Jo-1 antibodies
+507 ¦ C: Juvenile dermatomyositis ¦ 1: Atopic dermatitis ¦ 2: Muscular dystrophy ¦ 3: Systemic lupus erythematosus ¦ 4: Plaque psoriasis
+508 ¦ C: Pharyngeal or esophageal muscle weakness that raises aspiration risk ¦ 1: Oral thrush from steroids ¦ 2: Reflux disease only ¦ 3: Allergic reaction to a medication ¦ 4: Anxiety-related swallowing

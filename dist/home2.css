@@ -1,0 +1,29 @@
+/* v70 Home: balanced two-column desktop layout */
+.hg2{display:block}
+.hcl>*,.hcr>*{margin-left:0;margin-right:0}
+@media (min-width:1024px){body main.v-home{max-width:1240px;container-type:inline-size;container-name:home}}
+@container home (min-width:880px){
+ .hg2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+ .hcl,.hcr{display:flex;flex-direction:column;gap:16px;min-width:0}
+ .hcl>*,.hcr>*{margin-top:0!important;margin-bottom:0!important}
+ .hcl>.lvslot:empty{display:none}
+ body .v-home .tstrip,body.sp-open .v-home .tstrip{display:block;background:var(--card,#fff);border:1px solid var(--line,#e6e4f2);border-radius:18px;padding:16px 18px;box-shadow:0 2px 10px rgba(30,20,90,.05)}
+ .v-home .hh{padding:4px 2px 0}
+ .v-home .hh .ptitle{font-size:2rem}
+ .v-home .prbanner{min-height:96px}
+ .v-home .qrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+ .v-home .qa{min-height:116px}
+ .v-home .sec{margin-top:0}
+}
+@media (min-width:1600px){body main.v-home{max-width:1360px}}
+.hw-only{display:none!important}
+@container home (min-width:880px){
+ .hw-only{display:block!important}
+ body.sp-open .v-home .hwn{display:none!important}
+ .v-home .hwn .wn{display:block!important;margin:0}
+ .hprog .hwh{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+ .hpg{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:14px;align-items:end}
+ .hpg>div{display:flex;flex-direction:column;gap:2px;min-width:0}
+ .hpg b{font-size:1.6rem;line-height:1.1}
+ .hpg .tbar{margin-top:6px}
+}

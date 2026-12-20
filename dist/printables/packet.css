@@ -1,0 +1,33 @@
+.pkall{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+.pkcount{margin-left:auto;font-weight:700;color:#4b3fd1}
+.mini{min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid #d9d6f2;background:#fff;font:600 .92rem system-ui,sans-serif;cursor:pointer}
+.pklist{display:grid;gap:10px}
+.pkc{border:1.5px solid #e3e1f2;border-left:6px solid var(--k,#6a5cf0);border-radius:14px;background:#fff;overflow:hidden}
+.pkh{display:flex;align-items:center;gap:10px;padding:10px 12px;min-height:52px}
+.pkh label{display:flex;align-items:center;gap:10px;flex:1;font-weight:700;cursor:pointer;min-width:0}
+.pkh input,.pkt input{width:22px;height:22px;accent-color:var(--k,#6a5cf0);flex:0 0 auto}
+.pkn{font-size:.85rem;color:#5b5a72;white-space:nowrap}
+.pkx{min-width:44px;min-height:44px;border:0;background:#f3f1ff;border-radius:10px;font-size:1.1rem;cursor:pointer}
+.pkx[aria-expanded=true]{transform:rotate(90deg)}
+.pkts{display:none;padding:4px 12px 12px 44px;border-top:1px dashed #e3e1f2}
+.pkc.open .pkts{display:block}
+.pkts .pksel{display:flex;gap:8px;margin:8px 0}
+.pkt{display:flex;align-items:center;gap:10px;min-height:40px;cursor:pointer}
+.pkacts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:20px 0 8px;position:sticky;bottom:0;background:linear-gradient(transparent,#fff 30%);padding:16px 0 10px}
+.pk{display:none}
+body.pv .pk{display:block}
+body.pv .pkb{display:none}
+.pk-cover{text-align:left}
+.pk-cover h1{font-size:2rem;margin:.2em 0}
+.pk-toc{columns:2 260px;padding-left:1.2em}.pk-toc li{break-inside:avoid;margin:0 0 6px}.pk-toc small{display:block;color:#555}
+.pk-sheet>h1.pk-h{font-size:1.5rem;margin:28px 0 6px;padding-bottom:4px;border-bottom:3px solid var(--k,#000)}
+@media print{
+ .pkb{display:none!important}.pk{display:block!important}
+ .pk-cover{break-after:page;page-break-after:always}
+ .pk-cover h1{font-size:24pt}
+ .pk-sheet{break-before:page;page-break-before:always}
+ .pk-sheet>h1.pk-h{font-size:17pt;margin:0 0 6pt;border-bottom:2.5px solid #000;color:#000}
+ .pk-ans{break-before:page;page-break-before:always}
+ .pk-ans h3{font-size:11pt;margin:8pt 0 2pt}
+}
+@media (max-width:640px){.pkacts{flex-wrap:nowrap;gap:6px;padding:10px 0 8px}.pkacts .pbtn{padding:0 10px;font-size:.88rem;min-height:44px;white-space:nowrap}#pkcopy{font-size:0;padding:0 12px}#pkcopy::before{content:"🔗";font-size:1.1rem}}

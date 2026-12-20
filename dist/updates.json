@@ -1,0 +1,1233 @@
+[
+ {
+  "id": "acc-aha-prevention-peds-2026",
+  "date": "2026-12-10",
+  "title": "First ACC/AHA pediatric prevention recommendations: 2026 primary prevention guideline",
+  "kind": "Clinical practice guideline (cardiovascular prevention)",
+  "org": "American College of Cardiology / American Heart Association (multisociety)",
+  "cite": "2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Guideline on the Primary Prevention of Cardiovascular Disease (Khera A, Johnson HM, Shaw LJ, et al.), Circulation and JACC, Dec 10, 2026, doi 10.1161/CIR.0000000000001498 (JACC doi 10.1016/j.jacc.2026.08.038; PMID 43165698); replaces the 2019 ACC/AHA guideline. The full text was not accessible (403), so the pediatric recommendations, table numbers and Table 22 were checked against the AHA Guideline Essentials slide set (2026 ACC/AHA primary prevention guideline), lastVerified 2026-12-16. Earlier-lipid-screening \"reasonable\" wording also checked against the AHA \"Top Take-Home Messages for Pediatric Clinicians\" for the 2026 ACC/AHA dyslipidemia guideline (Mar 13, 2026), which also supplies the lipid follow-up details",
+  "url": "https://doi.org/10.1161/CIR.0000000000001498",
+  "topics": [
+   "prev",
+   "cards"
+  ],
+  "prac": "Preventive pediatrics / Cardiology",
+  "ask": "2026 ACC/AHA primary prevention guideline: what does it say about blood pressure, BMI, lipid and diabetes screening in children?",
+  "summary": "The new ACC/AHA primary prevention guideline (Dec 10, 2026) replaces the 2019 version and, for the first time, has a section just for children and adolescents. Its screening ages match what the app already teaches from Bright Futures and NHLBI: blood pressure every year from 3, BMI percentile every year from 2, and lipids for everyone at 9 to 11. With a family history of premature ASCVD, severe hypercholesterolemia or FH, it is reasonable to start lipid screening at age 2. Added to Peds Prism Dec 13, 2026. Corrected Dec 16, 2026 against the AHA Guideline Essentials slide set: the pediatric high-risk conditions table is Table 22 (not Table 19), earlier lipid screening is worded as \"reasonable,\" and the glucose recheck interval was added.",
+  "points": [
+   "<b>Blood pressure:</b> check at least once a year at primary care visits from age 3 (Class 1).",
+   "<b>BMI percentile:</b> check at least once a year from age 2 (Class 1).",
+   "<b>Lipids:</b> screen all children at 9 to 11 years for inherited dyslipidemias such as familial hypercholesterolemia (FH) and for cardiometabolic risk (Class 1, B-NR). For children with a family history of premature ASCVD, severe hypercholesterolemia or FH, it is <i>reasonable</i> to start screening at age 2 (Table 5). The 9-to-11 recommendation's footnote says \"Initial screening for children age of 2 years for children with family history of a first- or second-degree family member with premature ASCVD or severe dyslipidemia or FH,\" but that footnote has no class of its own.",
+   "<b>Lipid follow-up (2026 ACC/AHA dyslipidemia guideline, Mar 2026):</b> screen again at 19 and then at least every 5 years. Nonfasting samples are usually fine; non-HDL-C works fasting or not. For a child 8 or older with LDL-C of 160 mg/dL or more and a picture consistent with FH, a statin is recommended if 3 to 6 months of lifestyle change doesn't lower LDL-C enough.",
+   "<b>Diabetes screening:</b> from age 10 or puberty onset (whichever comes first), if BMI is at or above the 85th percentile and there's at least 1 risk factor (family history of diabetes or signs of insulin resistance), checking HbA1c or fasting glucose can be useful (Class 2a, B-NR). If tests are normal, repeat testing at a minimum of 3-year intervals (or more frequently if BMI is increasing or risk factor profile is worsening).",
+   "<b>Health behaviors:</b> ask about sleep duration yearly from age 1 (Class 2a) and physical activity yearly from age 3 (Class 1). Children 3 to 5 should be active throughout the day; ages 6 to 17 need at least 60 minutes of moderate-to-vigorous activity daily (both Class 1, B-NR). For ages 6 to 17 who can't meet that, being physically active, even if less than the recommended amount, can be beneficial (Class 2a, C-LD).",
+   "<b>Diet:</b> from age 1, a pattern built on minimally processed vegetables, fruits, legumes, whole grains, nuts and unsaturated fats, with saturated fats swapped for mono- and polyunsaturated fats. Avoid sugar-sweetened beverages at every age; limit sodium from 6 months.",
+   "<b>Family history:</b> in children 2 years and older and adolescents, assess a family history of ASCVD routinely to identify FH and other inherited causes of premature ASCVD (Class 1, B-NR; Section 3.3.4).",
+   "<b>Tobacco and vaping:</b> counsel caregivers about a smoke-free home starting before conception, and give the child active anti-smoking advice from age 5 (Class 1, B-NR). Screen for tobacco-containing and other recreational inhaled products, including electronic nicotine delivery systems (ENDS) such as electronic cigarettes, at every primary care visit from age 11 (Class 1, B-NR). In youth and young adults using ENDS, counseling on nicotine addiction and the increased risk of later use of combustible cigarettes or recreational drugs can be beneficial (Class 2a, B-NR).",
+   "<b>Psychological health:</b> routine assessment of psychological health, including depression, anxiety, chronic stress and social isolation, is recommended in children and adolescents (Class 1, B-NR; no age given).",
+   "<b>Kidney function:</b> the guideline's screening and surveillance table (Table 5) lists \"No screening recommendation\" for kidney function (CKD screening) in children.",
+   "<b>High-risk conditions:</b> \"For all children and adolescents, the presence of ≥1 elevated ASCVD risk conditions (Table 22) can be used to guide individualized preventive interventions, including lifestyle recommendations, pharmacotherapy, and closer surveillance\" (Class 2a, B-NR; Section 5.5). Table 22 is the pediatric high-risk conditions table; the guideline's Table 19 is about sleep health assessment.",
+   "<b>Table 22.</b> Health Conditions in Children and Adolescents Associated with increased Future ASCVD Risk (modified from de Ferranti et al and Kavey et al)<div class=\"tscroll\"><table><tr><th>Risk category</th><th>Condition</th></tr><tr><td>High cardiovascular risk</td><td>• Homozygous FH (HoFH)<br>• End-stage renal disease/chronic kidney disease<br>• Type 1 or type 2 diabetes (T1D or T2D)<br>• Kawasaki disease with persistent large aneurysms (particularly if resistant to IVIG therapy and male)<br>• Solid-organ transplant vasculopathy<br>• Childhood cancer survivor (stem cell recipient)</td></tr><tr><td>Moderate cardiovascular risk</td><td>• Severe obesity<br>• Heterozygous FH (HeFH)<br>• Confirmed hypertension<br>• Coarctation<br>• Elevated lipoprotein (a)<br>• Nephrotic syndrome<br>• Childhood cancer survivor (radiation exposure)</td></tr><tr><td>At cardiovascular risk</td><td>• Obesity<br>• Metabolic dysfunction-associated steatotic liver disease (MASLD)<br>• PMOS (previously PCOS)<br>• Juvenile idiopathic arthritis<br>• SLE<br>• Inflammatory bowel disease<br>• Childhood cancer (cardiotoxic chemotherapy)<br>• Kawasaki disease with small or regressed aneurysms<br>• HIV<br>• Congenital heart disease, status post (s/p) coronary artery translocation or aortic coarctation<br>• Adverse childhood exposure (&gt;4 adverse exposures)</td></tr></table></div>",
+   "<b>Exam angle:</b> the ABP outline still follows Bright Futures and the 2011 NHLBI panel. The core ages in this guideline (BP from 3, BMI from 2, lipids at 9 to 11, targeted lipids from 2) are the same, so existing answers stand."
+  ],
+  "table": {
+   "caption": "2026 ACC/AHA primary prevention: pediatric screening at a glance",
+   "head": [
+    "What",
+    "Who / when",
+    "Strength"
+   ],
+   "rows": [
+    [
+     "Blood pressure",
+     "At least yearly from age 3",
+     "Class 1"
+    ],
+    [
+     "BMI percentile",
+     "At least yearly from age 2",
+     "Class 1"
+    ],
+    [
+     "Lipid profile",
+     "Everyone at 9–11 years",
+     "Class 1"
+    ],
+    [
+     "Lipid profile (earlier)",
+     "Reasonable to start at age 2 with a family history of premature ASCVD, severe hypercholesterolemia or FH",
+     "Reasonable (Table 5)"
+    ],
+    [
+     "HbA1c or fasting glucose",
+     "From age 10 or puberty (whichever is first) with BMI at or above the 85th percentile plus at least 1 diabetes risk factor; if normal, repeat at least every 3 years (sooner if BMI is rising or risk factors are worsening)",
+     "Class 2a"
+    ],
+    [
+     "Sleep duration",
+     "Ask yearly from age 1",
+     "Class 2a"
+    ],
+    [
+     "Physical activity",
+     "Ask yearly from age 3; ages 6–17: at least 60 min moderate-to-vigorous activity daily",
+     "Class 1"
+    ],
+    [
+     "Tobacco and vaping",
+     "Screen at every primary care visit from age 11",
+     "Class 1"
+    ],
+    [
+     "Family history of ASCVD",
+     "Assess routinely from age 2",
+     "Class 1"
+    ],
+    [
+     "Anti-smoking advice",
+     "To the child from age 5",
+     "Class 1"
+    ],
+    [
+     "Psychological health",
+     "Routine assessment (no age given)",
+     "Class 1"
+    ],
+    [
+     "Kidney function (CKD screening)",
+     "No screening recommendation",
+     "—"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "early-mmr-aap-2026",
+  "date": "2026-12-09",
+  "title": "Early MMR (Dose 0) now extends to some domestic travel: AAP Dec 2026",
+  "kind": "Emerging Issue Brief (vaccine guidance)",
+  "org": "American Academy of Pediatrics (Red Book Online)",
+  "cite": "AAP Red Book Online Emerging Issue Brief: Early Administration of MMR Vaccine, Dec 9, 2026 (also summarized on the AAP Measles Vaccine page and in AAP News, Dec 9, 2026)",
+  "url": "https://publications.aap.org/redbook/resources/36740",
+  "topics": [
+   "id",
+   "prev"
+  ],
+  "prac": "Infectious disease",
+  "ask": "AAP Dec 2026 early MMR guidance: when should a 6- to 11-month-old get Dose 0, and when can Dose 2 be moved up?",
+  "summary": "Because measles is spreading widely in the US again, the AAP has widened its early-MMR advice. Before, Dose 0 at 6 through 11 months was for international travel or living in an outbreak setting. Now it also applies to travel within the US to areas with community-wide outbreaks, and it may be considered for long-distance domestic trips by plane, train or bus. Added to Peds Prism Dec 10, 2026, checked against the Red Book brief text.",
+  "points": [
+   "<b>Who should be offered early MMR:</b> children traveling internationally, and children living in or traveling to US areas where public health officials say an outbreak is affecting the community at large. They get Dose 0 at 6 through 11 months, Dose 1 at 12 months (and at least 28 days after Dose 0), and Dose 2 at least 28 days after Dose 1, based on risk.",
+   "<b>May be considered:</b> long-distance domestic travel by plane, train or bus. The risk is very low when traveling within or to areas with little or no spread, and higher when traveling within or to areas of higher spread, or alongside travelers from them. Discuss risks and benefits with the family.",
+   "<b>No substantially increased risk:</b> car travel within the US to areas not named as community-wide outbreak areas, and local or regional public transit outside those areas.",
+   "<b>Timing:</b> if possible, give at least 1 MMR dose 2 weeks or more before departure.",
+   "<b>Counting doses:</b> Dose 0 doesn't count toward the 2-dose series. A child who gets 2 doses on or after the first birthday, at least 28 days apart, is fully vaccinated and doesn't need another dose at 4 to 6 years.",
+   "<b>Immune blunting:</b> doses given before age 1, especially at 6 through 8 months, can lead to lower antibody levels that fade faster, even after later doses. The clinical significance is unknown, so weigh this against the benefit of early protection.",
+   "<b>Product:</b> use MMR only for Dose 0. MMRV isn't approved under 12 months. If MMRV is used at 12 months or older, doses must be at least 3 months apart; use MMR for an accelerated Dose 2 given 28 to 90 days after Dose 1.",
+   "<b>Exam angle:</b> routine MMR is still 12 to 15 months and 4 to 6 years. Don't order measles titers for a child with unknown vaccine status; just vaccinate."
+  ],
+  "table": {
+   "caption": "AAP Dec 9, 2026: early MMR by situation",
+   "head": [
+    "Situation",
+    "Dose 0 (6–11 mo)",
+    "Early Dose 2",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "International travel",
+     "Offer",
+     "Offer (at least 28 days after Dose 1)",
+     "Give at least 2 weeks before departure if possible"
+    ],
+    [
+     "Living in or traveling to a US area with a community-wide outbreak",
+     "Offer",
+     "Offer, based on risk (at least 28 days after Dose 1)",
+     "Outbreak status as defined by public health officials"
+    ],
+    [
+     "Long-distance domestic travel by plane, train or bus",
+     "May consider",
+     "May consider",
+     "Higher risk if going to or within areas of higher spread"
+    ],
+    [
+     "Car travel to non-outbreak areas; local transit outside outbreak areas",
+     "Not needed for this reason",
+     "Not needed for this reason",
+     "No substantially increased risk"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "covid-antivirals-peds-idsa-2026",
+  "date": "2026-12-07",
+  "title": "COVID-19 antivirals for children: IDSA 2026 pediatric update",
+  "kind": "Clinical Practice Guideline update",
+  "org": "Infectious Diseases Society of America (endorsed by PIDS)",
+  "cite": "IDSA Guidelines on the Treatment and Management of Patients with COVID-19, focused update: Antivirals for Mild to Moderate COVID-19 in Infants, Children, and Adolescents (Nakamura MM, Chiotos K, MacBrayne C, et al.; endorsed by PIDS, SHEA and SCCM). Posted on the IDSA guideline page Sep 23, 2026; published in Clin Infect Dis Dec 7, 2026 (doi:10.1093/cid/ciag616, PMID 43147590)",
+  "url": "https://www.idsociety.org/practice-guideline/covid-19-guideline-treatment-and-management/",
+  "topics": [
+   "id"
+  ],
+  "prac": "Infectious disease",
+  "ask": "IDSA 2026 pediatric COVID-19 antivirals: which children with mild to moderate COVID-19 should get remdesivir or nirmatrelvir/ritonavir?",
+  "summary": "IDSA has added a pediatric section to its COVID-19 treatment guideline: 8 new recommendations on antivirals for mild to moderate COVID-19 in infants, children and adolescents, sorted by age and by how likely the child is to get seriously ill. Children at high risk should get an antiviral. Those with no risk factors get supportive care only. Added to Peds Prism Dec 8, 2026, checked against the recommendation text and risk tables on the IDSA guideline page.",
+  "points": [
+   "<b>Two drugs, two windows:</b> nirmatrelvir/ritonavir (Paxlovid) is an option only for adolescents 12 to under 18 years who weigh at least 40 kg, started within 5 days of symptoms (FDA emergency use authorization in this age group). Remdesivir can be used at any age, started within 7 days, as a 3-day IV course.",
+   "<b>High risk (strong recommendation, moderate certainty):</b> give an antiviral. That means remdesivir at any age, or nirmatrelvir/ritonavir for an eligible adolescent. High risk means profound immune compromise: SCID, agammaglobulinemia, a blood cancer on intensive therapy, HIV with CD4 under 15% or under 200, a stem cell transplant less than 6 months ago or active GVHD, recent B- or T-cell depleting drugs or CAR-T, or high-dose steroids for 4 weeks or more.",
+   "<b>Increased but not high risk (conditional, low certainty):</b> examples are significant heart disease, chronic lung disease other than asthma, diabetes, obesity, Down syndrome and other neurodevelopmental conditions, sickle cell disease, ESRD, moderate immune compromise, pregnancy, and prematurity with lasting organ effects. For <b>infants</b>, any one of these is enough to suggest remdesivir. For older children and adolescents, IDSA suggests an antiviral only when there are <b>several</b> such factors.",
+   "<b>One factor or none:</b> for children and adolescents with just one increased-risk factor, or none, IDSA suggests not giving antivirals. Supportive care is enough, since most of these children don't get severely ill.",
+   "<b>Practical points:</b> infants under 1 year and adolescents are at higher risk than young children. Screen for drug interactions before nirmatrelvir/ritonavir (ritonavir is a strong CYP3A inhibitor). Families may reasonably decline remdesivir when the expected benefit is small, because it means 3 days of infusions."
+  ],
+  "table": {
+   "caption": "IDSA 2026: antivirals for mild to moderate COVID-19 in children",
+   "head": [
+    "Risk group",
+    "Infants (<12 mo)",
+    "Children and adolescents",
+    "Strength"
+   ],
+   "rows": [
+    [
+     "High risk (profound immune compromise)",
+     "Remdesivir",
+     "Remdesivir; or nirmatrelvir/ritonavir if 12 y or older and 40 kg or more",
+     "Strong, moderate certainty"
+    ],
+    [
+     "Several increased-risk factors",
+     "Remdesivir",
+     "Remdesivir or nirmatrelvir/ritonavir (adolescents)",
+     "Conditional, low certainty"
+    ],
+    [
+     "One increased-risk factor",
+     "Remdesivir (any factor)",
+     "No antiviral",
+     "Conditional, low certainty"
+    ],
+    [
+     "No risk factors",
+     "No antiviral",
+     "No antiviral",
+     "Conditional, low certainty"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ispad-dka-2026",
+  "date": "2026-12-03",
+  "title": "DKA and HHS: ISPAD 2026 guideline update",
+  "kind": "Clinical Practice Consensus Guideline",
+  "org": "International Society for Pediatric and Adolescent Diabetes (ISPAD)",
+  "cite": "ISPAD Clinical Practice Consensus Guidelines 2026: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State (Glaser N, Novoa-Medina Y, Alonso GT, et al.). Horm Res Paediatr, published online Dec 3, 2026, doi:10.1159/hrp/adaag078, PMID 43131056. Builds on the ISPAD 2022 chapter (doi:10.1111/pedi.13406)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43131056/",
+  "topics": [
+   "endo",
+   "emerg"
+  ],
+  "prac": "Endocrine/Genetics",
+  "ask": "ISPAD 2026 DKA and HHS update: what changed from 2022 (mild and hyperosmolar DKA, HHS pH cutoff, HHS fluids, CGM, early basal insulin)?",
+  "summary": "ISPAD has updated its 2022 chapter on diabetic ketoacidosis (DKA) and hyperglycemic hyperosmolar state (HHS) in children, adolescents and young adults. The headline changes: treatment options matched to how DKA presents (mild DKA, hyperosmolar DKA), a stricter HHS pH cutoff, wider fluid choices for HHS, a role for CGM, and early basal insulin. Added to Peds Prism Dec 4, 2026, from the published abstract only. The full text is on the journal site and wasn't reviewed, so fluid rates, insulin doses and potassium rules in the app still follow ISPAD 2022 until it's checked.",
+  "points": [
+   "<b>Treatment matched to the presentation:</b> ISPAD now gives expanded treatment options based on the biochemical picture at arrival, including mild DKA and hyperosmolar DKA, rather than one approach for every case.",
+   "<b>HHS diagnosis:</b> the pH cutoff is now venous pH above 7.30, matching adult HHS criteria. ISPAD 2022 used venous pH above 7.25 (arterial above 7.30).",
+   "<b>HHS fluids:</b> rehydration options are wider: anything from 0.45% to 0.9% saline.",
+   "<b>CGM:</b> continuous glucose monitoring is described as a complementary tool for watching glucose during DKA treatment and for preventing DKA.",
+   "<b>Early basal insulin:</b> starting basal (long-acting) insulin early, while the IV insulin infusion is still running, makes the switch to subcutaneous insulin easier once DKA resolves.",
+   "<b>Not changed in the app yet:</b> the board basics on the existing cards (fluids before insulin, no insulin bolus, potassium replacement, spotting and treating cerebral edema) come from ISPAD 2022. They'll be rechecked against the 2026 full text."
+  ],
+  "table": {
+   "caption": "ISPAD 2026 DKA/HHS: what changed (from the abstract)",
+   "head": [
+    "Topic",
+    "ISPAD 2026",
+    "Before (ISPAD 2022)"
+   ],
+   "rows": [
+    [
+     "HHS pH cutoff",
+     "Venous pH >7.30 (same as adult criteria)",
+     "Venous pH >7.25; arterial pH >7.30"
+    ],
+    [
+     "HHS rehydration fluid",
+     "0.45% to 0.9% saline (wider choice)",
+     "Not compared in the abstract"
+    ],
+    [
+     "Type of DKA",
+     "Separate options for mild DKA and hyperosmolar DKA",
+     "Standard DKA approach; 2022 already said hyperosmolar DKA needs different treatment"
+    ],
+    [
+     "Glucose monitoring",
+     "CGM as a complementary tool during treatment and for prevention",
+     "Not compared in the abstract"
+    ],
+    [
+     "Moving to SC insulin",
+     "Basal insulin early, during the IV insulin infusion",
+     "Not compared in the abstract"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "qbank-2026-10",
+  "date": "2026-10-26",
+  "title": "Question bank: 1,098 original questions, timed blocks, mock exam and MOCA-Peds style mode",
+  "kind": "App update",
+  "org": "Peds Prism",
+  "cite": "Peds Prism release notes, Oct 26, 2026",
+  "url": "https://peds-prism.pages.dev/",
+  "topics": [],
+  "ask": "How should I use Tutor, Timed test and Mock exam modes for board prep?",
+  "summary": "Practice now draws on 1,098 original questions covering all 24 ABP content-outline domains, with a separate pool of 40 questions in the MOCA-Peds style.",
+  "points": [
+   "<b>Modes:</b> Tutor (feedback after each question), Timed test (blocks, no feedback until the block ends, then a block review) and a resumable ABP-weighted Mock exam.",
+   "<b>Study tools:</b> confidence rating, flag and personal note, cross out options, and a Redo pool of missed, flagged and low-confidence questions.",
+   "<b>Readiness range:</b> the analytics page shows weighted accuracy with an uncertainty range. It is practice data only, not a prediction of an exam result.",
+   "<b>Analytics:</b> accuracy by ABP domain with exam weights, 14-day trend, confidence calibration, seen vs. total and weak areas.",
+   "<b>Every option explained:</b> new questions say why each wrong answer is wrong. Answer options were rebalanced so length is not a clue.",
+   "<b>MOCA-Peds style:</b> up to 20 questions per quarter, a 5-minute timer, an optional 30-minute yearly time bank, rationale with a reference link after each question, and confidence and relevance ratings. Editable, and not affiliated with the ABP.",
+   "<b>Provenance and errors:</b> every explanation shows whether the question is original, that it was drafted with AI assistance and that clinician review is pending, the update date and sources. “Report an error” saves your note on this device and can send it anonymously."
+  ],
+  "key": true
+ },
+ {
+  "id": "uti-2026",
+  "date": "2026-09-28",
+  "title": "New AAP guideline for UTI, 8 days to 5 years",
+  "kind": "Clinical Practice Guideline",
+  "org": "American Academy of Pediatrics (Subcommittee on UTI)",
+  "cite": "Alverson B, et al. Pediatrics. 2026;158(4):e2026078565",
+  "url": "https://doi.org/10.1542/peds.2026-078565",
+  "topics": [
+   "renal",
+   "id"
+  ],
+  "prac": "General peds",
+  "ask": "AAP 2026 UTI guideline for children 8 days to 5 years: what changed?",
+  "summary": "Replaces the 2011 guideline, which covered 2–24 months. The new one covers well-appearing children 8 days–5 years without complex medical conditions. It favors oral antibiotics, shorter courses and fewer VCUGs.",
+  "points": [
+   "<b>Who:</b> low-complexity children 8 days–5 years. Race is no longer part of the risk estimate.",
+   "<b>Culture threshold:</b> for a catheter or suprapubic specimen, ≥10,000 CFU/mL of one uropathogen now counts (it was 50,000), together with an abnormal UA. For clean catch the threshold is ≥100,000.",
+   "<b>Route:</b> for >28 days to 5 years, oral is preferred over IV (strong recommendation). For 8–28 days, start parenteral and switch to oral early.",
+   "<b>Imaging:</b> get a renal/bladder ultrasound after the first febrile UTI. Don't do a routine VCUG if that ultrasound is normal. A VCUG is for an abnormal ultrasound or a second febrile UTI.",
+   "<b>Prophylaxis:</b> not routine for low-grade (I–II) VUR without bladder/bowel dysfunction. Always screen for and treat constipation and bladder/bowel dysfunction."
+  ],
+  "table": {
+   "caption": "Treatment duration at a glance (AAP 2026)",
+   "head": [
+    "Situation",
+    "Usual course"
+   ],
+   "rows": [
+    [
+     "Afebrile cystitis, age ≥2 y",
+     "3–5 days"
+    ],
+    [
+     "Febrile UTI, 2–24 mo",
+     "5–7 days"
+    ],
+    [
+     "Pyelonephritis, age ≥2 y",
+     "5–7 days"
+    ],
+    [
+     "Age 8 days–2 mo, GU anomaly, bacteremia or slow response",
+     "7–14 days"
+    ]
+   ]
+  },
+  "key": true
+ },
+ {
+  "id": "ccmv-2026",
+  "date": "2026-09-21",
+  "title": "Congenital CMV: who to test and when to treat",
+  "kind": "Clinical Report",
+  "org": "AAP Committee on Infectious Diseases, Committee on Fetus and Newborn, Section on Otolaryngology, Council on Children With Disabilities",
+  "cite": "Tesini BL, et al. Pediatrics. 2026;158(4):e2026078595",
+  "url": "https://doi.org/10.1542/peds.2026-078595",
+  "topics": [
+   "neo",
+   "id"
+  ],
+  "prac": "Infectious disease",
+  "ask": "AAP 2026 congenital CMV clinical report: testing and valganciclovir",
+  "summary": "The AAP endorses hearing-targeted plus expanded newborn CMV testing. It also gives clear severity categories that guide antiviral therapy.",
+  "points": [
+   "<b>Diagnose by 21 days</b> with CMV PCR on urine, saliva or blood. After 21 days you can't tell congenital from postnatal infection.",
+   "<b>Test if any:</b> failed newborn hearing screen; maternal HIV or CMV during pregnancy; CNS or intra-abdominal imaging findings; unexplained hepatosplenomegaly, petechiae, thrombocytopenia, high LFTs or direct bilirubin; birth weight or head circumference <10th percentile. Consider testing all VLBW preterm infants by 21 days.",
+   "<b>Moderate–severe disease:</b> oral valganciclovir for 6 months, started as early as possible and within 13 weeks of birth. Check the ANC regularly because neutropenia is the main toxicity.",
+   "<b>Isolated hearing loss:</b> a 6-week course started within 13 weeks may be offered after shared decision-making. It's not automatic.",
+   "<b>Mild disease or asymptomatic infection:</b> antivirals aren't routine. Discuss with peds ID and arrange serial hearing follow-up."
+  ],
+  "key": true
+ },
+ {
+  "id": "covid-2026-27",
+  "date": "2026-10-19",
+  "title": "AAP COVID-19 vaccine recommendations for 2026–2027",
+  "kind": "Policy Statement",
+  "org": "AAP Committee on Infectious Diseases",
+  "cite": "AAP COID. Pediatrics. 2026; doi:10.1542/peds.2026-079045",
+  "url": "https://doi.org/10.1542/peds.2026-079045",
+  "topics": [
+   "prev",
+   "id"
+  ],
+  "prac": "Infectious disease",
+  "ask": "AAP 2026–2027 COVID-19 vaccine recommendations for children",
+  "summary": "The AAP's own season guidance, which separates healthy young toddlers from older children.",
+  "points": [
+   "<b>6–23 months:</b> recommended for all without a contraindication. Complete the primary series, or give 1 updated dose if it's already complete (≥8 weeks after the last dose).",
+   "<b>2–18 years:</b> 1 dose recommended if high risk, never vaccinated, living in a congregate setting, or living with a high-risk contact. Other children should be offered a dose if the family wants it.",
+   "Moderately or severely immunocompromised children need ≥2 doses.",
+   "Use the current age-appropriate vaccine. It can be given at the same visit as the flu vaccine."
+  ],
+  "key": true
+ },
+ {
+  "id": "rawmilk-2026",
+  "date": "2026-10-05",
+  "title": "Raw (unpasteurized) milk: pasteurized only for pregnancy and childhood",
+  "kind": "Policy Statement",
+  "org": "AAP Committee on Infectious Diseases & Committee on Nutrition",
+  "cite": "Ratner AJ, Sardi A, Corkins MR, et al. Pediatrics. 2026; e2026079036",
+  "url": "https://doi.org/10.1542/peds.2026-079036",
+  "topics": [
+   "prev",
+   "id"
+  ],
+  "prac": "Infectious disease",
+  "ask": "Raw milk risks in pregnancy and children: pathogens to know",
+  "summary": "This update strengthens the AAP's long-standing position: pregnant people, breastfeeding parents, infants, children, adolescents and young adults should have only pasteurized milk and milk products.",
+  "points": [
+   "<b>Pathogens to link with raw milk:</b> Campylobacter (most outbreaks), Salmonella, E. coli O157 (can lead to HUS in young children), Listeria, Brucella, and Toxoplasma from goat milk. Avian influenza H5N1 has been found in raw milk too.",
+   "<b>Pregnancy:</b> listeriosis is far more common and can cause miscarriage, stillbirth, preterm birth and neonatal sepsis or meningitis. That's why pregnant patients should avoid unpasteurized soft cheeses.",
+   "<b>No nutrition advantage:</b> pasteurization doesn't meaningfully change milk's nutrients. Raw milk does not prevent allergies.",
+   "The AAP supports a US ban on selling raw milk and unpasteurized soft cheeses."
+  ]
+ },
+ {
+  "id": "oral-adol-2026",
+  "date": "2026-10-19",
+  "title": "Oral health for adolescents",
+  "kind": "Clinical Report",
+  "org": "AAP Section on Oral Health & Council on Adolescents and Young Adults",
+  "cite": "Fisher-Owens SA, Sarvas EW, Breuner CC. Pediatrics. 2026; doi:10.1542/peds.2026-079040",
+  "url": "https://doi.org/10.1542/peds.2026-079040",
+  "topics": [
+   "adol",
+   "prev"
+  ],
+  "prac": "Adolescent medicine",
+  "ask": "Adolescent oral health counseling at well visits",
+  "summary": "Asks pediatricians to make mouth checks and counseling part of every adolescent well visit.",
+  "points": [
+   "Encourage brushing twice a day with fluoride toothpaste, flossing, fewer sugary drinks and a <b>dental home</b> with regular visits.",
+   "Recommend a <b>properly fitted mouthguard</b> for contact and recreational sports.",
+   "Ask about nicotine and vaping, cannabis, alcohol and other drugs, and sexual activity. These raise the risk of caries, gum disease, oral infections and oral cancers.",
+   "Youth in foster care, those experiencing homelessness, those in juvenile justice, immigrant youth and those with special health care needs have the hardest time getting dental care."
+  ]
+ },
+ {
+  "id": "acip-status-2026",
+  "date": "2026-10-09",
+  "title": "Immunization schedule status check",
+  "kind": "Status note",
+  "org": "CDC (ACIP meetings page)",
+  "cite": "CDC ACIP meetings page, updated Oct 9, 2026",
+  "url": "https://www.cdc.gov/acip/meetings/",
+  "topics": [
+   "prev"
+  ],
+  "prac": "",
+  "ask": "Routine childhood immunization schedule: high-yield timing rules",
+  "summary": "CDC cancelled the October 2026 ACIP meeting, and ACIP hasn't voted on anything in 2026 so far. The next meeting is listed for February 24–26, 2027.",
+  "points": [
+   "The routine schedule in the app's Vaccine grid, including the universal hepatitis B birth dose, is unchanged and is still the standard to study.",
+   "The AAP publishes its own childhood schedule, and its policy statements (like the COVID-19 one above) give season-specific guidance.",
+   "We'll recheck after the next ACIP meeting or any court ruling."
+  ]
+ },
+ {
+  "id": "rsv-2026-27",
+  "date": "2026-10-26",
+  "title": "RSV prevention 2026–27: wider second-season list",
+  "kind": "Policy Statement",
+  "org": "American Academy of Pediatrics (Committee on Infectious Diseases)",
+  "cite": "AAP COID. Pediatrics. 2026; e2026079047 (online Sept 2026; issue Oct 26, 2026)",
+  "url": "https://doi.org/10.1542/peds.2026-079047",
+  "topics": [
+   "prev",
+   "id",
+   "neo"
+  ],
+  "prac": "Infectious disease",
+  "ask": "AAP 2026–27 RSV prevention: who gets nirsevimab or clesrovimab, and what changed for the second season?",
+  "summary": "One RSV monoclonal antibody dose is recommended for every infant under 8 months in their first season unless the mother was vaccinated at least 14 days before birth. The second-season high-risk list now covers more children.",
+  "points": [
+   "<b>First season (&lt;8 mo):</b> nirsevimab or clesrovimab, single dose, no preference. Give if the mother had no RSVpreF this pregnancy, her status is unknown, or the baby was born &lt;14 days after her dose.",
+   "<b>New second-season groups (8–19 mo):</b> born &lt;32 weeks 0 days (no support needed), hemodynamically significant CHD, anatomic pulmonary abnormality or neuromuscular disorder, Down syndrome or similar chromosomal conditions.",
+   "<b>Still on the list:</b> chronic lung disease of prematurity needing support in the 6 months before the season, severe immunocompromise, CF with severe lung disease or weight-for-length &lt;10th percentile, and American Indian/Alaska Native children.",
+   "<b>Second season = nirsevimab only.</b> Give it regardless of the mother's vaccine or a first-season dose.",
+   "<b>Timing:</b> Oct 1–Mar 31 in most of the US. Florida and other tropical areas follow local seasonality. Born in season → dose in the first week, ideally before discharge. Ages are chronologic.",
+   "<b>Other rules:</b> give it even after prior RSV infection once recovered; repeat after bypass, ECMO or plasmapheresis; coadminister with routine vaccines."
+  ],
+  "table": {
+   "caption": "RSV antibody at a glance (AAP 2026–27)",
+   "head": [
+    "Who",
+    "Product",
+    "Note"
+   ],
+   "rows": [
+    [
+     "<8 mo, first season",
+     "Nirsevimab or clesrovimab",
+     "Skip if mother vaccinated ≥14 d before birth"
+    ],
+    [
+     "8–19 mo, high risk, second season",
+     "Nirsevimab only",
+     "Expanded list in 2026"
+    ],
+    [
+     "8–19 mo, not high risk",
+     "None",
+     "No second-season dose"
+    ]
+   ]
+  },
+  "key": true
+ },
+ {
+  "id": "flu-2026-27",
+  "date": "2026-10-26",
+  "title": "Influenza 2026–27: trivalent vaccines, clearer antiviral rules",
+  "kind": "Policy Statement",
+  "org": "American Academy of Pediatrics (Committee on Infectious Diseases)",
+  "cite": "AAP COID. Pediatrics. 2026; e2026078778 (online Aug 10, 2026; issue Oct 26, 2026)",
+  "url": "https://doi.org/10.1542/peds.2026-078778",
+  "topics": [
+   "prev",
+   "id"
+  ],
+  "prac": "Infectious disease",
+  "ask": "AAP 2026–27 influenza recommendations: vaccine doses, LAIV limits and antiviral treatment",
+  "summary": "Annual influenza vaccine for everyone 6 months and older, using any licensed age-appropriate product as soon as it's available. Antivirals go to hospitalized and high-risk children right away, however long they've been ill.",
+  "points": [
+   "<b>Vaccines:</b> all US vaccines are trivalent this season. No product is preferred, and don't delay to get a thimerosal-free one. Afluria is gone. The new mRNA flu vaccine is for adults ≥50 only.",
+   "<b>Doses:</b> unchanged. Ages 6 mo–8 y need 2 doses ≥4 weeks apart if they've had fewer than 2 lifetime doses before July 1, 2026; otherwise 1 dose. Doses may be mixed products, and a dose up to 4 days early counts.",
+   "<b>LAIV:</b> only for healthy, nonpregnant people ≥2 y. Not for immunocompromised children or listed chronic conditions such as asthma or recent wheeze under 5. Egg allergy needs no special precautions.",
+   "<b>Safety label (FDA, Jan 2026):</b> a small excess of febrile seizures on the day after inactivated vaccine at 6 mo–4 y (about 1 per 22,600 trivalent doses).",
+   "<b>Treatment:</b> antivirals for hospitalized, severe/progressive and high-risk outpatients ASAP, whatever the illness duration or vaccine status. It's an option for any outpatient. Oseltamivir is first choice; single-dose baloxavir is an option for nonhospitalized children ≥5 y.",
+   "<b>Chemoprophylaxis:</b> an option mainly for exposed high-risk children who are unvaccinated or unlikely to respond. Not generally indicated under 3 months."
+  ],
+  "table": {
+   "caption": "How many influenza vaccine doses this season?",
+   "head": [
+    "Age",
+    "Prior doses (before Jul 1, 2026)",
+    "Doses now"
+   ],
+   "rows": [
+    [
+     "6 mo–8 y",
+     "Fewer than 2, or unknown",
+     "2 (≥4 wk apart)"
+    ],
+    [
+     "6 mo–8 y",
+     "2 or more",
+     "1"
+    ],
+    [
+     "≥9 y",
+     "Any",
+     "1"
+    ]
+   ]
+  },
+  "key": true
+ },
+ {
+  "id": "cap-effusion-2026",
+  "date": "2026-02-24",
+  "title": "Pediatric pneumonia with effusion or empyema (IDSA/PIDS)",
+  "kind": "Clinical Practice Guideline (part 1)",
+  "org": "IDSA and Pediatric Infectious Diseases Society",
+  "cite": "IDSA/PIDS. 2026 Guideline Update on Management of CAP in Infants and Children >3 Months (part 1). Clin Infect Dis. 2026; doi:10.1093/cid/ciag186 (Feb 24, 2026)",
+  "url": "https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-in-infants-and-children",
+  "topics": [
+   "pulm",
+   "id"
+  ],
+  "prac": "Infectious disease",
+  "ask": "IDSA/PIDS 2026: managing parapneumonic effusion and empyema in children",
+  "summary": "The first part of the update to the 2011 pediatric CAP guideline (children over 3 months) covers pneumonia with parapneumonic effusion or empyema. Added on a catch-up pass because it's board-relevant.",
+  "points": [
+   "<b>Imaging:</b> chest ultrasound rather than CT/MRI for moderate–large effusions. No extra imaging for small effusions with mild symptoms.",
+   "<b>Drain or watch:</b> observe small, uncomplicated effusions on antibiotics. Drain moderate effusions with respiratory distress, large effusions, or pus.",
+   "<b>How to drain:</b> chest tube plus intrapleural fibrinolytic first in most cases. VATS is for extensive loculation or failure.",
+   "<b>Details:</b> small-bore (≤12 Fr) tubes; tPA alone rather than tPA + DNase."
+  ]
+ },
+ {
+  "id": "parental-sud-2026",
+  "date": "2026-10-26",
+  "title": "Caring for children when a parent uses substances",
+  "kind": "Clinical Report",
+  "org": "AAP Council on Child Abuse and Neglect & Committee on Substance Use and Prevention",
+  "cite": "Schiff DM, Farst KJ, Kellogg ND, Smith VC, et al. Pediatrics. 2026; e2026079038",
+  "url": "https://doi.org/10.1542/peds.2026-079038",
+  "topics": [
+   "abuse",
+   "neo",
+   "mbh"
+  ],
+  "prac": "Neonatology",
+  "ask": "AAP 2026 clinical report on parental substance use: toxicology testing, Plans of Safe Care, and when to involve CPS",
+  "summary": "A nonstigmatizing, family-centered approach for pediatric clinicians caring for children whose parents use alcohol or drugs, from prenatal exposure through childhood.",
+  "points": [
+   "<b>Toxicology testing:</b> targeted, not universal. Test when results will guide care (for example, unexplained withdrawal signs or breastfeeding decisions). Tell parents why, what was found, and how results will be used.",
+   "<b>A positive test isn't a diagnosis</b> of abuse or neglect. Judge the child's safety and the family's functioning.",
+   "<b>Plan of Safe Care</b> (CAPTA) before discharge for substance-affected infants: treatment for parent and infant, follow-up, and community supports.",
+   "<b>Clinic:</b> screen for parental substance use, give anticipatory guidance (safe storage, naloxone, safe sleep, impaired caregiving), and work with CPS and community services when safety is a concern."
+  ]
+ },
+ {
+  "id": "zolgensma-2026-11",
+  "date": "2026-11-06",
+  "title": "FDA: tumor risk under investigation after SMA gene therapy (onasemnogene)",
+  "kind": "FDA Safety Communication",
+  "org": "U.S. Food and Drug Administration (CBER)",
+  "cite": "FDA. FDA Investigating Serious Risk of Malignancy Linked to Zolgensma Gene Therapy. Nov 6, 2026",
+  "url": "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-investigating-serious-risk-malignancy-linked-zolgensma-gene-therapy",
+  "topics": [
+   "neuro",
+   "gen"
+  ],
+  "prac": "General peds",
+  "ask": "FDA Nov 2026 Zolgensma safety communication: what is the tumor risk, and how do the SMA treatments compare?",
+  "summary": "FDA has postmarketing reports of tumors after onasemnogene abeparvovec (Zolgensma) for spinal muscular atrophy, including confirmed cases where the gene-therapy vector inserted itself at the GLI1 cancer gene. FDA still judges the benefits to outweigh the risks and is reviewing the label and long-term follow-up.",
+  "points": [
+   "<b>What was seen:</b> tumors of the brain and spinal cord, peripheral nerves, paraspinal tissue and kidney. In 2 of 3 GLI1-linked tumors, vector DNA had integrated into or just upstream of GLI1 (insertional oncogenesis). The label had called this risk only theoretical.",
+   "<b>Both products:</b> Zolgensma (one-time IV infusion, SMA under 2 years) and Itvisma (one-time intrathecal dose, age 2 and up; approved Nov 2025) use the same vector, so the risk applies to both. No tumors have been reported with Itvisma so far.",
+   "<b>What to do:</b> children who received either product should be monitored for tumors. Report a tumor or other suspected reaction to the manufacturer or FDA MedWatch.",
+   "<b>Unchanged basics:</b> before onasemnogene, check anti-AAV9 antibodies and liver tests. Give a corticosteroid course around the infusion because of the boxed warning for serious liver injury and acute liver failure."
+  ],
+  "table": {
+   "caption": "SMA disease-modifying therapies at a glance",
+   "head": [
+    "Drug",
+    "How it works",
+    "How it's given"
+   ],
+   "rows": [
+    [
+     "Nusinersen (Spinraza)",
+     "Antisense oligonucleotide; makes SMN2 produce more full-length SMN protein",
+     "Intrathecal: 4 loading doses, then every 4 months"
+    ],
+    [
+     "Risdiplam (Evrysdi)",
+     "Small-molecule SMN2 splicing modifier",
+     "By mouth once daily"
+    ],
+    [
+     "Onasemnogene (Zolgensma)",
+     "AAV9 vector delivering a working SMN1 gene",
+     "One-time IV infusion, under 2 years"
+    ],
+    [
+     "Onasemnogene (Itvisma)",
+     "Same vector and gene",
+     "One-time intrathecal dose, 2 years and older"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "foster-aging-out-2026",
+  "date": "2026-11-09",
+  "title": "Teens aging out of foster care: AAP 2026 policy",
+  "kind": "Policy Statement",
+  "org": "AAP Council on Foster Care, Adoption, and Kinship Care",
+  "cite": "Keefe RJ, Broussard C, Budolfson K, Harvey J, et al. Supporting the Health and Well-Being of Youth Aging Out of Foster Care. Pediatrics. Nov 9, 2026",
+  "url": "https://doi.org/10.1542/peds.2026-079367",
+  "topics": [
+   "abuse",
+   "adol",
+   "mbh"
+  ],
+  "prac": "General peds",
+  "ask": "AAP Nov 2026 policy on youth aging out of foster care: transition planning age, Medicaid to 26, extended foster care",
+  "summary": "An updated AAP policy on young people who turn 18 in foster care without a permanent family. They carry heavy health and social risk, and pediatricians should start transition planning early, protect insurance and keep care continuous.",
+  "points": [
+   "<b>Why it matters:</b> about 1 in 4 of the more than 400,000 US children in foster care is over 13. Youth who age out have high rates of mental health conditions (up to about 60%), substance use, early pregnancy and STIs, and about 70% lose stable housing within 6 months.",
+   "<b>Start early:</b> begin health-care transition planning by age 13 and revisit it through adolescence. Teach self-management: booking visits, getting refills, using insurance and handling chronic conditions.",
+   "<b>Insurance:</b> under the ACA, a youth who was in foster care and on Medicaid at 18 can get Medicaid until 26, whatever their income. For those who turned 18 on or after Jan 1, 2023, foster care in any state counts (SUPPORT Act).",
+   "<b>Relationships:</b> aging out is never a permanency goal. Even one steady, supportive adult improves outcomes, so ask about these connections and help strengthen them (mentors, kin, peer programs).",
+   "<b>Continuity:</b> keep seeing them in pediatric care to 21 or beyond if needed, use trauma-informed care, and make sure medical and school records go with them. Extended foster care (to 21, some states to 23) improves housing, school and work outcomes, though not overall health outcomes."
+  ],
+  "table": {
+   "caption": "Foster care transition: ages to know",
+   "head": [
+    "Age",
+    "What happens"
+   ],
+   "rows": [
+    [
+     "13",
+     "Start health-care transition planning"
+    ],
+    [
+     "14",
+     "Youth takes part in their own case and transition plan (federal law)"
+    ],
+    [
+     "18",
+     "Ages out unless the state offers extended care"
+    ],
+    [
+     "21 (some states 23)",
+     "Extended foster care and Chafee transition services end"
+    ],
+    [
+     "26",
+     "Medicaid eligibility as a former foster youth ends"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "glp1-naion-2026",
+  "date": "2026-11-09",
+  "title": "GLP-1 RAs and sudden vision loss (NAION): FDA label warning",
+  "kind": "Drug Safety Communication",
+  "org": "FDA (CDER)",
+  "cite": "FDA Drug Safety Communication: FDA Requires Safety Labeling Changes for GLP-1 Receptor Agonists Due to Potential Increased Risk of Rare But Serious Eye Condition. Nov 9, 2026",
+  "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential",
+  "topics": [
+   "endo",
+   "prev",
+   "adol"
+  ],
+  "prac": "General peds",
+  "ask": "FDA Nov 2026 GLP-1 RA warning for NAION: what it is, symptoms, what to do in a teen on semaglutide or liraglutide",
+  "summary": "FDA now requires every GLP-1 receptor agonist (including tirzepatide) to carry a Warnings and Precautions statement on a possible higher risk of NAION, a rare optic nerve stroke that causes sudden, painless vision loss in one eye. Several of these drugs are approved for teens with obesity or type 2 diabetes.",
+  "points": [
+   "<b>What NAION is:</b> reduced blood flow to the front of the optic nerve. Sudden, painless loss of vision in one eye, often noticed on waking, with blurred or missing areas of vision or dull colors. It can be permanent.",
+   "<b>How rare:</b> across 126 trials, about 6.4 cases per 100,000 person-years on a GLP-1 RA vs 3.8 on comparators. The absolute risk is very small, and the data come mostly from adults.",
+   "<b>What to tell families:</b> report any sudden vision change in one eye right away.",
+   "<b>What to do:</b> if NAION is suspected, refer promptly to ophthalmology. Consider stopping the GLP-1 RA unless the benefit clearly outweighs the risk. A prior NAION raises the risk of recurrence and of involvement of the other eye.",
+   "<b>Board angle:</b> GLP-1 RAs remain an option for adolescent obesity (AAP 2023 CPG: offer pharmacotherapy from age 12 with lifestyle treatment) and youth type 2 diabetes after metformin. Know the classic class effects too: GI upset, gallbladder disease, pancreatitis, and a boxed warning for medullary thyroid cancer/MEN2."
+  ],
+  "table": {
+   "caption": "GLP-1 RAs with pediatric approvals",
+   "head": [
+    "Drug",
+    "Pediatric use"
+   ],
+   "rows": [
+    [
+     "Liraglutide (Victoza)",
+     "Type 2 diabetes, 10 y and up"
+    ],
+    [
+     "Liraglutide (Saxenda)",
+     "Obesity, 12 y and up"
+    ],
+    [
+     "Semaglutide (Wegovy)",
+     "Obesity, 12 y and up"
+    ],
+    [
+     "Dulaglutide (Trulicity)",
+     "Type 2 diabetes, 10 y and up"
+    ],
+    [
+     "Exenatide ER (Bydureon BCise)",
+     "Type 2 diabetes, 10 y and up"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "histo-idsa-2026",
+  "date": "2026-11-30",
+  "title": "Histoplasmosis: IDSA 2025–2026 guideline update (children included)",
+  "kind": "Clinical Practice Guideline update",
+  "org": "Infectious Diseases Society of America (endorsed by PIDS)",
+  "cite": "IDSA clinical practice guideline update: Histoplasmosis in Adults, Children, and Pregnant Individuals (Arnold SR, Spec A, Ardura MI, et al.; endorsed by PIDS). Recommendations on histoplasmomas and mild/moderate acute pulmonary disease posted Mar 12, 2025; consensus statement on initial treatment of severe histoplasmosis posted Sep 16, 2026 and published in Clin Infect Dis Nov 30, 2026 (doi:10.1093/cid/ciag632, PMID 43112371)",
+  "url": "https://www.idsociety.org/practice-guideline/histoplasmosis/",
+  "topics": [
+   "id"
+  ],
+  "prac": "Infectious disease",
+  "ask": "IDSA histoplasmosis update: when to skip antifungals for acute pulmonary histoplasmosis or a histoplasmoma, and what to start for severe or disseminated disease",
+  "summary": "IDSA is replacing its 2007 histoplasmosis guideline in pieces, and each piece covers children. The 2025 recommendations say most immunocompetent children with mild acute pulmonary histoplasmosis or an asymptomatic Histoplasma nodule don't need antifungals. The 2026 consensus statement (Clin Infect Dis, Nov 30, 2026) says to start amphotericin B, preferably liposomal, for severe pulmonary or disseminated disease. All of it rests on very low certainty evidence or expert consensus. Added to Peds Prism Dec 1, 2026, checked against the IDSA guideline page.",
+  "points": [
+   "<b>Asymptomatic nodule (histoplasmoma):</b> for a non-calcified nodule with no other active site, or known untreated past infection without symptoms, the panel suggests not treating routinely to prevent reactivation (conditional, very low certainty). Never treat calcified nodules alone. If the child is at higher risk of severe or disseminated disease (for example, on a TNF-alpha inhibitor), watch closely or consider treating.",
+   "<b>Mild acute pulmonary disease, immunocompetent child:</b> suggest no routine antifungals (conditional, very low certainty). Most people get better within a week and recover completely within 2 months. Treatment can be considered if illness drags on, infiltrates progress, or hilar or mediastinal nodes enlarge.",
+   "<b>Moderate acute pulmonary disease:</b> treating and not treating are both acceptable. Longer or worsening illness, spreading infiltrates, enlarging nodes and more severe symptoms favor treatment. When treatment is given, itraconazole is preferred.",
+   "<b>Severe pulmonary or disseminated disease (2026 consensus):</b> start amphotericin B in all patients, preferably liposomal: 3 mg/kg IV once daily outside the CNS, 5 mg/kg IV once daily for CNS disease. Induction has traditionally lasted 7–14 days for non-CNS disease, and a shorter course can be fine once the child improves and takes oral meds. CNS disease usually gets 4–6 weeks. Then step down to itraconazole, the preferred azole, and check a serum level after 1–2 weeks (target 1–4 mg/L).",
+   "<b>Who is at risk:</b> severe disease follows a heavy inhaled exposure or impaired cell-mediated immunity, such as advanced HIV, transplant, or TNF-alpha or IL-12/23 blockers. Sickle cell disease and other asplenia, and antibody, complement or neutrophil defects, carry no known extra risk. Histoplasma is hyperendemic in the Ohio and Mississippi River valleys (the US Midwest)."
+  ],
+  "table": {
+   "caption": "Histoplasmosis: IDSA 2025–2026 treatment statements",
+   "head": [
+    "Situation",
+    "IDSA statement",
+    "Strength"
+   ],
+   "rows": [
+    [
+     "Asymptomatic non-calcified nodule (histoplasmoma)",
+     "Don't treat routinely; watch or consider treating if at high risk",
+     "Conditional, very low certainty"
+    ],
+    [
+     "Calcified nodules only",
+     "Don't treat",
+     "Remark"
+    ],
+    [
+     "Mild acute pulmonary, immunocompetent",
+     "No routine antifungal",
+     "Conditional, very low certainty"
+    ],
+    [
+     "Moderate acute pulmonary, immunocompetent",
+     "Treat or don't; itraconazole if treating",
+     "Conditional, very low certainty"
+    ],
+    [
+     "Severe pulmonary or disseminated",
+     "Amphotericin B for all, liposomal preferred; then itraconazole with level checks",
+     "Expert consensus (2026)"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ssc-peds-2026",
+  "date": "2026-03-23",
+  "title": "Sepsis and septic shock in children: Surviving Sepsis Campaign 2026 guidelines",
+  "kind": "Clinical Practice Guideline",
+  "org": "Surviving Sepsis Campaign (SCCM and ESICM), 13 international organizations",
+  "cite": "Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026. Pediatr Crit Care Med. 2026;27(4):379-434 (online Mar 23, 2026); doi:10.1097/PCC.0000000000003927. PMID 41869844. Also in Intensive Care Med (doi:10.1007/s00134-026-08360-2)",
+  "url": "https://survivingsepsis.org/guidelines-and-resources/surviving-sepsis-campaign-pediatric-guidelines",
+  "topics": [
+   "emerg",
+   "id"
+  ],
+  "prac": "Emergency medicine",
+  "ask": "Surviving Sepsis Campaign 2026 pediatric guidelines: antibiotic timing with and without shock, how much fluid in the first hour, balanced crystalloids, vasoactives and steroids",
+  "summary": "The 2026 Surviving Sepsis Campaign children's guidelines replace the 2020 version: 61 statements (5 strong, 24 conditional, 10 good practice), with 20 new and 13 updated recommendations. They use the newer definition of pediatric sepsis as infection with life-threatening organ dysfunction (respiratory, cardiovascular, coagulation or neurologic, as in the 2024 Phoenix criteria), but don't require one specific scoring system. Most of the evidence is low or very low certainty. Added to Peds Prism Nov 30, 2026, after a Nov 26 Journal of Hospital Medicine summary for hospitalists (doi 10.1002/jhm.70564).",
+  "points": [
+   "<b>Antibiotics:</b> suspected septic shock, start as soon as possible, ideally within 1 hour of recognition (strong). Probable sepsis without shock: a short, time-limited, rapid evaluation first; if sepsis is still likely, start antibiotics ideally within 3 hours (conditional). If evaluation will be delayed, consider giving them right away. Draw blood cultures first only if that doesn't really delay the antibiotics.",
+   "<b>Initial evaluation:</b> measure blood lactate in probable sepsis or suspected septic shock (strong). Every hospital should have a sepsis performance improvement program (strong).",
+   "<b>Fluids with ICU care available:</b> septic shock, up to 40–60 mL/kg in the first hour, given as 10–20 mL/kg boluses (conditional). Reassess after every bolus and stop if shock resolves or fluid overload appears. Without ICU care: no boluses for sepsis without hypotension (strong, high certainty; give maintenance fluids), and up to 40 mL/kg in the first hour if there is hypotension.",
+   "<b>Which fluid:</b> crystalloids over albumin; balanced or buffered crystalloids (such as lactated Ringer's) over 0.9% saline (conditional). Normal saline is fine if those aren't available and may be preferred with hyponatremia or raised intracranial pressure concerns (for example, CNS infection).",
+   "<b>Vasoactives:</b> no preference between epinephrine and norepinephrine first line, and no recommendation on starting them before or after 40 mL/kg. Starting them through a peripheral IV is suggested rather than waiting for central access. With high-dose catecholamines, either add vasopressin or keep titrating.",
+   "<b>New or changed in 2026:</b> after resuscitation, target SpO<sub>2</sub> 88–92% rather than above 94% (new; conditional, moderate certainty). Target central venous oxygen saturation of 70% or more when a central line is in place (updated; conditional). Bedside heart and lung ultrasound may guide resuscitation where training allows (new; conditional). Don't routinely use procalcitonin to guide de-escalation where an antimicrobial stewardship program is in place (new; conditional, moderate certainty), and get infectious diseases or microbiology advice for a documented bloodstream infection (new; conditional). Starting vasoactives through a peripheral IV is now a suggestion (2020 made no recommendation). Routine sepsis screening (a 2020 suggestion) and hydrocortisone for shock that stays unstable despite fluids and vasoactives (2020: either was acceptable) now have insufficient evidence for a recommendation. For survivors: an early, individualized rehabilitation bundle (new; conditional) and checking for post-sepsis problems after discharge (new good practice statement).",
+   "<b>Carried over from 2020 (same direction, not new):</b> suggest against etomidate for intubation; no IV hydrocortisone if fluids and vasoactives restore stability; no routine IVIG, vitamin C, thiamine or levothyroxine. All are conditional, the 2026 word for 2020's \"weak\". New only in the remarks: give stress-dose steroids for suspected or documented adrenal insufficiency, and vitamin C or thiamine may help with suspected or documented deficiency (such as malnutrition). The 2020 suggestion of epinephrine or norepinephrine over dopamine is not restated in 2026."
+  ],
+  "table": {
+   "caption": "Pediatric sepsis: key 2026 Surviving Sepsis Campaign statements",
+   "head": [
+    "Area",
+    "2026 statement",
+    "Strength"
+   ],
+   "rows": [
+    [
+     "Antibiotics, suspected septic shock",
+     "As soon as possible, ideally within 1 h of recognition",
+     "Strong"
+    ],
+    [
+     "Antibiotics, probable sepsis without shock",
+     "Brief rapid evaluation; if sepsis still likely, ideally within 3 h",
+     "Conditional"
+    ],
+    [
+     "Lactate",
+     "Measure in probable sepsis or suspected septic shock",
+     "Strong"
+    ],
+    [
+     "Fluid boluses, septic shock (ICU available)",
+     "Up to 40–60 mL/kg in the first hour, 10–20 mL/kg each; reassess after each",
+     "Conditional"
+    ],
+    [
+     "Fluid boluses, no ICU available",
+     "None if no hypotension (maintenance fluids); up to 40 mL/kg if hypotensive",
+     "Strong / conditional"
+    ],
+    [
+     "Fluid type",
+     "Crystalloid over albumin; balanced over 0.9% saline",
+     "Conditional"
+    ],
+    [
+     "First-line vasoactive",
+     "Epinephrine or norepinephrine (no preference); peripheral IV start is OK",
+     "No recommendation / conditional"
+    ],
+    [
+     "Hydrocortisone",
+     "Not if fluids and vasoactives restore stability",
+     "Conditional (carried over from 2020)"
+    ],
+    [
+     "Intubation",
+     "Avoid etomidate",
+     "Conditional (carried over from 2020)"
+    ],
+    [
+     "Oxygen after resuscitation",
+     "SpO2 88–92% rather than above 94%",
+     "Conditional, moderate certainty (new in 2026)"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "jia-ocular-2026",
+  "date": "2026-11-23",
+  "title": "JIA eye screening and hydroxychloroquine retinal checks: AAP 2026 clinical report",
+  "kind": "Clinical Report",
+  "org": "AAP Sections on Rheumatology and Ophthalmology, with AAO and AAPOS",
+  "cite": "Angeles-Han ST, Utz VM, Imundo L, Lo MS, Holland GN; AAP Section on Rheumatology and Section on Ophthalmology; American Academy of Ophthalmology; AAPOS. Ocular Screening in Children With Juvenile Idiopathic Arthritis or Treated With Hydroxychloroquine: Clinical Report. Pediatrics. Nov 23, 2026; doi:10.1542/peds.2026-079383",
+  "url": "https://doi.org/10.1542/peds.2026-079383",
+  "topics": [
+   "msk",
+   "derm"
+  ],
+  "prac": "General peds",
+  "ask": "AAP Nov 2026 clinical report on eye screening in JIA and hydroxychloroquine: who gets exams every 3 months, monitoring once uveitis is found, HCQ retinal screening",
+  "summary": "A new AAP clinical report, written with ophthalmology groups, updates the 2006 AAP eye screening schedule for children with arthritis. It uses ILAR JIA categories instead of JRA ones, adds psoriatic and undifferentiated JIA, adds how often to examine children once uveitis is diagnosed, and adds a new section on screening children on hydroxychloroquine (HCQ) for retinal toxicity.",
+  "points": [
+   "<b>Why it matters:</b> JIA-associated chronic anterior uveitis usually causes no symptoms at first, and young children won't report vision change. In at-risk children, 90% of uveitis starts within the first 4 years of JIA, and about 10–15% is found 4 or more years after onset.",
+   "<b>The exam:</b> slit lamp exam at a regular (not handheld) slit lamp, with anterior chamber cell and flare graded by the SUN system, plus visual acuity and eye pressure. Arthritis activity doesn't predict uveitis, so keep screening even when the joints are quiet.",
+   "<b>Every 3 months (high risk):</b> oligoarticular, RF-negative polyarticular, psoriatic or undifferentiated JIA that is ANA positive, with onset at age 6 or younger, within the first 4 years of disease. Keep the schedule set at diagnosis until 4 years of JIA (for example, still every 3 months at age 7 for a child diagnosed at 6).",
+   "<b>Every 6–12 months</b> for moderate or low risk (onset after 6, ANA negative, or more than 4 years of JIA). <b>Yearly</b> for systemic JIA, RF-positive polyarticular JIA and enthesitis-related arthritis (ERA). ERA uveitis is acute and symptomatic, so a red, painful or light-sensitive eye needs an urgent ophthalmology visit. Annual eye exams continue into adulthood.",
+   "<b>Stopping systemic therapy</b> (methotrexate, TNF inhibitors) in a child without uveitis: an eye exam within 3 months, then every 3 months for the first year off treatment, then back to the risk-based schedule.",
+   "<b>Once uveitis is diagnosed:</b> active disease is followed on the ophthalmologist's schedule. Inactive and stable: at least every 3 months. Check within 1 month of any topical steroid change and within 2 months of any systemic medication change.",
+   "<b>Hydroxychloroquine:</b> follow the adult AAO dose limit of 5 mg/kg/day or less by actual body weight (pediatric rheumatologists typically use 3–5 mg/kg/day, no more than 400 mg/day). Retinal damage is irreversible, and a bull's eye maculopathy is a late sign. Children get a baseline exam within the first year, then exams <b>every year from the start, including the first 5 years</b> (adults at low risk may defer to year 5). Everyone gets OCT; central 10° visual fields as soon as the child can do them; a wider field for children of Asian ancestry (pericentral pattern); at least a foveal OCT line scan under age 7. A dose of 5 mg/kg/day or more, kidney disease, young age or long use means more checks and a retinal specialist."
+  ],
+  "table": {
+   "caption": "JIA eye screening: how often (AAP 2026)",
+   "head": [
+    "Who",
+    "Onset age",
+    "Years of JIA",
+    "Eye exam every"
+   ],
+   "rows": [
+    [
+     "Oligo, RF− poly, psoriatic or undifferentiated; ANA+",
+     "≤6 y",
+     "≤4",
+     "3 mo (high risk)"
+    ],
+    [
+     "Same, ANA+",
+     "≤6 y",
+     "More than 4",
+     "6 mo (moderate)"
+    ],
+    [
+     "Same, ANA+",
+     "≤6 y",
+     "More than 7",
+     "12 mo (low)"
+    ],
+    [
+     "Same, ANA+",
+     "Over 6 y",
+     "≤4",
+     "6 mo (moderate)"
+    ],
+    [
+     "Same, ANA+",
+     "Over 6 y",
+     "More than 4",
+     "12 mo (low)"
+    ],
+    [
+     "Same, ANA−",
+     "≤6 y",
+     "≤4",
+     "6 mo (moderate)"
+    ],
+    [
+     "Same, ANA−",
+     "≤6 y",
+     "More than 4",
+     "12 mo (low)"
+    ],
+    [
+     "Same, ANA−",
+     "Over 6 y",
+     "Any",
+     "12 mo (low)"
+    ],
+    [
+     "Systemic, RF+ poly, or ERA",
+     "Any",
+     "Any",
+     "12 mo (low); ERA with a red, painful eye needs urgent referral"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "tohca-2026",
+  "date": "2026-11-19",
+  "title": "Traumatic cardiac arrest before the hospital: 2026 joint EMS statement",
+  "kind": "Joint Position Statement",
+  "org": "NAEMSP, ACS Committee on Trauma, ACEP and AAP",
+  "cite": "Anders JF, Harris MI, Adelgais KM, et al. Prehospital Trauma Compendium: Prehospital Management of Pediatric Traumatic Out-of-Hospital Circulatory Arrest. Pediatrics. Nov 19, 2026; doi:10.1542/peds.2026-079371. PMID 43051248",
+  "url": "https://doi.org/10.1542/peds.2026-079371",
+  "topics": [
+   "emerg"
+  ],
+  "prac": "Emergency medicine",
+  "ask": "2026 joint statement on pediatric traumatic out-of-hospital cardiac arrest: when EMS may withhold or discontinue resuscitation, the 15- and 30-minute CPR timing, and the role of ultrasound",
+  "summary": "Four groups, including the AAP, updated their 2014 statement on children in cardiac arrest from trauma outside the hospital. Outcomes are almost always poor, so the focus is on fixing reversible causes fast, getting the right children to a trauma center, and deciding when to stop. The recommendations are evidence-supported or consensus-based; the groups did not use formal grades (no Class, LOE, or GRADE).",
+  "points": [
+   "<b>Get them to definitive care:</b> pick out quickly which children could benefit from transport to a trauma center, and weigh time spent on scene against a trauma center that's close by. Prompt transport may be reasonable if EMS witnessed the arrest or the ride would be very short (under 15 minutes).",
+   "<b>Treat reversible causes first:</b> stop external bleeding (direct pressure, wound packing, tourniquets); use the least invasive airway that keeps the airway open with good oxygenation and ventilation; decompress the chest if a tension pneumothorax is suspected (not routinely on both sides when there's no sign of chest trauma).",
+   "<b>CPR matters more in children:</b> children's traumatic arrests are often from head injury, hypoxia or other causes that aren't bleeding, so chest compressions and breaths play a bigger role than in adults. Give CPR when the cause isn't clear. Epinephrine is a lower priority than these other life-saving steps.",
+   "<b>Withhold only for obvious signs of death:</b> injuries incompatible with life (decapitation, hemicorporectomy, incineration), signs of prolonged arrest (rigor mortis, dependent lividity, decomposition), or a valid DNR, DNAR or Allow Natural Death order.",
+   "<b>When to stop:</b> resuscitation may be discontinued if there's no ROSC after at least 15 minutes of high-quality CPR plus care for reversible causes (hemorrhage control, and needle thoracostomy when indicated). Up to 30 minutes may be considered when there are positive predictors: an organized rhythm, a witnessed arrest, bystander CPR, or a nearby trauma center. More than 30 minutes without ROSC suggests futility; most extra survivors past 15 minutes were severely neurologically impaired. The 2014 statement used 30 minutes. Predictors of very low survival that support stopping: penetrating trauma without a nearby trauma center, asystole, an unwitnessed arrest, or no bystander CPR. Stop when transport adds no therapeutic benefit and social support is available.",
+   "<b>Point-of-care ultrasound:</b> consider it to help decide whether to withhold or stop. It can find treatable causes (tamponade, pneumothorax), and cardiac standstill can support a decision to stop, but there is no standalone ultrasound rule and no pediatric EMS outcome data."
+  ],
+  "table": {
+   "caption": "Pediatric traumatic arrest outside the hospital: withhold or stop?",
+   "head": [
+    "Situation",
+    "EMS approach"
+   ],
+   "rows": [
+    [
+     "Injuries incompatible with life (decapitation, hemicorporectomy, incineration); signs of prolonged arrest (rigor mortis, dependent lividity, decomposition); or a valid DNR, DNAR or Allow Natural Death order",
+     "Withhold resuscitation. These are the only listed reasons to start by not attempting it."
+    ],
+    [
+     "Anyone else",
+     "Start resuscitation: control bleeding, open the airway, decompress a suspected tension pneumothorax, and give CPR if the cause isn't clear."
+    ],
+    [
+     "No ROSC after at least 15 min of high quality CPR plus care for reversible causes (hemorrhage control, needle thoracostomy when indicated)",
+     "May discontinue. Consider up to 30 min if there are positive predictors (organized rhythm, witnessed arrest, bystander CPR, or a nearby trauma center)."
+    ],
+    [
+     "More than 30 min without ROSC",
+     "Suggests futility. The 2014 statement used 30 min; most extra survivors past 15 min were severely neurologically impaired."
+    ],
+    [
+     "Penetrating trauma without a nearby trauma center, asystole, unwitnessed arrest, or no bystander CPR",
+     "Predictors of very low survival that support discontinuation."
+    ],
+    [
+     "Cardiac standstill on bedside ultrasound (POCUS)",
+     "May help with a decision to stop. There is no standalone ultrasound rule, and no pediatric EMS outcome data."
+    ],
+    [
+     "Arrest witnessed by EMS, or a transport time under 15 min",
+     "Prompt transport may be reasonable. Stop when transport adds no therapeutic benefit and social support is available."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "measles-status-2026",
+  "date": "2026-11-17",
+  "title": "The US has lost its measles elimination status",
+  "kind": "Status note",
+  "org": "Pan American Health Organization (PAHO)",
+  "cite": "PAHO news release, Nov 17, 2026: PAHO urges countries to step up efforts to stop measles outbreaks and move towards elimination in the Americas",
+  "url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+  "topics": [
+   "id",
+   "prev"
+  ],
+  "prac": "Infectious disease",
+  "ask": "What does losing measles elimination status mean, and how should I approach a child with fever and rash now?",
+  "summary": "On Nov 17, 2026, PAHO said endemic measles transmission has returned in the United States, Mexico and Bolivia, so all three countries have lost their measles elimination status.",
+  "points": [
+   "<b>What it means:</b> a country loses elimination status when the same measles genotype and lineage spreads without a break for 12 months or more.",
+   "<b>What hasn't changed:</b> this is a surveillance status, not new vaccine guidance. The routine MMR schedule stays the same; on Dec 9, 2026 the AAP widened its early-MMR (Dose 0) advice to some domestic travel (see that What's new entry).",
+   "<b>Exam angle:</b> don't rule out measles just because there's no travel history. Think of it in a child with fever, cough, coryza, conjunctivitis and a spreading rash; use airborne precautions, report suspected cases right away, and check MMR status for the child and their contacts.",
+   "<b>Context:</b> PAHO also says the Americas as a region lost elimination status in November 2025, and that Canada has since stopped the outbreak chain that cost it its status."
+  ]
+ },
+ {
+  "id": "medical-neglect-2026",
+  "date": "2026-11-16",
+  "title": "Medical neglect: AAP 2026 clinical report",
+  "kind": "Clinical Report",
+  "org": "AAP Council on Child Abuse and Neglect",
+  "cite": "Rosado N, Simonton K, Gavril AR. Recognizing and Responding to Medical Neglect: Clinical Report. Pediatrics. Nov 16, 2026; doi:10.1542/peds.2026-079368",
+  "url": "https://doi.org/10.1542/peds.2026-079368",
+  "topics": [
+   "abuse",
+   "prev"
+  ],
+  "prac": "General peds",
+  "ask": "AAP Nov 2026 clinical report on medical neglect: the 5 criteria, nonadherence vs neglect, when to report to CPS",
+  "summary": "A new AAP clinical report on medical neglect, replacing the 2007 report that was retired in 2022. Missing appointments or treatments (nonadherence) is not neglect by itself. Five more conditions all have to be met, and the focus is on harm to the child, not on what the caregiver intended.",
+  "points": [
+   "<b>Why it matters:</b> neglect is the most common type of maltreatment that CPS substantiates (79% of victims in federal FY 2024). Medical neglect is 2.3% of cases in states that report it separately, and it is involved in 7.0% of maltreatment deaths.",
+   "<b>Definition:</b> medical nonadherence (not seeking timely care, or not following advice once care was sought) <b>plus all 5</b>: harm or risk of harm; the care offers significant benefit; benefit clearly outweighs the burden, so reasonable caregivers would choose it; care was accessible but not used; and the clinician communicated the advice clearly.",
+   "<b>Look for barriers first:</b> health literacy, transportation, cost, time off work, childcare for siblings, mistrust and clinician bias. Children with chronic illness, mental health needs or special health care needs are at the highest risk.",
+   "<b>Child first:</b> check immediate safety (severe malnutrition, dental infection or pain, suicidality, severe decompensation of chronic illness, signs of other abuse). Most cases can be managed as an outpatient.",
+   "<b>Report to CPS</b> when nonadherence continues after barriers are addressed, the child is at imminent risk, other maltreatment is suspected, or the criteria are met. Mandated reporters report reasonable suspicion; a definitive diagnosis isn't required. The AAP puts the child's health ahead of parental autonomy, including religious exemptions."
+  ],
+  "table": {
+   "caption": "Medical neglect = nonadherence plus all 5",
+   "head": [
+    "#",
+    "Criterion"
+   ],
+   "rows": [
+    [
+     "1",
+     "Child is harmed or at risk of harm"
+    ],
+    [
+     "2",
+     "Recommended care offers significant benefit"
+    ],
+    [
+     "3",
+     "Benefit clearly outweighs the burden or morbidity of treatment"
+    ],
+    [
+     "4",
+     "Care was accessible to the family and not used"
+    ],
+    [
+     "5",
+     "Clinician clearly communicated the medical advice"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "divorce-2026",
+  "date": "2026-11-16",
+  "title": "Separation and divorce: AAP 2026 clinical report",
+  "kind": "Clinical Report",
+  "org": "AAP Committee on Psychosocial Aspects of Child and Family Health, Section on Developmental and Behavioral Pediatrics, Committee on Medical Liability and Risk Management",
+  "cite": "Nasir A, Zubler J, Grace H, Shahidullah JD, Bondi SA. Supporting Children, Adolescents, and Families Experiencing Separation and Divorce: Clinical Report. Pediatrics. Nov 16, 2026; doi:10.1542/peds.2026-079372",
+  "url": "https://doi.org/10.1542/peds.2026-079372",
+  "topics": [
+   "mbh",
+   "dev",
+   "adol"
+  ],
+  "prac": "General peds",
+  "ask": "AAP Nov 2026 clinical report on separation and divorce: reactions by age, coparenting, custody and consent",
+  "summary": "An updated AAP clinical report (replaces Cohen and Weitzman 2016) on helping children through parental separation and divorce. It treats divorce as a possible adverse childhood experience, and interparental conflict is the strongest driver of how children cope.",
+  "points": [
+   "<b>How common:</b> more than 20% of children born to married parents see a divorce by age 9, and more than 50% of those born to cohabiting parents see a breakup.",
+   "<b>What predicts adjustment:</b> conflict between parents, the child's age, development and temperament, and each parent's own adjustment. Positive, collaborative coparenting protects children, and shared custody that keeps ties with both parents is linked to better mental health than sole custody.",
+   "<b>Reactions by age:</b> younger children regress (sleep, feeding, toileting, language) and preschoolers may blame themselves. School-age children may feel torn, hope their parents will get back together, and show falling grades or stomachaches and headaches. Teens have more academic, behavior, substance use and mood problems, and some studies show more suicidality, but most adjust.",
+   "<b>Consent and records:</b> legal custody means who makes decisions; physical custody means where the child lives. Both parents generally keep access to records even when decision-making is limited. Joint legal custody is the most common outcome and generally needs both parents' consent for treatment. Ask who is bringing the child and keep custody documents on file. State law varies.",
+   "<b>The pediatrician's role:</b> ask about family structure at visits, support safe, stable, nurturing relationships, encourage parents to care for themselves, point families to coparenting resources, stay neutral in legal disputes and follow children over the long term."
+  ],
+  "table": {
+   "caption": "Common reactions to separation by age",
+   "head": [
+    "Age",
+    "What you may see"
+   ],
+   "rows": [
+    [
+     "Infant (0–18 mo)",
+     "Fussiness, irritability, sleep or feeding changes; more separation and stranger anxiety"
+    ],
+    [
+     "Toddler (18 mo–3 y)",
+     "Clinginess, tantrums, regression in toileting and language"
+    ],
+    [
+     "Preschool (3–5 y)",
+     "Self-blame, fear of abandonment, asks for the absent parent, defiance"
+    ],
+    [
+     "School age (6–11 y)",
+     "Divided loyalties, reunification fantasies, falling grades, somatic complaints"
+    ],
+    [
+     "Adolescent (12–18 y)",
+     "Academic and behavior problems, substance use, low mood; most adjust"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "fc-2026",
+  "date": "2026-05-20",
+  "title": "Functional constipation: 2026 ESPGHAN/NASPGHAN treatment guideline",
+  "kind": "Clinical Practice Guideline",
+  "org": "ESPGHAN / NASPGHAN",
+  "cite": "ESPGHAN/NASPGHAN guidelines for treatment of functional constipation in children aged 0–18 years. J Pediatr Gastroenterol Nutr. 2026;83(2):335-366",
+  "url": "https://doi.org/10.1002/jpn3.70447",
+  "topics": [
+   "gi"
+  ],
+  "prac": "General peds",
+  "ask": "2026 ESPGHAN/NASPGHAN functional constipation guideline: PEG first-line, disimpaction options, what is not suggested",
+  "summary": "This 2026 treatment guideline for functional constipation in children aged 0–18 supersedes Tabbers 2014. PEG is first-line and is now the only treatment with a strong recommendation. Disimpaction no longer has a GRADE recommendation; it is an expert-consensus good practice statement.",
+  "points": [
+   "<b>PEG:</b> recommended as a treatment option for functional constipation in children (strong recommendation, overall moderate certainty evidence, effect size moderate). It is the only treatment with a strong recommendation.",
+   "<b>Disimpaction:</b> no GRADE recommendations could be made. The good practice statement says high-dose polyethylene glycol or enemas can be used as treatment options for fecal impaction, given orally or rectally for 3–6 days; consult local protocols for dosing. In 2014, oral PEG was first-line and enemas were only for when PEG wasn’t available. In 2026, PEG and enemas are equal options. Do not use the guideline’s Table 10 as prescribing guidance (the guideline says it is for contextual reference only).",
+   "<b>Conditionally suggested:</b> magnesium (hydr)oxide (low certainty); linaclotide 72 mcg/day for ages 6–17 (moderate certainty; 2014 said not recommended); a specific probiotic mix of L. acidophilus, B. longum, and S. thermophilus (low certainty); a specific synbiotic (low certainty; other strains not recommended); a 2–4 week cow’s milk-free trial in non-responders with suspected CMA (low certainty); pelvic floor physiotherapy (low certainty); abdominal TES plus pelvic floor exercises (moderate certainty); percutaneous tibial nerve stimulation plus pelvic floor exercises (moderate certainty).",
+   "<b>Not suggested:</b> prucalopride (conditional, moderate certainty; same as 2014); routine add-on enemas for maintenance (conditional, low certainty), with a good practice statement for use in select children; lubiprostone and domperidone (good practice statements).",
+   "<b>Other good practice statements:</b> lactulose, bisacodyl, senna, and sodium picosulfate have a therapeutic role. Routine use of liquid paraffin is not recommended. Suppositories, transanal irrigation, and botox A are for select cases, the last two under specialized expert care. Biofeedback should not be used alone, only within pelvic floor physiotherapy. Surgery is a good practice statement only, for very select refractory cases, least invasive first (for example, ACE)."
+  ],
+  "table": {
+   "caption": "2026 recommendations at a glance (not prescribing doses)",
+   "head": [
+    "Approach",
+    "2026 status"
+   ],
+   "rows": [
+    [
+     "PEG as treatment",
+     "Strong recommendation (the only strong one; moderate certainty)"
+    ],
+    [
+     "Disimpaction",
+     "Good practice statement: high-dose PEG or enemas, equal options, oral or rectal, 3–6 days; follow local protocols. Table 10 is not prescribing guidance."
+    ],
+    [
+     "Mg (hydr)oxide; linaclotide 72 mcg/day ages 6–17; specific probiotic or synbiotic; 2–4 wk cow’s milk-free trial if CMA suspected; pelvic floor PT; abdominal TES or PTNS plus pelvic floor exercises",
+     "Conditionally suggested"
+    ],
+    [
+     "Prucalopride; routine add-on maintenance enemas; lubiprostone; domperidone; routine liquid paraffin",
+     "Not suggested / not for routine use"
+    ]
+   ]
+  }
+ }
+]

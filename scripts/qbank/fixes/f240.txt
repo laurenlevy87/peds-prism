@@ -1,0 +1,42 @@
+240 ¦ C: Refer to pediatric urology for evaluation and orchiopexy ¦ 1: Ultrasonography to locate the testis first ¦ 2: hCG therapy as first-line treatment ¦ 3: Observe until puberty before acting ¦ 4: Wait until age 5 years for review
+241 ¦ C: Retractile testes; monitor annually ¦ 1: Cryptorchidism; immediate orchiopexy ¦ 2: Anorchia; hormone testing ¦ 3: Inguinal hernia; surgery ¦ 4: Hydrocele; needle aspiration
+242 ¦ C: Observation, as most resolve by 12–18 months ¦ 1: Urgent surgery for the swelling ¦ 2: Needle aspiration of the fluid ¦ 3: A course of oral antibiotics ¦ 4: Testicular biopsy to confirm
+243 ¦ C: Gentle reduction with sedation, then prompt surgical repair ¦ 1: Observe for 6 months before repair ¦ 2: Elective repair at 2 years of age ¦ 3: Oral antibiotics and a follow-up visit ¦ 4: A truss or binder only, no surgery
+244 ¦ C: Circumcision, since foreskin may be needed for repair ¦ 1: Assessment of the voiding stream ¦ 2: Observation of the urine stream ¦ 3: A genitourinary examination ¦ 4: Referral to pediatric urology
+245 ¦ C: Physiologic phimosis; avoid forceful retraction ¦ 1: Immediate circumcision for all boys ¦ 2: Forceful retraction of the foreskin daily ¦ 3: Oral antibiotics for the phimosis ¦ 4: A dorsal slit procedure now
+246 ¦ C: Reduce the foreskin urgently with analgesia and compression ¦ 1: Cold compress and wait for swelling to resolve ¦ 2: Oral antibiotics for presumed infection ¦ 3: Topical steroid cream only ¦ 4: Reassure and arrange follow-up
+247 ¦ C: Health benefits outweigh risks, but not enough to recommend universal circumcision ¦ 1: It is strongly recommended for all boys ¦ 2: It should be actively discouraged ¦ 3: It is necessary to prevent phimosis ¦ 4: It is contraindicated before 6 months
+248 ¦ C: Reassurance; topical estrogen if symptomatic ¦ 1: Manual separation in clinic without anesthesia ¦ 2: Surgical division in the operating room ¦ 3: Report to CPS as suspected abuse ¦ 4: Oral antibiotics for 10 days
+249 ¦ C: No VCUG now; obtain it if ultrasound is abnormal ¦ 1: Immediate VCUG for every child ¦ 2: DMSA scan routinely for all ¦ 3: CT of the abdomen and pelvis ¦ 4: No further follow-up in any case
+250 ¦ C: Many cases resolve spontaneously with age ¦ 1: All patients need ureteral reimplantation ¦ 2: Prophylaxis is never indicated at any grade ¦ 3: Nephrectomy is needed for high grades ¦ 4: A repeat VCUG is needed every week
+251 ¦ C: Posterior urethral valves; voiding cystourethrogram ¦ 1: Bilateral reflux; DMSA scan ¦ 2: Prune belly syndrome; no testing ¦ 3: Neurogenic bladder; EEG testing ¦ 4: Renal agenesis; MRI of spine
+252 ¦ C: After the first 48 hours of life ¦ 1: Within the first 6 hours of life ¦ 2: At 6 months of age ¦ 3: Never, if the infant is asymptomatic ¦ 4: Only if a UTI develops
+253 ¦ C: A bedwetting alarm with motivational counseling ¦ 1: Imipramine as the first-line agent ¦ 2: Fluid restriction alone all day ¦ 3: Punishment for each wet night ¦ 4: Renal ultrasound for every child
+254 ¦ C: Urinalysis with glucose and blood glucose/HbA1c ¦ 1: Reassurance; psychological evaluation only ¦ 2: A bedwetting alarm trial first ¦ 3: MRI of the spine for all ¦ 4: Empiric antibiotics for 7 days
+255 ¦ C: Treat constipation and institute timed voiding ¦ 1: An anticholinergic alone as first step ¦ 2: Prophylactic surgery for the bladder ¦ 3: Fluid restriction through the day ¦ 4: Repeat VCUG every 6 months
+256 ¦ C: Renal and bladder ultrasonography ¦ 1: Abdominal CT with IV contrast ¦ 2: Plain KUB radiograph only ¦ 3: MRI of the abdomen ¦ 4: No imaging is needed
+257 ¦ C: Wilms tumor; abdominal imaging and oncology referral ¦ 1: Neuroblastoma; MIBG scan first ¦ 2: Hydronephrosis; observation only ¦ 3: Constipation; enema trial ¦ 4: Splenomegaly; EBV titers
+258 ¦ C: Scrotal ultrasound, AFP and β-hCG, and orchiectomy referral ¦ 1: Antibiotics for 2 weeks and recheck ¦ 2: Scrotal biopsy through the scrotum ¦ 3: Reassurance and routine follow-up ¦ 4: Needle aspiration of the mass
+259 ¦ C: Left varicocele; refer if size asymmetry or pain ¦ 1: Testicular torsion; surgery ¦ 2: Hydrocele; needle aspiration ¦ 3: Hernia; urgent repair ¦ 4: Epididymitis; antibiotics
+261 ¦ C: Urgent urology involvement with hydration and analgesia ¦ 1: Reassurance and wait for resolution ¦ 2: Ice packs to the genitals only ¦ 3: Oral antibiotics for epididymitis ¦ 4: Observe at home with analgesics
+262 ¦ C: 21-hydroxylase deficiency; 17-hydroxyprogesterone ¦ 1: 5-alpha-reductase deficiency; DHT level ¦ 2: Androgen insensitivity; AMH level ¦ 3: Turner syndrome; FSH level ¦ 4: Pyloric stenosis; ultrasound
+264 ¦ C: Müllerian agenesis ¦ 1: Complete androgen insensitivity ¦ 2: Turner syndrome with streak gonads ¦ 3: Imperforate hymen with hematocolpos ¦ 4: Polycystic ovary syndrome
+265 ¦ C: Urine or serum pregnancy test ¦ 1: Brain MRI with contrast ¦ 2: Karyotype analysis ¦ 3: Pelvic MRI ¦ 4: DEXA bone scan
+266 ¦ C: Lifestyle changes plus a combined hormonal contraceptive ¦ 1: Wait without any evaluation or treatment ¦ 2: Laparoscopic ovarian drilling ¦ 3: Clomiphene to induce ovulation now ¦ 4: A GnRH agonist for 6 months
+267 ¦ C: NSAIDs started at the onset of menses ¦ 1: Opioid analgesics for each cycle ¦ 2: Diagnostic laparoscopy first ¦ 3: A GnRH agonist injection ¦ 4: Acetaminophen only, at full dose
+268 ¦ C: Hormonal hemostasis after sending a bleeding-disorder evaluation ¦ 1: Dilation and curettage as a first step ¦ 2: Oral iron supplementation only ¦ 3: Oral progesterone alone as an outpatient ¦ 4: Hysterectomy for control
+269 ¦ C: Long-acting reversible contraception ¦ 1: Withdrawal before ejaculation ¦ 2: Condoms alone for all use ¦ 3: Fertility awareness methods ¦ 4: Spermicide used alone
+270 ¦ C: Combined estrogen-containing pills ¦ 1: Levonorgestrel intrauterine device ¦ 2: Etonogestrel subdermal implant ¦ 3: Progestin-only norethindrone pill ¦ 4: DMPA depot injection
+271 ¦ C: It is associated with a reversible decrease in bone density ¦ 1: It causes permanent infertility in users ¦ 2: It protects against sexually transmitted infections ¦ 3: It causes breast cancer in teenagers ¦ 4: It has no effect on bone density
+272 ¦ C: A copper IUD or ulipristal acetate ¦ 1: Levonorgestrel 1.5 mg orally ¦ 2: No intervention is needed ¦ 3: An estrogen-only pill for 5 days ¦ 4: Methotrexate for 5 days
+273 ¦ C: Annual chlamydia and gonorrhea NAAT, plus HIV screening once ¦ 1: A Pap smear at this visit ¦ 2: Only syphilis serology each year ¦ 3: No screening if asymptomatic ¦ 4: Colposcopy at this visit
+274 ¦ C: Age 21, regardless of sexual history ¦ 1: Within 3 years of first intercourse ¦ 2: Age 16 years ¦ 3: Age 18 years ¦ 4: At the time of first sexual contact
+276 ¦ C: Ceftriaxone IM plus doxycycline and metronidazole for 14 days ¦ 1: Azithromycin 1 g orally, as a single dose ¦ 2: Ciprofloxacin alone for 7 days ¦ 3: Single-dose ceftriaxone only with no oral agents ¦ 4: Observation until cultures return
+277 ¦ C: Prompt gynecologic evaluation for laparoscopy with detorsion ¦ 1: Discharge home with oral analgesics ¦ 2: Oophorectomy in all cases ¦ 3: Oral antibiotics for 10 days ¦ 4: Repeat ultrasound in 1 month
+278 ¦ C: Quantitative β-hCG and urgent gynecologic evaluation for ectopic ¦ 1: Discharge with routine prenatal care ¦ 2: Reassure; threatened abortion ¦ 3: Start oral contraceptives now ¦ 4: CT of the abdomen first
+279 ¦ C: Retained vaginal foreign body; saline irrigation or vaginoscopy ¦ 1: Candidal infection; oral fluconazole ¦ 2: Chlamydia; oral azithromycin ¦ 3: Menarche; reassurance only ¦ 4: Precocious puberty; brain MRI
+280 ¦ C: Oral metronidazole ¦ 1: Oral fluconazole ¦ 2: IM ceftriaxone ¦ 3: Oral acyclovir ¦ 4: Oral azithromycin
+281 ¦ C: Treat with metronidazole and treat sexual partners ¦ 1: Treat with fluconazole and the partners ¦ 2: Treat only the patient, not partners ¦ 3: Treat with ceftriaxone and doxycycline ¦ 4: No treatment is needed
+282 ¦ C: Breast ultrasonography ¦ 1: Mastectomy of the affected breast ¦ 2: Core biopsy for all lesions ¦ 3: Screening mammography first ¦ 4: Chemotherapy before biopsy
+283 ¦ C: Reassurance; usually resolves within 1–2 years ¦ 1: Tamoxifen for 6 months ¦ 2: Surgical excision now ¦ 3: Karyotype analysis ¦ 4: A testosterone level only
+284 ¦ C: Constitutional delay of growth and puberty ¦ 1: Klinefelter syndrome; karyotype only ¦ 2: Kallmann syndrome; MRI of brain ¦ 3: Hypopituitarism; MRI of pituitary ¦ 4: Anabolic steroid use; drug screen

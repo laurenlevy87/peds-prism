@@ -1,0 +1,388 @@
+{
+ "verified": "2026-10-22 via YouTube oEmbed (HTTP 200)",
+ "topics": {
+  "neo": [
+   {
+    "id": "rQ21vJmTDz4",
+    "title": "Neonatal Jaundice by L. Veit | OPENPediatrics",
+    "channel": "OPENPediatrics",
+    "length": "15:13",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "RVQhItQJtBk",
+    "title": "Diagnosis of Sepsis in Neonates and Children by N. Kissoon | OPENPediatrics",
+    "channel": "OPENPediatrics",
+    "length": "14:10",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "5VPHDjNvScg",
+    "title": "Rwandan National Neonatal Protocol: Resuscitation by C. Umuhoza, et al. | OPENPediatrics",
+    "channel": "OPENPediatrics",
+    "length": "28:16",
+    "verified": "oembed-200"
+   }
+  ],
+  "hypo": [
+   {
+    "id": "3gSsahIfSiQ",
+    "title": "Nutrition and Hydration in the Newborn by M. Nyishime, et al. | OPENPediatrics",
+    "channel": "OPENPediatrics",
+    "length": "42:26",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "4fszEL_wpD0",
+    "title": "Stanford Doctor's Rapid Assessment of a Newborn - Physical Exam Teaching",
+    "channel": "Stanford Medicine 25",
+    "length": "2:36",
+    "verified": "oembed-200"
+   }
+  ],
+  "adol": [
+   {
+    "id": "Fve8midrlbM",
+    "title": "Birth Control Basics for Parents: Methods, Myths and Teen Readiness \u2013 Ep. 64",
+    "channel": "American Academy of Pediatrics",
+    "length": "21:34",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "xDDCw8hREJE",
+    "title": "HIV in the Adolescent Patient by R. Chakraborty | OPENPediatrics",
+    "channel": "OPENPediatrics",
+    "length": "53:40",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "YPgRc0uzx5E",
+    "title": "Binge eating disorder - causes, symptoms, diagnosis, treatment, pathology",
+    "channel": "Osmosis from Elsevier",
+    "length": "3:11",
+    "verified": "oembed-200"
+   }
+  ],
+  "id": [
+   {
+    "id": "CICjxkz453s",
+    "title": "Approach to Fever by E. Freiman | OPENPediatrics",
+    "channel": "OPENPediatrics",
+    "length": "9:08",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "gIHUJs2eTHA",
+    "title": "Meningitis - causes, symptoms, diagnosis, treatment, pathology",
+    "channel": "Osmosis from Elsevier",
+    "length": "11:37",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "RVQhItQJtBk",
+    "title": "Diagnosis of Sepsis in Neonates and Children by N. Kissoon | OPENPediatrics",
+    "channel": "OPENPediatrics",
+    "length": "14:10",
+    "verified": "oembed-200"
+   }
+  ],
+  "heme": [
+   {
+    "id": "Us0XNzUqXLM",
+    "title": "Tumor Lysis Syndrome (Oncologic Emergencies)",
+    "channel": "Strong Medicine",
+    "length": "9:04",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "TXy9mQWQYRY",
+    "title": "Oncologic Emergencies | Clinical Medicine",
+    "channel": "Ninja Nerd",
+    "length": "2:36:07",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "QkCq54dWf8k",
+    "title": "Leukemias: Pathology review",
+    "channel": "Osmosis from Elsevier",
+    "length": "22:50",
+    "verified": "oembed-200"
+   }
+  ],
+  "prev": [
+   {
+    "id": "5k0wR2pobGA",
+    "title": "Immunizations by C. Callas, L. Chiel | OPENPediatrics",
+    "channel": "OPENPediatrics",
+    "length": "9:23",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "pQbjNyZr0gc",
+    "title": "PedsCases - Otoscopy",
+    "channel": "pedscases",
+    "length": "5:21",
+    "verified": "oembed-200"
+   }
+  ],
+  "gen": [
+   {
+    "id": "EKtO9DlEgjA",
+    "title": "Down syndrome (Trisomy 21) - causes, symptoms, diagnosis, & pathology",
+    "channel": "Osmosis from Elsevier",
+    "length": "13:31",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "LIbhpyPL36U",
+    "title": "Turner syndrome (Year of the Zebra)",
+    "channel": "Osmosis from Elsevier",
+    "length": "10:33",
+    "verified": "oembed-200"
+   }
+  ],
+  "mbh": [
+   {
+    "id": "WAuUPaX_3m4",
+    "title": "ADHD: How General Pediatricians Can Properly Diagnose It | AAP",
+    "channel": "American Academy of Pediatrics",
+    "length": "4:03",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "shJ-Ido91rM",
+    "title": "Understanding Depression: What Teens and Young Adults Should Know",
+    "channel": "The Children's Hospital of Philadelphia",
+    "length": "4:58",
+    "verified": "oembed-200"
+   }
+  ],
+  "abuse": [
+   {
+    "id": "HgR3VOLDcp4",
+    "title": "Child Abuse: Skeletal and Cutaneous Findings by V. Robson Bradford, C. Wilson | OPENPediatrics",
+    "channel": "OPENPediatrics",
+    "length": "12:07",
+    "verified": "oembed-200"
+   }
+  ],
+  "emerg": [
+   {
+    "id": "J8zW4JT_KDg",
+    "title": "Definition and Pathophysiology of Shock by A. Olivero | OPENPediatrics",
+    "channel": "OPENPediatrics",
+    "length": "9:13",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "KDqv8kD-7lA",
+    "title": "Pediatric Septic Shock by J. O'Hara and K. Madden | OPENPediatrics\u200c",
+    "channel": "OPENPediatrics",
+    "length": "14:15",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "cD6ZL91CUMo",
+    "title": "Understanding the Initial Management of Diabetic Ketoacidosis by M. Agus | OPENPediatrics",
+    "channel": "OPENPediatrics",
+    "length": "3:44",
+    "verified": "oembed-200"
+   }
+  ],
+  "dev": [
+   {
+    "id": "g4HdXxz25pw",
+    "title": "Developmental Milestones by H. Hodges, B. Shagrin | OPENPediatrics",
+    "channel": "OPENPediatrics",
+    "length": "12:08",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "eFR1kv-r1CE",
+    "title": "Puberty and Pubertal Disorders \u2013 Part 1: Normal Puberty",
+    "channel": "pedscases",
+    "length": "20:24",
+    "verified": "oembed-200"
+   }
+  ],
+  "allergy": [
+   {
+    "id": "5Xym-YW6zXk",
+    "title": "Anaphylactic Shock",
+    "channel": "Ninja Nerd Nursing",
+    "length": "12:02",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "r73U6sCfg1s",
+    "title": "Food allergy - an Osmosis Preview",
+    "channel": "Osmosis from Elsevier",
+    "length": "1:28",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "gR84OJ_EGxk",
+    "title": "Introduction to the immune system",
+    "channel": "Osmosis from Elsevier",
+    "length": "16:31",
+    "verified": "oembed-200"
+   }
+  ],
+  "cards": [
+   {
+    "id": "MMn7YXIYqbQ",
+    "title": "Embryology | Development of Fetal Circulation",
+    "channel": "Ninja Nerd",
+    "length": "39:47",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "fQGINapLS5I",
+    "title": "Tetralogy of Fallot",
+    "channel": "pedscases",
+    "length": "16:35",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "xHRwhK835QE",
+    "title": "Vasculitis | Clinical Medicine",
+    "channel": "Ninja Nerd",
+    "length": "47:09",
+    "verified": "oembed-200"
+   }
+  ],
+  "pulm": [
+   {
+    "id": "jQXQfPWKu3Y",
+    "title": "Bronchiolitis by A. Growdon | OPENPediatrics",
+    "channel": "OPENPediatrics",
+    "length": "10:34",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "s2WCWIE9TcI",
+    "title": "Asthma by J. Pian, L. Chiel, L. Rubin, A. Erickson | OPENPediatrics",
+    "channel": "OPENPediatrics",
+    "length": "12:38",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "5NjnMwHLzdo",
+    "title": "Croup by L. Rubin, A. Hirsch, A. Erickson | OPENPediatrics",
+    "channel": "OPENPediatrics",
+    "length": "7:29",
+    "verified": "oembed-200"
+   }
+  ],
+  "gi": [
+   {
+    "id": "0fvLZ5Ct9DU",
+    "title": "Celiac disease",
+    "channel": "Osmosis from Elsevier",
+    "length": "0:53",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "kx1UgaqpYkc",
+    "title": "Malabsorption | Clinical Medicine",
+    "channel": "Ninja Nerd",
+    "length": "49:25",
+    "verified": "oembed-200"
+   }
+  ],
+  "renal": [
+   {
+    "id": "I1hoGGWx_Hk",
+    "title": "Nephrotic Syndrome",
+    "channel": "Ninja Nerd",
+    "length": "1:12:15",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "1qIwk1UqTGY",
+    "title": "Hyponatremia",
+    "channel": "Strong Medicine",
+    "length": "37:17",
+    "verified": "oembed-200"
+   }
+  ],
+  "endo": [
+   {
+    "id": "Y9N6_CjWjZ0",
+    "title": "Management of Diabetic Ketoacidosis by M. Agus | OPENPediatrics",
+    "channel": "OPENPediatrics",
+    "length": "29:15",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "iiGszR7luHY",
+    "title": "Hypothyroidism: Pathology review",
+    "channel": "Osmosis from Elsevier",
+    "length": "17:21",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "njUUXiqbcto",
+    "title": "Endocrinology | Adrenal Gland Overview",
+    "channel": "Ninja Nerd",
+    "length": "10:37",
+    "verified": "oembed-200"
+   }
+  ],
+  "neuro": [
+   {
+    "id": "LDvPlEi2DwE",
+    "title": "Febrile Seizures | Etiology, Pathophysiology, Clinical Features, Treatment",
+    "channel": "Ninja Nerd",
+    "length": "27:38",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "E7b4ebDx3Po",
+    "title": "Status Epilepticus on the Pediatric Ward by N. Abujaber, et al. | OPENPediatrics",
+    "channel": "OPENPediatrics",
+    "length": "10:40",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "YMOjfxfzEO4",
+    "title": "Seizures | Etiology, Pathophysiology, Clinical Features, Treatment, Complications/Status Epilepticus",
+    "channel": "Ninja Nerd",
+    "length": "1:40:49",
+    "verified": "oembed-200"
+   }
+  ],
+  "msk": [
+   {
+    "id": "KRwPkTdAF0I",
+    "title": "Slipped capital femoral epiphysis - an Osmosis Preview",
+    "channel": "Osmosis from Elsevier",
+    "length": "1:32",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "QVuMj_Imsl8",
+    "title": "Patient Perspective: Congenital hip dysplasia",
+    "channel": "Osmosis from Elsevier",
+    "length": "5:54",
+    "verified": "oembed-200"
+   }
+  ],
+  "derm": [
+   {
+    "id": "EN6wGbM8K7Y",
+    "title": "Acute Otitis Media by A. Ruan, J. Cheng | OPENPediatrics",
+    "channel": "OPENPediatrics",
+    "length": "12:19",
+    "verified": "oembed-200"
+   },
+   {
+    "id": "L0_VbD_xNks",
+    "title": "Approach to Acne - Part 1",
+    "channel": "pedscases",
+    "length": "22:20",
+    "verified": "oembed-200"
+   }
+  ]
+ }
+}
