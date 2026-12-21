@@ -193,8 +193,8 @@ function secPrivacy(){
 function secAbout(){
   return card('about','ℹ️','About',
    `<div class="st-kv"><span>Version</span><b id="st-ver">${E(ver||'…')}</b></div><div class="st-kv"><span>App</span><b>Peds Prism · ABP General Pediatrics prep</b></div>
-   <p class="muted">© 2026 Peds Prism. All rights reserved. Peds Prism is not affiliated with or endorsed by the American Board of Pediatrics, UWorld, or Pediatric Board Review. Educational use only; not medical advice.</p>
-   <div class="row"><button class="btn ghost" data-act="whatsnew">What’s new</button><button class="btn ghost" data-act="feedback">Send feedback</button></div>`)}
+   <p class="muted">© 2026 Lauren Levy · Peds Prism™. All rights reserved. Peds Prism is not affiliated with or endorsed by the American Board of Pediatrics, UWorld, or Pediatric Board Review. Educational use only; not medical advice.</p>
+   <div class="row"><button class="btn ghost" type="button" data-legal>About &amp; Legal</button><button class="btn ghost" data-act="whatsnew">What’s new</button><button class="btn ghost" data-act="feedback">Send feedback</button></div>`)}
 
 const lvOn=()=>{const u=window.PrismAccount&&PrismAccount.user();return !!(u&&u.features&&u.features.levyExport&&window.PrismLevy)};
 const SECS0=[['account','Account',secAccount],['profile','Profile',secProfile],['study','Study',secStudy],['look','Look',secLook],['voice','Tutor',secVoice],['data','Data',secData],['notify','Alerts',secNotify],['privacy','Privacy',secPrivacy],['about','About',secAbout]];

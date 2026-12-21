@@ -136,7 +136,7 @@ function printPlan(){const pl=getPlan();if(!pl)return;const cfg=getTL(),done=get
   let h=`<h1>Peds Prism study plan</h1><p>Exam target: ${fmtL(cfg.exam)} · ${cfg.hpw} h/week · ${cfg.days.map(d=>WD[d]).join(', ')}${cfg.weak.length?' · Weak areas: '+cfg.weak.map(w=>SHORT[w]).join(', '):''}</p><p class="pp-n">A suggested plan, not a guarantee of any exam result. Generated ${fmtL(todayS())}.</p>`;
   const wk={};pl.items.forEach(i=>{(wk[monOf(i.d)]=wk[monOf(i.d)]||[]).push(i)});
   Object.keys(wk).sort().forEach(w=>{const L=wk[w];h+=`<h2>Week ${weekNo(pl,w)} · ${fmtR(w)}–${fmtR(addD(w,6))} · ${PH[L[0].p]} · ${hrs(L.reduce((a,b)=>a+b.m,0))} h</h2><ul>${L.map(i=>`<li>${done[i.id]?'☑':'☐'} ${fmt(i.d)} · ${E(title(i))} · ${i.m} min</li>`).join('')}</ul>`});
-  h+=`<p class="pp-n">© 2026 Peds Prism. All rights reserved. Educational use only; not affiliated with the American Board of Pediatrics.</p>`;
+  h+=`<p class="pp-n">© 2026 Lauren Levy · Peds Prism™. All rights reserved. Educational use only; not affiliated with the American Board of Pediatrics.</p>`;
   const el=document.createElement('div');el.className='pl-print';el.innerHTML=h;document.body.appendChild(el);document.body.classList.add('pl-printing');
   const clean=()=>{el.remove();document.body.classList.remove('pl-printing');window.removeEventListener('afterprint',clean)};window.addEventListener('afterprint',clean);setTimeout(()=>window.print(),50);setTimeout(clean,120000)}
 

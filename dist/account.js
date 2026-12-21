@@ -32,7 +32,7 @@ function landing(){
      ['☁️','rgba(255,107,91,.18)','Synced everywhere','Progress and your library follow you from phone to laptop.']]
      .map(f=>`<div class="ac-feat"><div class="ic">${f[0]}</div><h3>${f[2]}</h3><p>${f[3]}</p></div>`).join('')}
   </section>
-  <div class="ac-foot">© 2026 Peds Prism. All rights reserved. Peds Prism is not affiliated with or endorsed by the American Board of Pediatrics, UWorld, or Pediatric Board Review. Educational use only.<br>For medical education and exam prep only, not medical advice. Not affiliated with or endorsed by the American Board of Pediatrics.<br><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/terms.html#disclaimer">Disclaimer</a></div>
+  <div class="ac-foot">© 2026 Lauren Levy · Peds Prism™. All rights reserved. Peds Prism is not affiliated with or endorsed by the American Board of Pediatrics, UWorld, or Pediatric Board Review. Educational use only.<br>For medical education and exam prep only, not medical advice. Not affiliated with or endorsed by the American Board of Pediatrics.<br><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/terms.html#disclaimer">Disclaimer</a></div>
   </div></div>`);
   el.addEventListener('click',e=>{const a=e.target.closest('[data-a]');if(!a)return;const k=a.dataset.a;
     if(k==='close')closeLanding();else authModal(k)});
