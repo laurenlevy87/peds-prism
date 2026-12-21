@@ -1,0 +1,88 @@
+/* Organized & easy to read (prism-v94, Dec 20 2026). Layout, hierarchy and readability only. Loaded last. */
+
+/* ---------- Home: daily study flow first ---------- */
+.v-home .hh{margin:4px 0 16px}
+.v-home .hh .ptitle{letter-spacing:-.02em}
+.v-home .hh .muted{font-size:15px;margin-top:4px}
+.v-home .hp{margin:0 0 12px}
+.v-home .tstrip{margin:0 0 24px;padding:12px 16px;background:var(--s1);border:1px solid var(--bd);border-radius:16px;box-shadow:var(--sh2)}
+.v-home .tstrip .ts-bar{height:8px}
+.v-home .qrow{grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.v-home .qa{min-height:96px;border-radius:16px;box-shadow:var(--sh2)}
+.v-home .sec{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);font-weight:700;margin:0 0 10px 2px}
+.v-home .prbanner{color:var(--tx);background:var(--s1);border:1px solid var(--bd);box-shadow:var(--sh2);border-radius:16px;padding:14px 16px;margin:0 0 16px;gap:14px}
+.v-home .prbanner .pi{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--pri-soft);color:var(--pri-tx)}
+.v-home .prbanner .pi svg{width:22px;height:22px}
+.v-home .prbanner b{font-size:16px;font-weight:600}
+.v-home .prbanner span.s{display:block;font-size:13.5px;color:var(--mu);opacity:1;margin-top:2px}
+.v-home .prbanner::after{content:"›";margin-left:auto;color:var(--mu);font-size:22px;line-height:1}
+@media (hover:hover){.v-home .prbanner:hover{border-color:var(--pri-line)}}
+#sbtn svg{display:block}
+@media (max-width:1023px){
+  .v-home .hg2{display:flex;flex-direction:column}
+  .v-home .hcl,.v-home .hcr{display:contents}
+  .v-home .hh{order:1}.v-home .lvslot{order:2}.v-home .hp{order:3}.v-home .tstrip{order:4}
+  .v-home section[aria-label="Quick start"]{order:5}.v-home .prbanner{order:6}.v-home .hweak{order:7}
+}
+
+/* ---------- Long-form reading ---------- */
+.upd{padding:20px 18px;margin:16px 0;border-radius:18px}
+.updtop{gap:8px;margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid var(--bd)}
+.upd .wndate{font-size:12px;padding:4px 10px}
+.upd .updkind{font-size:12px;padding:3px 10px;background:var(--s2);border-color:transparent}
+.upd h3{font-size:19px;line-height:1.35;margin:0 0 6px;letter-spacing:-.01em}
+.upd .updorg{font-size:13.5px;margin:0 0 14px}
+.upd p,.upd .updpts li{font-size:15px;line-height:1.6}
+.upd p{margin:0 0 12px}
+.upd .updpts{margin:12px 0 16px;padding-left:20px}
+.upd .updpts li{margin:0 0 10px;padding-left:2px}
+.upd .updpts li::marker{color:var(--pri-tx)}
+.upd .updsrc{font-size:13px;line-height:1.55;margin:16px 0 12px;padding-top:12px;border-top:1px solid var(--bd)}
+.upd .row{gap:8px}
+.v-updates>p.muted{font-size:14px;line-height:1.55;margin:0 0 8px}
+.qb-q .expl,.qb-expl,.qb-q .qb-ex,.msg.a,.tbody,.pn-nb,.tp-b{font-size:15px;line-height:1.6}
+@media (min-width:700px){.upd{padding:24px 26px}}
+
+/* ---------- Wide tables: swipe hint ---------- */
+.org-hint{font-size:12.5px;color:var(--mu);text-align:right;margin:-4px 2px 10px;letter-spacing:.01em}
+
+/* ---------- Phones <540px: guideline tables as stacked cards ---------- */
+@media (max-width:539px){
+  .upd .tscroll:has(> table.org-stack){overflow:visible;border:0;background:none;border-radius:0;margin:14px 0 6px}
+  .upd .tscroll:has(> table.org-stack) + .org-hint{display:none}
+  .upd table.org-stack{display:block;width:100%;font-size:15px;line-height:1.55}
+  .upd table.org-stack caption{display:block;position:static;width:auto;padding:0 2px 10px;font-size:14px;line-height:1.4;color:var(--tx)}
+  .upd table.org-stack tr:first-child{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .upd table.org-stack tr{display:block;background:var(--s1);border:1px solid var(--bd);border-radius:14px;padding:4px 14px;margin:0 0 10px;box-shadow:var(--sh2)}
+  .upd table.org-stack td,.upd table.org-stack th{display:block;width:auto;min-width:0!important;max-width:none;padding:10px 0;border:0;border-bottom:1px solid var(--bd);background:none!important;text-align:left}
+  .upd table.org-stack tr>:last-child{border-bottom:0}
+  .upd table.org-stack td[data-l]::before,.upd table.org-stack th[data-l]::before{content:attr(data-l);display:block;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mu);margin-bottom:2px}
+  .upd table.org-stack tr>:first-child{font-weight:700;font-size:15.5px}
+  .upd table.org-stack ul{margin:4px 0;padding-left:18px}
+}
+
+/* ---------- Section headers and rhythm across screens ---------- */
+.phead .ptitle{letter-spacing:-.02em}
+.phead .psub{font-size:14.5px;line-height:1.5}
+.v-hub .lgrp{margin-bottom:20px}
+.v-hub .llist{border-radius:18px;overflow:hidden;box-shadow:var(--sh2)}
+.v-hub .lrow{min-height:64px}
+.card h2,.card h3{line-height:1.3}
+main{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+@media (min-width:1024px){main{padding-bottom:40px}}
+
+/* v94 refinements */
+@media (max-width:539px){
+  .upd table.org-stack tr>:first-child::before{display:none}
+  .upd table.org-stack tr>:first-child{padding-bottom:8px}
+  .upd table.org-stack td,.upd table.org-stack th{padding:9px 0}
+}
+.upd .updkind{border-radius:8px;line-height:1.4;padding:3px 9px}
+.updtop{align-items:flex-start}
+.upd .wndate{margin-top:0}
+/* Metadata row: date pill + quiet category label on one line */
+.updtop{align-items:center;gap:6px 10px}
+.upd .updkind{background:none;border:0;padding:0;font-size:12.5px;font-weight:600;color:var(--mu);border-radius:0}
+.upd .wndate{flex:none}
+/* Topics grid: equal-height cards in each row */
+@media (min-width:700px){.v-topics .tlist{align-items:stretch}.v-topics .tlist>details.tcard{align-self:stretch}}
