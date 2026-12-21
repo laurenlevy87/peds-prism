@@ -48,3 +48,8 @@ html:not([data-theme=light]) .mini,html:not([data-theme=light]) .chip,html:not([
  .hweak .weakrow .mini{margin-left:auto}
  .hweak .weakrow .mini+.mini{margin-left:0}
 }
+
+/* Desktop Topics grid: each topic card is a narrow column (~250px). If a long checklist item
+   (e.g. "Hyperbilirubinemia") plus its Explain button don't fit side by side, the button drops
+   to its own line, right-aligned, instead of being clipped by the card edge. */
+@media (min-width:700px){label.ck>span:has(>button.mini){flex-wrap:wrap;row-gap:4px}}
