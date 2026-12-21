@@ -1,0 +1,50 @@
+/* Peds Prism UI/UX polish (prism-v96, Dec 21 2026). Presentation only: no clinical or board-prep content changes. Loaded last. */
+
+/* 1. Home legal footer: keep the copyright text and the About & Legal link each in one piece.
+   When they don't fit on one line, the link drops below as a whole and the separator is hidden,
+   so a "·" never dangles at the end of the copyright line. */
+.crt-home>span:first-child{white-space:nowrap}
+.crt-home .crt-act{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.crt-home .crt-btn{min-height:44px;padding:6px 10px;display:inline-flex;align-items:center;justify-content:center}
+@media (max-width:400px){.crt-home>span:first-child{font-size:11.5px}}
+
+/* 2. Touch targets: at least 44px on phones and tablets */
+@media (max-width:1023px){
+ .hweak .mini{min-height:44px;padding:0 14px}
+ .hwh .lnk{min-height:44px}
+ body:not(.focus) .phead .back,.phead .back{min-width:44px;min-height:44px}
+ header .iconbtn,header button{min-width:44px}
+ .lg-x{width:44px;height:44px}
+ .btn.sm{min-height:44px}
+}
+
+/* 3. Topic checklist: "Explain" buttons line up in one right-hand column instead of a ragged edge,
+   and long item names wrap beside the button rather than pushing it onto its own line. */
+label.ck>span:has(>button.mini){flex:1;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:10px}
+label.ck>span>button.mini{flex:none;margin-left:auto}
+
+/* 4. Settings section chips on phones: wrap onto tidy rows so every section is visible (no sideways scroll, no cut-off chip) */
+@media (max-width:699px){
+ .st-jump{flex-wrap:wrap;overflow-x:visible;-webkit-mask-image:none;mask-image:none;padding-right:0;row-gap:8px}
+ .st-jump .chip{flex:0 1 auto}
+}
+
+/* 5. Dark mode: clearer card and control edges, slightly stronger elevation */
+html:not([data-theme=light]){--bd:#363c4c}
+html:not([data-theme=light]) .card,html:not([data-theme=light]) .upd,html:not([data-theme=light]) .qb-q,html:not([data-theme=light]) .h2-card{box-shadow:0 1px 2px rgba(0,0,0,.35),0 6px 18px rgba(0,0,0,.22)}
+html:not([data-theme=light]) .lg-dlg{border-color:#454c60;box-shadow:0 24px 64px rgba(0,0,0,.6)}
+html:not([data-theme=light]) .lg-x{border-color:#454c60;background:var(--s2)}
+html:not([data-theme=light]) .mini,html:not([data-theme=light]) .chip,html:not([data-theme=light]) .btn.ghost{border-color:#3d4456}
+
+
+/* Phones: the About & Legal link sits on its own centered line under the copyright, with no separator at all */
+@media (max-width:560px){.crt-home{flex-direction:column;gap:0}.crt-home .crt-sep{display:none}}
+
+/* Very narrow phones (<=340px): Weak areas rows stack the Practice / Study buttons under the topic name,
+   so names like "Neonatal Hypoglycemia" are never broken mid-word */
+@media (max-width:340px){
+ .hweak .weakrow{flex-wrap:wrap;row-gap:8px}
+ .hweak .weakrow .tmeta{flex:1 1 100%}
+ .hweak .weakrow .mini{margin-left:auto}
+ .hweak .weakrow .mini+.mini{margin-left:0}
+}
