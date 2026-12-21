@@ -1,0 +1,54 @@
+/* Professional polish v93 (Dec 20 2026): tables scroll cleanly, consistent cards/buttons, 44px touch targets, focus states. Loaded last. Presentation only. */
+
+/* 1. Tables: no pinned first column, so sideways scrolling never slides one column under another.
+   Captions stay in view while the table scrolls. Words never break mid-word; wide tables scroll inside their own box. */
+table tr>:first-child,table.sl-t th:first-child,table.sl-t td:first-child,table.vax th:first-child,.f2tbl tbody th{position:static!important;left:auto!important;box-shadow:none!important}
+table th,table td{word-break:normal!important;overflow-wrap:normal!important;hyphens:manual!important}
+.tscroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scroll-padding-left:8px}
+.tscroll table caption{position:sticky;left:0;width:min(100%,calc(100vw - 60px));box-sizing:border-box;text-wrap:balance}
+.upd .tscroll table caption{color:var(--tx)}
+table tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--s2) 45%,transparent)}
+table tbody tr:nth-child(even) th:first-child,table tbody tr:nth-child(even) td:first-child{background:color-mix(in srgb,var(--s2) 70%,var(--s1))}
+table tbody tr:hover td,table tbody tr:hover th{background:var(--pri-soft)}
+@media (max-width:600px){.tscroll table caption{width:calc(100vw - 60px)}}
+
+/* 2. Cards and surfaces: one radius, hairline border, soft shadow */
+html[data-theme=light]{--sh2:0 1px 2px rgba(26,29,41,.04),0 4px 14px rgba(26,29,41,.04)}
+html:not([data-theme=light]){--sh2:0 1px 2px rgba(0,0,0,.25)}
+.card,.upd,.qb-q,.h2-card{box-shadow:var(--sh2)}
+.card{border-radius:18px}
+
+/* 3. Buttons and pills: clear hierarchy, press feedback */
+.btn{border-radius:14px;letter-spacing:-.005em}
+.btn:not(:disabled):active,.mini:active,.chip:active,.qb-opt:active,.qb-chip:active{transform:scale(.98)}
+.btn:disabled,.btn[disabled]{opacity:.55;box-shadow:none;cursor:not-allowed}
+@media (hover:hover){.btn:not(.ghost):not(:disabled):hover{filter:brightness(1.05);box-shadow:0 8px 20px color-mix(in srgb,var(--pri) 32%,transparent)}
+ .mini:hover,.chip:hover,.qb-chip:hover{border-color:var(--pri-line);background:color-mix(in srgb,var(--pri) 6%,var(--s2))}
+ .card a:hover{text-decoration-thickness:2px}}
+
+/* 4. Touch targets: at least 44px on phones */
+@media (max-width:1023px){
+ .mini,.btn.sm,.qb-chip,.fh-chip,.stab{min-height:44px}
+ .phead .back{min-width:44px;min-height:44px}
+ .lnk{display:inline-flex;align-items:center;min-height:44px}
+ .upd .updsrc a,.crt a{display:inline-flex;align-items:center;min-height:32px}
+ #tabs button{min-height:56px}
+ #tabs button.on{background:var(--pri-soft);border-radius:14px}
+}
+
+/* 5. Practice question: tidy confidence row and mode switch */
+.qb-conf{row-gap:8px}
+.qb-opt{transition:border-color .15s,background .15s,box-shadow .15s,transform .1s}
+.qb-opt.sel{box-shadow:inset 0 0 0 1.5px var(--pri)}
+
+/* 6. Focus states for keyboard users */
+:focus-visible{outline:3px solid color-mix(in srgb,var(--pri) 70%,#f59e0b);outline-offset:2px}
+
+/* 7. Settings jump chips: fade at the right edge hints there are more */
+@media (max-width:699px){.st-jump{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);padding-right:28px}}
+
+/* 8. Empty states */
+.empty{padding:32px 16px}
+
+/* 9. Figure viewer bar on phones: category label gets its own full line instead of a squeezed column */
+@media (max-width:600px){.fh-vbar .fh-pos{order:3;flex:1 0 100%;padding:0 2px}}
